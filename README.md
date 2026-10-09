@@ -8,6 +8,21 @@ Condensed, **sourced** knowledge base on agentic AI and prompt engineering, buil
 2. **Produce short posts** (internal messaging) — each note fits in a hook ("In one sentence") + a "dig deeper" link.
 3. **Assert expertise** (LinkedIn) — same material, public format.
 
+## Browse the knowledge base
+
+Three ways to read the notes — no app to install:
+
+1. **Published site** — https://frederictriquet.github.io/AI-Knowledge/ (Quartz: full-text search, graph, theme pages). Rebuilt on every push to `master` by `.github/workflows/pages.yml` (also published on GitLab Pages via `.gitlab-ci.yml`); unpushed changes are not visible there.
+2. **Obsidian (local)** — *Open folder as vault* on the repository root (the `.obsidian/` config is versioned); start from [`wiki/home.md`](wiki/home.md). Shows the working tree as-is, uncommitted edits included.
+3. **Quartz site built locally** — same rendering as the published site, from the working tree:
+
+   ```bash
+   bash scripts/build-site.sh   # Node >= 22 (cf. .nvmrc); checks internal links, clones Quartz v4, builds into ./public (gitignored)
+   npx serve public             # then open http://localhost:3000
+   ```
+
+   Use `serve` rather than `python3 -m http.server`: Quartz emits extensionless links (`/README` → `README.html`), which `serve` resolves and the Python server does not.
+
 ## Where to start
 
 - **[home](wiki/home.md)** — landing note for browsing in **Obsidian** (usage modes, entry points, Dataview queries). On GitHub, this README is the entry point.
