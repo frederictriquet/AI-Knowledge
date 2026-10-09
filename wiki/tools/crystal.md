@@ -31,7 +31,7 @@ Parallelize the work of a coding agent (testing several approaches at once rathe
 
 ## Notes
 - ⚠️ Prefer **Nimbalyst** for long-term use (Crystal is no longer updated).
-- Maintained competitors: Conductor, Orca, Supacode, Vibe Kanban.
+- Maintained competitors: Conductor, Orca, Supacode; [Vibe Kanban](vibe-kanban.md) is community-maintained with low activity since its vendor shut down (2026-04).
 
 ## Source
 https://github.com/stravu/crystal · https://nimbalyst.com/crystal/ (succession announcement). *(verified on 2026-06-17)*
