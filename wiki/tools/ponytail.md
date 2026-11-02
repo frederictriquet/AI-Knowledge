@@ -4,42 +4,47 @@ title: "Ponytail"
 themes: [prompting]
 type: "Skill / Plugin (multi-agent)"
 url: https://github.com/DietrichGebert/ponytail
-pricing_model: "Open-source (MIT), free"
-llm_cost: "Built-in — no own LLM (BYOK / runs in the agent); reduces generated code, hence cost"
+pricing_model: "Open-source (MIT), free (sponsorships)"
+llm_cost: "Built-in — no own LLM, runs in the agent; reduces generated code, hence cost"
 objectives: [cost-control]
 family: "Token & agent-behavior optimization"
 eco_icons: "🔓"
 llm_cost_icons: "🟢"
-summary: "Open-source skill (Claude Code, Codex, Gemini, Cursor…) that pushes the agent to code \"like the laziest senior dev\": anti-over-engineering (YAGNI, stdlib first). 80–94% less code claimed, lite/full/ultra levels"
+summary: "Open-source skill/plugin (MIT; Claude Code, Codex, Gemini, Cursor… ~20 agents) that makes the agent write only the code the task needs (reuse, stdlib, native features first) without cutting validation/security/tests. Vendor benchmark: −53% code, −45% tokens, −26% cost. Local cost/token band in Claude Code. ⚠️ Self-benchmarked, very young (created 2026-06)"
 ---
 
 # Ponytail
 
-**In one sentence** — skill that makes the AI agent think "like the laziest senior dev in the room": the best code is the code you never write. 🐴
+**In one sentence** — skill that makes the AI agent think "like the laziest senior dev in the room": write only what the task needs, reuse before writing. 🐴
 
 ## Type & integration
 **Cross-platform skill / plugin**:
-- **Skills** (with commands) for skill-capable hosts: Claude Code, Codex, OpenCode, Gemini CLI, Pi.
-- **"Instruction-only" adapters** (always-on ruleset, no commands) for Cursor, Windsurf, Cline, Copilot, Kiro, Antigravity.
+- **Claude Code**: `/plugin install ponytail@ponytail`. **Codex**: `codex plugin marketplace add DietrichGebert/ponytail` then `codex plugin add ponytail@ponytail`, then trust its two lifecycle hooks in `/hooks`; commands are namespaced skills (`$ponytail:…`).
+- Other skill hosts (OpenCode, Gemini CLI, Devin CLI, pi…) via `SKILL.md`; instruction-only adapters (`AGENTS.md`, Cursor rules/hooks, Copilot…) for the rest (~20 agents).
+- Levels **lite, full (default), ultra**, `off`.
+- Commands: `/ponytail-review` (spots what to remove and what breaks), `/ponytail-audit` (ranks a whole repo's must-fix items), `/ponytail-gain` (shows the vendor benchmark).
+- **Band** (Claude Code): a strip above the prompt with the current task's cost, tokens, agent time, reuse rate and last test status; **Board**: a local page of sessions, cost and tokens over 30 days. Data stored locally in `~/.config/ponytail/band/`.
 
-Written in **JavaScript** (98.8%), plugin lifecycle hooks in Node.js. Intensity levels: **lite, full (default), ultra**. Includes a `/ponytail-review` skill: targeted anti-over-engineering code review (spots what to remove — reinvented stdlib, useless dependencies, speculative abstractions).
+Decision ladder before writing code: does it need to exist → already in the codebase → standard library → native platform feature → installed dependency → only then new code.
 
 ## Pricing model
-**Open-source, MIT license**, free; no apparent commercial model.
+**Open-source, MIT license**, free; sponsorships accepted; no commercial tier.
 
 ## LLM cost
-**Built-in** 🟢 — no own LLM: Ponytail is a behavior instruction applied to the agent's model (BYOK / user's keys). Effect on cost: it **reduces generated code** (80–94% less code claimed) → 47–77% lower cost and 3–6× faster per the repo. Savings by *producing less*, not by compression.
+**Built-in** 🟢 — no own LLM: Ponytail is a behavior instruction applied to the agent's model. It lowers cost by **producing less** (less code, fewer output tokens), not by compression.
 
 ## What it's for
-Fight agents' **over-engineering**: question whether the task should exist (YAGNI), prefer the standard library over custom code, reuse existing dependencies, "one line rather than fifty". For those who want smaller, simpler, more maintainable diffs.
+Fighting agents' **over-engineering**: YAGNI, stdlib and existing components over new code and new dependencies, smaller diffs that are easier to review.
 
 ## Notes
-- **"Skills that shape agent behavior" family** with [Caveman](caveman.md): Caveman compresses *output style*, Ponytail reduces *code scope*. Both lower tokens and costs, via different levers. (See also the context cluster: [CodeGraph](codegraph.md), [Polaris (polarismcp.com)](polaris.md), [GraphMind](graphmind.md), [Tokenade](tokenade.md).)
-- Pure "prompt/rules" approach → zero heavy dependency, portable across many agents.
-- ⚠️ Inverse risk: a "least code possible" heuristic can sacrifice necessary abstractions or case coverage — to be weighed by code criticality. Figures (80–94% less code, etc.) self-reported by the project.
+- **Vendor benchmark (v5)**: −53% lines of code, −45% tokens, −26% cost, −41% time vs the same agent without the skill; 98% of "risky logic" ships with a test (68% without). Setup: Claude Code, Opus 5.5, 39 tasks including one FastAPI + React repo, 5 runs each. **Run and scored by the author**, not independently reproduced; one model, one agent.
+- **"Skills that shape agent behavior" family** with [Caveman](caveman.md): Caveman shortens *answers* and tool outputs, Ponytail reduces *code scope*. Complementary levers. (Context cluster: [CodeGraph](codegraph.md), [Polaris (polarismcp.com)](polaris.md), [GraphMind](graphmind.md), [Tokenade](tokenade.md).)
+- Pure "prompt/rules + hooks" approach → no heavy dependency, portable across agents.
+- ⚠️ Inverse risk: a "least code" heuristic can sacrifice necessary abstractions or edge cases despite the stated "never cut validation/security" rule — weigh by code criticality.
+- ⚠️ Hype: ~179k GitHub stars within ~4 months (created 2026-06-12) — popularity, not proof. The author warns that copies shipping `.exe`/`.dll` files are not genuine: install only from `DietrichGebert/ponytail` or npm `@dietrichgebert/ponytail`.
 
 ## Source
-- Repo: https://github.com/DietrichGebert/ponytail
-- Skill: https://www.openagentskill.com/skills/dietrichgebert-ponytail
+- Repo & README: https://github.com/DietrichGebert/ponytail (GitHub API: `license.spdx_id` MIT, not archived, last push 2026-10-18, release v5.3.2 2026-10-16)
+- Install matrix: https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md
 
-*(verified on 2026-06-15 — GitHub README + web search)*
+*(verified on 2026-10-28)*
