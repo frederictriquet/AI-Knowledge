@@ -40,11 +40,11 @@ _Augmenting the model through retrieval and managing context._
 - **[AWS Documentation MCP](../tools/aws-documentation-mcp.md)** — _Local MCP server (official AWS docs)_
 - **[Chroma (ChromaDB)](../tools/chroma.md)** — _Vector database (library + server + Cloud SaaS)_
 - **[CodeGraph](../tools/codegraph.md)** — _MCP server / CLI_
-- **[Context7](../tools/context7.md)** — _MCP server (library docs) — open-source + hosted_
+- **[Context7](../tools/context7.md)** — _MCP server + CLI/skill (library docs) — hosted service_
 - **[cq (Shared Agent Learning)](../tools/cq.md)** — _Open standard + CLI / agent plugin / MCP server (multi-host)_
 - **[Exa MCP](../tools/exa-mcp.md)** — _MCP server (web / neural search)_
 - **[GitMCP](../tools/gitmcp.md)** — _Remote MCP server (GitHub repo → MCP)_
-- **[Graphify](../tools/graphify.md)** — _Skill (AI coding assistants / Claude Code)_
+- **[Graphify](../tools/graphify.md)** — _Skill + CLI (AI coding assistants: Claude Code, Cursor, Codex, Gemini CLI…)_
 - **[GraphMind](../tools/graphmind.md)** — _Desktop application / MCP server / CLI_
 - **[LanceDB](../tools/lancedb.md)** — _Embedded open-source vector database (Apache 2.0) + cloud/Enterprise_
 - **[LlamaIndex](../tools/llamaindex.md)** — _Python + TS framework (data/RAG + agents) + managed LlamaCloud/LlamaParse platform_

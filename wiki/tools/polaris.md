@@ -37,7 +37,7 @@ Order of magnitude: zero LLM inference cost on Polaris's side; net token savings
 Give an agent efficient, relevant access to a project's **local documentation** (and other docs) without re-reading everything. Target: developers on Claude Code / Cursor / Codex who want fast search that is **100% local and private** (no cloud dependency).
 
 ## Notes
-- Family close to [CodeGraph](codegraph.md) (code graph, local, no LLM) and [Graphify](graphify.md) (multi-modal graph, *with* LLM): all aim to reduce agent tokens/tool-calls, by different means. Polaris focuses on **semantic doc search**, locally.
+- Family close to [CodeGraph](codegraph.md) (code graph, local, no LLM) and [Graphify](graphify.md) (multi-modal graph, AST for code + LLM for docs/media): all aim to reduce agent tokens/tool-calls, by different means. Polaris focuses on **semantic doc search**, locally.
 - Local-first + ONNX → good privacy argument.
 - Watch Polaris Pro's content/pricing at release.
 - ⚠️ Local search (ONNX) suited to project docs, but **not a substitute for a dedicated vector database** on large corpora (limited local ANN quality/scale); young project, and the MIT core could be hollowed out in favor of the upcoming "Pro".
