@@ -4,13 +4,13 @@ title: "AIDA (AI-Driven Security Assessment)"
 themes: [security]
 type: "Autonomous pentest agent (CLI + web dashboard)"
 url: https://github.com/Vasco0x4/AIDA
-pricing_model: "Open-source (AGPL v3), free — community project"
-llm_cost: "Model-agnostic — defaults to running via Claude Code WITHOUT an LLM API key (🟢); a token is needed only for a custom Anthropic-compatible endpoint (--base-url/--api-key, \"Claude Code only\", optional, 🔑)"
+pricing_model: "Open-source (AGPL v3), free — community project, self-hosted"
+llm_cost: "Model-agnostic — drives an existing agent CLI on its own login (Claude Code by default, Codex, Kimi, Qwen) WITHOUT an LLM API key (🟢); a token is needed only for an external OpenAI-compatible endpoint (--base-url, optional, 🔑)"
 objectives: [production]
 family: "Domain-specialized autonomous agents"
 eco_icons: "🔓"
 llm_cost_icons: "🟢🔑"
-summary: "Open-source autonomous pentest agent (AGPL v3) wiring an LLM to 400+ security tools (nmap, sqlmap, ffuf, nuclei + Python payloads) via MCP, in a Docker container; recon → exploitation → CVSS 4.0 scoring. Model-agnostic: runs via Claude Code **without an LLM API key** (default) or a custom Anthropic-compatible endpoint (`--api-key`, optional). ⚠️ Alpha, authorized testing only, local use"
+summary: "Open-source autonomous pentest agent (AGPL v3, v1.1.0) wiring an LLM via MCP to a Docker pentest container (built-in `aida-pentest`, or Exegol for 400+ tools) with Python payloads; recon → exploitation → CVSS 4.0 scoring. Drives Claude Code (default), Codex, Kimi or Qwen on their own login — **no LLM API key** — or an OpenAI-compatible endpoint. Fully self-hosted. ⚠️ Authorized testing only; commands auto-approved by default in container mode; optional localhost mode runs commands on the host"
 ---
 
 # AIDA (AI-Driven Security Assessment)
@@ -20,35 +20,40 @@ summary: "Open-source autonomous pentest agent (AGPL v3) wiring an LLM to 400+ s
 > 🔐 **Usage frame**: a **dual-use offensive security** tool, intended for **authorized penetration testing** (pentest engagements, research, CTF, labs). Use only on systems for which you have explicit authorization.
 
 ## Type & integration
-**CLI agent + web dashboard**. **Python** backend, **JavaScript/React** frontend, runs in an isolated **Docker container**. Wires the AI to **400+ pentest tools** (nmap, sqlmap, ffuf, nuclei…) and generates/runs **Python payloads on the fly** (encoding, protocol-specific logic). Tool-calling interface: HTTP manipulation, credential storage, command execution, automatic **CVSS 4.0** scoring of findings.
+**CLI launcher + web dashboard** (`http://localhost:31337`). **Python** backend, **React** frontend, PostgreSQL, all started by `./start.sh` in Docker. The agent acts through **MCP tools**: `execute()` (command in the pentest container), `python_exec()`, HTTP manipulation, credential storage with placeholder injection, `add_card()` (finding with automatic **CVSS 4.0** score).
 
-**Model-agnostic via MCP**: Claude (Claude Code CLI), Kimi CLI, Gemini, any OpenAI-compatible API, local models or APIs interchangeable.
+**Execution environments**:
+- **Container mode** (default): the built-in `aida-pentest` container (~2 GB, standard Linux pentest tools: nmap, sqlmap, ffuf…); **400+ tools only with [Exegol](https://github.com/ThePorgs/Exegol)** (third-party container, switchable from the dashboard).
+- **Localhost mode** (`./start.sh --localhost`): commands run **on the host** with the user's own privileges through a host daemon (`aida-host-agent`, Unix socket + shared-secret token); defaults to **closed** approval (every command needs a click).
+- `./start.sh --lan`: dashboard shared on the local network (HTTPS, self-signed).
+
+**Clients**: Claude Code (`python3 aida.py`, default), OpenAI Codex CLI (`--cli codex`), Kimi Code CLI, Qwen (auto-detected), external OpenAI-compatible API (`--base-url`); Claude Desktop, ChatGPT Desktop and Gemini CLI via MCP config.
 
 ## Pricing model
-**Open-source, AGPL v3 license**, free. Community project (author: Vasco0x4); no commercial offering. ⚠️ **Alpha**: local use recommended without additional security hardening.
+**Open-source, AGPL v3 license**, free. Community project (author: Vasco0x4); no commercial offering, no hosted service. Version **v1.1.0** (2026-04-15); dependency and feature commits through 2026-09.
 
 ## LLM cost
-**Model-agnostic, LLM API key *not* required** 🟢🔑 — AIDA embeds no LLM. Verified in the README + `aida.py`:
-- **Claude Code** (`python3 aida.py`, default) → uses your **Claude Code client's auth**, with **no dedicated key** (🟢). The model is "optional, uses CLI default if not specified".
-- **Custom Anthropic-compatible endpoint**: the `--base-url` / `--api-key` options — documented **"Claude Code only"**, mapped to `ANTHROPIC_BASE_URL` / `ANTHROPIC_AUTH_TOKEN` — point to a compatible gateway; *only there* do you supply that gateway's token (🔑). **Optional.**
-- **Gemini CLI** via MCP config.
+**Model-agnostic, LLM API key *not* required** 🟢🔑 — AIDA embeds no LLM:
+- **Agent CLIs** (Claude Code, Codex, Kimi, Qwen) → AIDA launches the CLI, which uses **its own login/subscription** (🟢); the setup screen only asks to install and log in to the CLI (`codex login`…).
+- **External OpenAI-compatible endpoint** via `--base-url` → that endpoint's key (🔑). **Optional.**
+- The `api-key` in `.aida/api-key` / `AIDA_TOKEN` is **not an LLM key**: it authenticates the CLI to **AIDA's own backend, which runs locally** (`DEFAULT_BACKEND = http://localhost:8000/api` in `aida.py`; interactive login, key valid 1 year). `--mcp-api-key` is the bearer for the HTTP MCP transport.
 
-⚠️ **Caveat**: the **README mentions no LLM API key** (just `--base-url`). The "api-key" occurrences in the code are mostly **non-LLM**: `.aida/api-key` (= token for **AIDA's own backend**, interactive login, env `AIDA_TOKEN`) and `--mcp-api-key` / `AIDA_MCP_API_KEY` (HTTP MCP transport bearer).
-
-So: no LLM API key needed via Claude Code. ⚠️ Whatever the mode, an autonomous pentest chains **many iterations** → potentially **large** token usage depending on the model.
+⚠️ An autonomous pentest chains **many iterations** (scans, payloads, retries) → large token usage, charged to the CLI's subscription quota or to the endpoint's bill.
 
 ## What it's for
-Automate vulnerability assessments on web apps, APIs and infrastructure: reconnaissance, scanning, exploitation, post-exploitation, all orchestrated by the LLM with a human safeguard (findings review). Target: pentesters, red teams, security research — in authorized environments.
+Automate vulnerability assessments on web apps, APIs and infrastructure: reconnaissance, scanning, exploitation, post-exploitation, orchestrated by the LLM with a human review of findings. Target: pentesters, red teams, security research — in authorized environments.
 
 ## Notes
-- **Family 10 (domain-specialized autonomous agents)**: the first of its kind here — an agent dedicated to a discipline (offensive security), distinct from coding agents (family 1) and "capability" MCP servers (family 9, e.g. [Firefox DevTools MCP](firefox-devtools-mcp.md)). AIDA does *consume* tools via MCP, like family 9, but as an **end-to-end domain agent**.
-- ⚠️ **Security/ethics**: containerized execution recommended; classic offensive-agent risks (destructive commands, false positives, exfiltration). Authorized testing only.
-- Same author's ecosystem: **Neo-AI** (AI assistant for the Linux terminal) → candidate note.
-- 🔎 **To dig into — backend component**: `aida.py` authenticates to a `BACKEND_API_URL` via a token obtained through **interactive login** (`.aida/api-key`, valid 1 year). AIDA is therefore not 100% autonomous/local: there is an **AIDA service** on the server side (exact role, free status, exchanged data to verify).
-- Alpha status → features and stability evolving.
+- **Family 10 (domain-specialized autonomous agents)**: an agent dedicated to a discipline (offensive security), distinct from coding agents (family 1) and "capability" MCP servers (family 9, e.g. [Firefox DevTools MCP](firefox-devtools-mcp.md)). AIDA *consumes* tools via MCP, but as an **end-to-end domain agent**.
+- ⚠️ **Autonomy by default**: in container mode, command approval defaults to **open** — the LLM runs commands against the target without per-command confirmation. Scope discipline (exclusions in the assessment, e.g. "no brute-force on /login") is a prompt, not an enforcement.
+- ⚠️ **Localhost mode removes the isolation**: the LLM acts with your shell's privileges on your real filesystem; closed approval is the only guardrail.
+- ⚠️ The project says to **run locally or on a LAN, never expose the dashboard publicly**; hardening listed by the author: Docker socket proxy, path-traversal prevention, localhost-only DB.
+- **Track record — author-reported**: the README lists CVEs found with "Claude + AIDA" (e.g. CVE-2026-49869, CVSS 10.0, Kestra; Appsmith advisories). Attribution to the tool is the author's claim; the share of human work is not stated.
+- Same author: [Neo-AI](neo-ai.md) (AI assistant for the Linux terminal). Sibling autonomous pentester: [Shannon (Keygraph)](shannon.md) (white-box, open-core).
+- Small project: ~508★, 83 forks, single maintainer plus occasional contributors.
 
 ## Source
-- Repo: https://github.com/Vasco0x4/AIDA · README: github.com/Vasco0x4/AIDA/blob/main/README.md
-- MCP directory: lobehub.com/mcp/vasco0x4-aida
+- Repo & README: https://github.com/Vasco0x4/AIDA (GitHub API: `license.spdx_id` AGPL-3.0, not archived, no redirect, last push 2026-10-21, release v1.1.0 2026-04-15)
+- `aida.py` (backend URL, token resolution, supported CLIs) and `Docs/INSTALLATION.md` (Localhost Mode)
 
-*(verified on 2026-06-15 — GitHub README + web search)*
+*(verified on 2026-11-02)*

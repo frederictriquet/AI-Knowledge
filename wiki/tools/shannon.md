@@ -38,7 +38,7 @@ Argument: filling the "364 days" between two annual pentests by integrating cont
 Finding and **proving** exploitable vulnerabilities continuously (CI/CD, before production), with a low false-positive rate thanks to validation by exploitation. Highlighted performance: **96.15%** success on the **XBOW Benchmark** (no hints, source-aware).
 
 ## Notes
-- **Family 10 (domain-specialized autonomous agents)**: the second autonomous pentester alongside [AIDA (AI-Driven Security Assessment)](aida.md). Differences: **Shannon = white-box** (analyzes source code) + **open-core** (Lite AGPL / Pro commercial) + strong benchmark, Claude/BYOK-centric; **AIDA = a 400+ toolbox via MCP**, AGPL, alpha, model-agnostic. Complementary approaches (white-box vs tooling).
+- **Family 10 (domain-specialized autonomous agents)**: the second autonomous pentester alongside [AIDA (AI-Driven Security Assessment)](aida.md). Differences: **Shannon = white-box** (analyzes source code) + **open-core** (Lite AGPL / Pro commercial) + strong benchmark, Claude/BYOK-centric; **AIDA = a tooling-driven agent via MCP** (built-in pentest container, or Exegol for 400+ tools), AGPL, v1.1.0, model-agnostic. Complementary approaches (white-box vs tooling).
 - ⚠️ An agent that **runs real exploits** → environment guardrails are essential (disposable, isolated, authorized).
 - Third-party variants seen: `unicodeveloper/shannon` (a "Automated Pentesting from Keygraph Shannon" skill), fork `IgorOffline/KeygraphHQ-shannon`. Official = `KeygraphHQ/shannon`.
 
