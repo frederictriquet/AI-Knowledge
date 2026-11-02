@@ -30,7 +30,7 @@ MCP server exposing `web_search_exa` (web search) and `web_fetch_exa` (full-page
 Giving the agent **quality web access** (semantic/neural search) for real-time research, not just library docs. Useful when the need goes beyond technical documentation.
 
 ## Notes
-- The only one in the family with a usage-based cost of its own (the Exa API), vs Context7/GitMCP/MS Learn/AWS docs which are free.
+- Usage-based cost of its own (the Exa API), like [Context7](context7.md) beyond its free 1,000 calls/month; GitMCP/MS Learn/AWS docs are free.
 - Check current Exa pricing before intensive use.
 
 ## Source
