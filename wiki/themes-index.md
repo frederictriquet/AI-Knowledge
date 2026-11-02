@@ -2,7 +2,7 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py` — do not edit by hand.
 
-171 concepts · 96 tools · each theme opens a hub page (concepts + tools).
+172 concepts · 96 tools · each theme opens a hub page (concepts + tools).
 
 ## Guides by objective (cross-cutting)
 
@@ -28,5 +28,5 @@
 | [📊 Evaluation](themes/evaluation.md) | 14 | 9 |
 | [🏁 Benchmarks](themes/benchmarks.md) | 2 | 0 |
 | [🔐 Security](themes/security.md) | 21 | 7 |
-| [⚡ Efficiency & cost](themes/efficiency-cost.md) | 5 | 15 |
+| [⚡ Efficiency & cost](themes/efficiency-cost.md) | 6 | 15 |
 | [⚖️ Governance, alignment & ops](themes/governance-alignment-ops.md) | 14 | 18 |

@@ -10,9 +10,10 @@ theme: efficiency-cost
 
 _Reducing cost and latency (routing, caching, decoding)._
 
-## Concepts (5)
+## Concepts (6)
 
 ### 🟡 Tradeoff / intermediate
+- **[Advisor strategy (executor escalates to a stronger advisor)](../concepts/advisor-strategy.md)** — a cheaper **executor** model (Sonnet, Haiku) runs the whole agentic task and, when *it* judges a decision too hard, consults a stronger **advisor** model (Opus) that reads the transcript, calls no tools and returns only a plan, a correction or a stop signal — frontier reasoning is paid for only at decision points, while the bulk of tokens is generated at executor rates.
 - **[Constrained decoding / structured output](../concepts/constrained-decoding.md)** — force the output to respect a grammar/schema (JSON, regex) by masking invalid tokens at decoding time; guarantees a parsable format (≠ "politely asking" for JSON).
 - **[Model routing & cascades](../concepts/model-routing-cascades.md)** — route each request to the cheapest model CAPABLE of handling it, or chain from small to large (cascade) with a confidence judge; sharply reduces cost at near-constant quality.
 - **[Semantic caching](../concepts/semantic-caching.md)** — cache queries, context and results by semantic similarity, used as an agent memory mechanism.
@@ -23,7 +24,7 @@ _Reducing cost and latency (routing, caching, decoding)._
 
 - **[Agent Booster](../tools/agent-booster.md)** — _MCP server / CLI_
 - **[Cavekit](../tools/cavekit.md)** — _Plugin (Claude Code) + skills_
-- **[Caveman](../tools/caveman.md)** — _Skill (Claude Code + ~30 agents)_
+- **[Caveman](../tools/caveman.md)** — _Skill + CLI suite (output style, input compression proxy, model routing, MCP) + Caveman Cloud_
 - **[cq (Shared Agent Learning)](../tools/cq.md)** — _Open standard + CLI / agent plugin / MCP server (multi-host)_
 - **[ECC](../tools/ecc.md)** — _Agent harness system (skills/agents/hooks/rules) — multi-platform, OSS + GitHub App_
 - **[Headroom](../tools/headroom.md)** — _CLI / Proxy / MCP server / Library_

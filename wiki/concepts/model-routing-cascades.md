@@ -27,3 +27,4 @@ Chen et al., 2023, *FrugalGPT: How to Use Large Language Models While Reducing C
 ## See also
 - [LLM-as-a-judge](llm-as-a-judge.md)
 - [Semantic caching](semantic-caching.md)
+- [Advisor strategy](advisor-strategy.md) — the executor itself escalates mid-task to a stronger model that advises rather than answers

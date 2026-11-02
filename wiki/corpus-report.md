@@ -2,7 +2,7 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py`.
 
-**171 concepts** total.
+**172 concepts** total.
 
 ## By theme
 
@@ -18,7 +18,7 @@
 - 📊 Evaluation : 14
 - 🏁 Benchmarks : 2  ⚠️ _thin coverage_
 - 🔐 Security : 21
-- ⚡ Efficiency & cost : 5
+- ⚡ Efficiency & cost : 6
 - ⚖️ Governance, alignment & ops : 14
 
 ## Concepts without `source_url` (0)
