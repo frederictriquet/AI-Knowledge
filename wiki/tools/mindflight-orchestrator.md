@@ -38,7 +38,7 @@ Industrializing AI in an enterprise beyond isolated pilots: customer/employee ch
 
 ## Notes
 - The only **non-coding** tool in the census at this stage: "enterprise orchestration / automation" family, distinct from the dev tools.
-- Conceptual competitors/neighbors: n8n (+ AI), Make, Zapier AI, watsonx Orchestrate (IBM), Microsoft Copilot Studio.
+- Conceptual competitors/neighbors: [n8n](n8n.md) (+ AI), Make, Zapier AI, watsonx Orchestrate (IBM), Microsoft Copilot Studio.
 - To dig into: real pricing, deployment (cloud/on-prem), scope of self-hosting.
 
 ## Source

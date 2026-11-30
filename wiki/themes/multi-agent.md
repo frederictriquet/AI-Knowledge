@@ -25,9 +25,10 @@ _Orchestrating and structuring multiple agents._
 - **[Multi-agent structures: hierarchical / holonic / coalition / team](../concepts/multi-agent-structures.md)** — four ways to organize agents: a chain of command, a whole-and-part arrangement, a temporary alliance, or an interdependent team.
 - **[Types of AI agent orchestration](../concepts/orchestration-types.md)** — four ways to distribute decision-making across agents: a single leader, a leaderless collective, hierarchical layers, or organizations that collaborate without sharing data.
 
-## Tools (20)
+## Tools (22)
 
 - **[AutoGen / AG2](../tools/autogen-ag2.md)** — _Python conversational multi-agent framework (two lineages + a successor)_
+- **[Claude Security plugin (Anthropic)](../tools/claude-security-plugin.md)** — _Claude Code plugin (skills, agents, hooks, mod) + `claude-security` shell command + GitHub Action_
 - **[Conductor](../tools/conductor.md)** — _Mac desktop app (coding-agent orchestrator)_
 - **[CrewAI](../tools/crewai.md)** — _Framework (Python library) + cloud platform_
 - **[Crystal](../tools/crystal.md)** — _Desktop application (Electron) — agent orchestrator_
@@ -42,6 +43,7 @@ _Orchestrating and structuring multiple agents._
 - **[Pheromind](../tools/pheromind.md)** — _Multi-agent orchestration framework (swarm)_
 - **[Ruflo](../tools/ruflo.md)** — _Multi-agent orchestration meta-harness / framework for Claude (open source, npm)_
 - **[Sculptor](../tools/sculptor.md)** — _Mac desktop app — agent orchestrator_
+- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with parallel sub-agents) + Node validators_
 - **[Sim (Sim Studio)](../tools/sim.md)** — _Visual agent-workflow builder — open-source + Cloud_
 - **[Supacode](../tools/supacode.md)** — _Native macOS desktop application (coding-agent orchestrator)_
 - **[Superset (superset-sh)](../tools/superset.md)** — _Desktop application (coding-agent orchestrator)_

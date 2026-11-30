@@ -34,3 +34,4 @@ Wang et al., 2024, *Executable Code Actions Elicit Better LLM Agents*, arXiv:240
 - [tool-calling](tool-calling.md)
 - [tool-grounding](tool-grounding.md)
 - [chain-of-thought](chain-of-thought.md)
+- [code-execution-with-mcp](code-execution-with-mcp.md)

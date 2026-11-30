@@ -2,23 +2,23 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py`.
 
-**172 concepts** total.
+**176 concepts** total.
 
 ## By theme
 
 - 🧱 Agent fundamentals : 14
 - 🧠 Reasoning & planning : 22
 - ✍️ Prompting : 23
-- 🔧 Tools & function calling : 11
+- 🔧 Tools & function calling : 12
 - 📚 RAG & context : 15
 - 💾 Memory : 5
 - 👥 Multi-agent : 9
-- 🔌 Interop protocols : 5
+- 🔌 Interop protocols : 6
 - 🛠️ Frameworks & tooling : 11
 - 📊 Evaluation : 14
-- 🏁 Benchmarks : 2  ⚠️ _thin coverage_
+- 🏁 Benchmarks : 3
 - 🔐 Security : 21
-- ⚡ Efficiency & cost : 6
+- ⚡ Efficiency & cost : 7
 - ⚖️ Governance, alignment & ops : 14
 
 ## Concepts without `source_url` (0)

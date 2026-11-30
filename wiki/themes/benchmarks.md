@@ -10,10 +10,11 @@ theme: benchmarks
 
 _Test sets and standardized metrics._
 
-## Concepts (2)
+## Concepts (3)
 
 ### 🟡 Tradeoff / intermediate
 - **[Agent & LLM benchmarks (reference)](../concepts/benchmarks-agents.md)** — four reference benchmarks (SWE-bench, τ-bench, GAIA, WebArena) that measure agents on realistic, long, tool-using tasks — and where, consistently, they remain far below human performance.
+- **[False-premise pushback (BullshitBench)](../concepts/false-premise-pushback.md)** — false-premise pushback is a model's ability to notice that a plausible-sounding question rests on something that does not exist or does not apply, and to say so instead of answering it confidently; BullshitBench measures it on 100 deliberately broken questions graded by a three-model judge panel.
 - **[Why agent benchmarks matter](../concepts/why-benchmarks-matter.md)** — public agent benchmarks (SWE-bench, τ-bench, GAIA, WebArena) are the quantified, reproducible reminder that on **real, long-horizon, tool-using** tasks, frontier agents still fail by a wide margin — and they define *where* to look in order to improve.
 
 ## Tools (0)

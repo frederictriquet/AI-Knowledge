@@ -10,10 +10,11 @@ theme: efficiency-cost
 
 _Reducing cost and latency (routing, caching, decoding)._
 
-## Concepts (6)
+## Concepts (7)
 
 ### 🟡 Tradeoff / intermediate
 - **[Advisor strategy (executor escalates to a stronger advisor)](../concepts/advisor-strategy.md)** — a cheaper **executor** model (Sonnet, Haiku) runs the whole agentic task and, when *it* judges a decision too hard, consults a stronger **advisor** model (Opus) that reads the transcript, calls no tools and returns only a plan, a correction or a stop signal — frontier reasoning is paid for only at decision points, while the bulk of tokens is generated at executor rates.
+- **[Code execution with MCP (Code Mode)](../concepts/code-execution-with-mcp.md)** — instead of exposing every MCP tool to the model as a direct tool call, present the connected servers as a **code API** and give the agent one tool that runs code in a sandbox: it loads only the tool definitions it needs, chains calls in code, and only what the script logs or returns comes back into the context.
 - **[Constrained decoding / structured output](../concepts/constrained-decoding.md)** — force the output to respect a grammar/schema (JSON, regex) by masking invalid tokens at decoding time; guarantees a parsable format (≠ "politely asking" for JSON).
 - **[Model routing & cascades](../concepts/model-routing-cascades.md)** — route each request to the cheapest model CAPABLE of handling it, or chain from small to large (cascade) with a confidence judge; sharply reduces cost at near-constant quality.
 - **[Semantic caching](../concepts/semantic-caching.md)** — cache queries, context and results by semantic similarity, used as an agent memory mechanism.

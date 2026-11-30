@@ -37,12 +37,18 @@ _Threats, injections and defense of LLM systems._
 - **[OWASP Top 10 LLM & agentic threats](../concepts/owasp-llm-agentic.md)** — the de facto standard security reference: a shared taxonomy of LLM risks, extended by a section specific to agentic threats.
 - **[Spotlighting](../concepts/spotlighting.md)** — explicitly mark untrusted data in the prompt so the model distinguishes "instructions" from "data" and does not execute injected content.
 
-## Tools (7)
+## Tools (13)
 
 - **[AIDA (AI-Driven Security Assessment)](../tools/aida.md)** — _Autonomous pentest agent (CLI + web dashboard)_
 - **[Burp Suite MCP Server (PortSwigger)](../tools/burp-mcp-server.md)** — _MCP server / Burp Suite extension (Kotlin)_
+- **[Claude Security plugin (Anthropic)](../tools/claude-security-plugin.md)** — _Claude Code plugin (skills, agents, hooks, mod) + `claude-security` shell command + GitHub Action_
+- **[Codex Security (OpenAI)](../tools/codex-security.md)** — _CLI (cs / codex-security) + TypeScript SDK + Codex plugin + GitHub Action; hosted Daybreak Defense Factory_
 - **[ECC](../tools/ecc.md)** — _Agent harness system (skills/agents/hooks/rules) — multi-platform, OSS + GitHub App_
 - **[MCP Kali Server](../tools/mcp-kali-server.md)** — _MCP server (command-execution bridge to Kali Linux)_
 - **[MCP ZAP Server](../tools/mcp-zap-server.md)** — _MCP server — OWASP ZAP operator_
+- **[PyRIT (Microsoft)](../tools/pyrit.md)** — _Python framework + CLI scanner (pyrit_scan, pyrit_shell) + browser GUI (CoPyRIT)_
+- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with parallel sub-agents) + Node validators_
+- **[security-guidance (Claude Code plugin)](../tools/security-guidance.md)** — _Claude Code plugin (hooks: Edit/Write, Stop, git commit/push) + Agent SDK reviewer_
 - **[Shannon (Keygraph)](../tools/shannon.md)** — _Autonomous CLI agent (white-box AI pentester)_
+- **[SkillSpector (NVIDIA)](../tools/skillspector.md)** — _CLI + Python library (LangGraph workflow); optional MCP server; Pi and OpenCode extensions; Docker image_
 - **[Snyk MCP (the Snyk CLI's MCP server)](../tools/snyk-mcp.md)** — _MCP server (built into the Snyk CLI) — defensive security / AppSec_

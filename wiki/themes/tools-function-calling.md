@@ -10,9 +10,10 @@ theme: tools-function-calling
 
 _Giving an agent tools and refining the agent-computer interface._
 
-## Concepts (11)
+## Concepts (12)
 
 ### 🔴 Substance / core
+- **[Agent Skills (SKILL.md and progressive disclosure)](../concepts/agent-skills.md)** — a skill is a folder (`SKILL.md` plus optional scripts, references and assets) that packages procedural know-how for an agent and loads in three stages (name and description always, body on activation, bundled files on demand), so dozens of installed skills cost little context until one is used.
 - **[CodeAct (code as action space)](../concepts/codeact.md)** — the agent emits **executable Python code** as its action, instead of rigid JSON tool calls.
 - **[Computer-use & GUI agents](../concepts/computer-use-gui-agents.md)** — driving a browser or an OS like a human, via **screenshots** as input and **actions** (click, type, scroll) as output.
 - **[The canonical framework: Agent = LLM + Planning + Memory + Tools](../concepts/canonical-agent-architecture.md)** — the reference decomposition of an autonomous agent: an LLM plays the role of the brain (controller), supported by three components — planning, memory and tool use.
@@ -29,11 +30,13 @@ _Giving an agent tools and refining the agent-computer interface._
 ### 🟢 Overview / introductory
 - **[Tool calling / function calling](../concepts/tool-calling.md)** — the model emits a structured call (JSON + tool_call_id) that your code executes, then whose result it feeds back in.
 
-## Tools (6)
+## Tools (8)
 
 - **[Chrome DevTools MCP](../tools/chrome-devtools-mcp.md)** — _MCP server (browser automation)_
 - **[Computer use (Anthropic / Claude)](../tools/computer-use.md)** — _Model capability/tool (Anthropic API) + open-source reference implementation_
+- **[FastMCP](../tools/fastmcp.md)** — _Python library (MCP server/client/apps framework) + CLI; TypeScript counterpart; FastMCP Gateway web service_
 - **[Firefox DevTools MCP](../tools/firefox-devtools-mcp.md)** — _MCP server (browser automation / inspection)_
 - **[Playwright MCP](../tools/playwright-mcp.md)** — _MCP server (browser automation)_
 - **[Puppeteer MCP](../tools/puppeteer-mcp.md)** — _MCP server (browser automation)_
 - **[Serena](../tools/serena.md)** — _MCP server / coding-agent toolkit_
+- **[SkillSpector (NVIDIA)](../tools/skillspector.md)** — _CLI + Python library (LangGraph workflow); optional MCP server; Pi and OpenCode extensions; Docker image_

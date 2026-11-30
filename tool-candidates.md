@@ -68,7 +68,7 @@ List of candidates **complementary** to the census ([`tools-hub.md`](wiki/tools-
 - [x] **Turbopuffer** — serverless vector database
 
 ## 6 — Enterprise orchestration & automation
-- [ ] **n8n** — open-source automation (+ AI)
+- [x] **n8n** — fair-code automation (+ AI)
 - [ ] **Make** — no-code automation
 - [ ] **Zapier (AI)** — consumer automation + agents
 - [ ] **Activepieces** — open-source automation
@@ -117,7 +117,6 @@ List of candidates **complementary** to the census ([`tools-hub.md`](wiki/tools-
 - [ ] **Nuclei MCP** — vulnerability scanning (offensive/def.)
 - [ ] **Metasploit MCP** — exploitation (offensive)
 - [ ] **CodeQL** — code analysis (defensive)
-- [ ] **Trivy** — container/dependency scanning (defensive)
 
 ## 9c — Computer / desktop control
 - [ ] **OpenAI Operator / computer use** — agent that drives a browser/computer
@@ -153,13 +152,28 @@ List of candidates **complementary** to the census ([`tools-hub.md`](wiki/tools-
 - [ ] **PagerDuty AIOps** / **Datadog Bits AI** — AIOps incumbents (correlation/incident)
 - [ ] **Pulumi AI** — AI-assisted IaC (infra deployment)
 
+## UI & frontend design skills — generate code family
+*Already added & verified: Hallmark. Remaining candidates, as cited in Hallmark's README "Inspired by" list (names and URLs only, nothing verified):*
+- [ ] **frontend-design** — Anthropic's official Claude Code plugin (https://github.com/anthropics/claude-code/tree/main/plugins/frontend-design)
+- [ ] **Impeccable** — design skill (https://github.com/pbakaus/impeccable)
+- [ ] **UI UX Pro Max** — design skill (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [ ] **taste-skill** — design skill (https://github.com/Leonxlnx/taste-skill)
+- [ ] **Open Design** — https://github.com/nexu-io/open-design
+- [ ] **Kami** — https://github.com/tw93/kami
+- [ ] **huashu-design** — https://github.com/alchaincyf/huashu-design
+- [ ] **Emil Kowalski's skills** — https://github.com/emilkowalski/skills
+- [ ] **Web Interface Guidelines** (Vercel Labs) — https://github.com/vercel-labs/web-interface-guidelines
+
 ---
 
 ## Leads for NEW families (broadening beyond pure dev)
 - [x] **12. LLM evaluation / observability** — Langfuse, LangSmith, Braintrust, Helicone, Arize Phoenix ✅ *added to [AI in a product](wiki/guides/ai-in-production.md), family 8 (LLMOps)*
 - [x] **13. LLM gateways / routers** — **OpenRouter**, **LiteLLM**, **Portkey**, **Requesty** ✅ *added to [AI in a product](wiki/guides/ai-in-production.md), family 9 (verified on 2026-06-16)*
 - [ ] **14. Voice agents** — (to define if relevant)
+  - [ ] **VoiceStudio** (https://github.com/debpalash/voicestudio) — local voice generation app (cloning, voice design, dubbing, dictation, transcription), not a voice agent; exposes an MCP server. Open-core: app AGPL-3.0, closed-source Pro build ($99/year launch price, $199 list). ⚠️ Default OmniVoice weights are CC-BY-NC (non-commercial), outside both the AGPL and the Pro licence. ⚠️ MCP default `OMNIVOICE_MCP_OUTPUT_MODE=resources` returns the WAV as base64 in the tool result; `files` + `OMNIVOICE_MCP_BASE_PATH` keep audio out of the context. 116.9k stars in 7.5 months and "strategic sponsors" owned by the core team: to weight. *(seen on 2026-11-23, no note)*
 - [ ] **15. Image / video generation** — (probably out of scope)
+- [ ] **16. Business & social action MCP servers** — servers that act on a business or social account on the user's behalf (no family yet)
+  - [ ] **linkedin-mcp-server** (https://github.com/souravdasbiswas/linkedin-mcp-server) — official LinkedIn API: own profile, post, delete, comment, react, image upload, events. MIT, no LLM; needs your own LinkedIn developer app (client ID + secret). ⚠️ Inactive since 2026-03-23 (v0.1.0, 21 stars, `git clone` only; the npm name `linkedin-mcp-server` is another package). ⚠️ Unmerged fixes: scopes split on spaces (`oauth2.ts`) while LinkedIn reportedly returns commas (PRs #3/#6); post text not escaped, so a parenthesis silently truncates the post (PR #7). README says tools follow granted scopes, `server.ts` registers them all; `linkedin_upload_image` reads any absolute path; public by default, no confirmation step; tokens in plain SQLite (`~/.linkedin-mcp/tokens.db`). *(seen on 2026-11-26, no note)*
 
 ---
 

@@ -27,7 +27,7 @@ _Frameworks and libraries for building agents._
 - **[OpenAI Swarm](../concepts/openai-swarm.md)** — an OpenAI framework where each agent is a specialized unit and control is passed from one agent to another (handoff) over the course of the conversation.
 - **[Semantic Kernel](../concepts/semantic-kernel.md)** — Microsoft's agent SDK, with two built-in agent types (chat-completion and assistant) and a Process Framework to orchestrate step-based workflows.
 
-## Tools (34)
+## Tools (36)
 
 - **[AutoGen / AG2](../tools/autogen-ag2.md)** — _Python conversational multi-agent framework (two lineages + a successor)_
 - **[BMAD-METHOD](../tools/bmad-method.md)** — _Framework / methodology (AI agents for the IDE)_
@@ -38,6 +38,7 @@ _Frameworks and libraries for building agents._
 - **[Crystal](../tools/crystal.md)** — _Desktop application (Electron) — agent orchestrator_
 - **[deepagents (Deep Agents)](../tools/deepagents.md)** — _Python library (+ JS/TS) — agent harness_
 - **[ECC](../tools/ecc.md)** — _Agent harness system (skills/agents/hooks/rules) — multi-platform, OSS + GitHub App_
+- **[FastMCP](../tools/fastmcp.md)** — _Python library (MCP server/client/apps framework) + CLI; TypeScript counterpart; FastMCP Gateway web service_
 - **[Flowise](../tools/flowise.md)** — _Visual LLM app/agent builder (low-code) — open-source + Cloud_
 - **[GitHub Spec Kit](../tools/spec-kit.md)** — _CLI toolkit (spec-driven development)_
 - **[gstack](../tools/gstack.md)** — _Open-source skill/workflow suite for AI coding agents (Claude Code and compatibles)_
@@ -47,6 +48,7 @@ _Frameworks and libraries for building agents._
 - **[LlamaIndex](../tools/llamaindex.md)** — _Python + TS framework (data/RAG + agents) + managed LlamaCloud/LlamaParse platform_
 - **[Mastra](../tools/mastra.md)** — _TypeScript/JS agent framework + Mastra Cloud (deployment)_
 - **[Multica](../tools/multica.md)** — _\"Managed agents\" platform (coding-agent orchestration)_
+- **[n8n](../tools/n8n.md)** — _Workflow automation platform with AI agent nodes (visual editor + code steps): self-hosted or n8n Cloud_
 - **[Neo-AI](../tools/neo-ai.md)** — _CLI — AI assistant for the Linux terminal_
 - **[oh-my-pi (omp)](../tools/oh-my-pi.md)** — _CLI / TUI (terminal coding agent)_
 - **[OpenAI Agents SDK](../tools/openai-agents-sdk.md)** — _Python + TypeScript SDK (lightweight agents)_

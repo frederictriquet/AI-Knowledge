@@ -32,14 +32,17 @@ _Measuring quality: evals, LLM judges, error analysis._
 ### 🟢 Overview / introductory
 - **[RAG (Retrieval-Augmented Generation)](../concepts/rag.md)** — instead of answering from its training memory alone, the LLM **retrieves relevant passages from an external store** and injects them into the context to ground its answer on sources.
 
-## Tools (9)
+## Tools (12)
 
 - **[Arize Phoenix / Arize AX](../tools/phoenix-arize.md)** — _Open-source library/app (Phoenix) + SaaS web service (Arize AX)_
 - **[Braintrust](../tools/braintrust.md)** — _Web service (SaaS) + SDK_
 - **[CodeRabbit](../tools/coderabbit.md)** — _Web service (GitHub/GitLab app) + IDE / CLI_
+- **[Codex Security (OpenAI)](../tools/codex-security.md)** — _CLI (cs / codex-security) + TypeScript SDK + Codex plugin + GitHub Action; hosted Daybreak Defense Factory_
 - **[Cursor BugBot](../tools/cursor-bugbot.md)** — _Web service (GitHub app)_
 - **[dupehound](../tools/dupehound.md)** — _CLI / MCP server_
 - **[Greptile](../tools/greptile.md)** — _Web service (GitHub app)_
+- **[Hallmark](../tools/hallmark.md)** — _Skill / Plugin (web design) + Node CLI linter_
 - **[Langfuse](../tools/langfuse.md)** — _Web service (cloud) + open-source self-host_
 - **[LangSmith](../tools/langsmith.md)** — _Web service (SaaS) + SDK_
+- **[PyRIT (Microsoft)](../tools/pyrit.md)** — _Python framework + CLI scanner (pyrit_scan, pyrit_shell) + browser GUI (CoPyRIT)_
 - **[Sentry Seer](../tools/sentry-seer.md)** — _Web service (Sentry add-on)_

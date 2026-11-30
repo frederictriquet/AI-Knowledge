@@ -41,8 +41,9 @@ _Crafting and optimizing prompts (techniques, in-context learning)._
 - **[What is prompt engineering](../concepts/prompt-engineering.md)** — the discipline of designing and iteratively refining the text instructions given to an LLM to steer its output.
 - **[Zero-shot prompting](../concepts/zero-shot-prompting.md)** — asking an LLM to perform a task without providing any example, relying solely on its pre-trained knowledge.
 
-## Tools (3)
+## Tools (4)
 
 - **[GitHub Spec Kit](../tools/spec-kit.md)** — _CLI toolkit (spec-driven development)_
 - **[GSD (Get Shit Done)](../tools/gsd.md)** — _Meta-prompting / spec-driven development framework for coding agents (a layer on top of Claude Code & others)_
+- **[Hallmark](../tools/hallmark.md)** — _Skill / Plugin (web design) + Node CLI linter_
 - **[Ponytail](../tools/ponytail.md)** — _Skill / Plugin (multi-agent)_
