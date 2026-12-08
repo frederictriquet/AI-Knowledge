@@ -13,7 +13,7 @@ description: "OKF entry point of the wiki: concepts (concepts/) + tool census (t
 
 - **Guides by objective** (5) → [`guides/`](guides/) · cross-cutting, task-oriented paths
 - **Concepts** (176) → [`concepts/`](concepts/) · index: [themes-index.md](themes-index.md)
-- **Tools** (105) → [`tools/`](tools/) · hub & legend: [tools-hub.md](tools-hub.md)
+- **Tools** (108) → [`tools/`](tools/) · hub & legend: [tools-hub.md](tools-hub.md)
   - by subject: [generate code with AI](guides/generate-code-with-ai.md) · [AI in production](guides/ai-in-production.md) · [AI for non-coders](guides/ai-for-non-coders.md)
 
 ## Reserved files (OKF)

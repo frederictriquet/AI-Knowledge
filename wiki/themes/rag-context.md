@@ -33,9 +33,10 @@ _Augmenting the model through retrieval and managing context._
 - **[Chunking strategies](../concepts/chunking-strategies.md)** — four families of chunking, from the most mechanical (fixed size) to the most costly (semantic, agentic), to be chosen according to the document's structure.
 - **[Reports over RAG (RAG as a feature, not a benefit)](../concepts/reports-over-rag.md)** — Liu predicts a shift from "question-answer" RAG toward **report generation**, because the value of a report (decision support) far exceeds the time saved finding an answer.
 
-## Tools (22)
+## Tools (24)
 
 - **[Agent Booster](../tools/agent-booster.md)** — _MCP server / CLI_
+- **[Aider](../tools/aider.md)** — _CLI_
 - **[Ansvar Compliance MCP (suite)](../tools/ansvar-compliance-mcp.md)** — _Suite of MCP servers (regulatory / legal data sources)_
 - **[AWS Documentation MCP](../tools/aws-documentation-mcp.md)** — _Local MCP server (official AWS docs)_
 - **[Chroma (ChromaDB)](../tools/chroma.md)** — _Vector database (library + server + Cloud SaaS)_
@@ -46,6 +47,7 @@ _Augmenting the model through retrieval and managing context._
 - **[GitMCP](../tools/gitmcp.md)** — _Remote MCP server (GitHub repo → MCP)_
 - **[Graphify](../tools/graphify.md)** — _Skill + CLI (AI coding assistants: Claude Code, Cursor, Codex, Gemini CLI…)_
 - **[GraphMind](../tools/graphmind.md)** — _Desktop application / MCP server / CLI_
+- **[Jevgrep](../tools/jevgrep.md)** — _CLI + Skill_
 - **[LanceDB](../tools/lancedb.md)** — _Embedded open-source vector database (Apache 2.0) + cloud/Enterprise_
 - **[LlamaIndex](../tools/llamaindex.md)** — _Python + TS framework (data/RAG + agents) + managed LlamaCloud/LlamaParse platform_
 - **[Microsoft Learn MCP](../tools/microsoft-learn-mcp.md)** — _Remote MCP server (official Microsoft docs)_

@@ -2,7 +2,7 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py` — do not edit by hand.
 
-176 concepts · 105 tools · each theme opens a hub page (concepts + tools).
+176 concepts · 108 tools · each theme opens a hub page (concepts + tools).
 
 ## Guides by objective (cross-cutting)
 
@@ -20,13 +20,13 @@
 | [🧠 Reasoning & planning](themes/reasoning-planning.md) | 22 | 1 |
 | [✍️ Prompting](themes/prompting.md) | 23 | 4 |
 | [🔧 Tools & function calling](themes/tools-function-calling.md) | 12 | 8 |
-| [📚 RAG & context](themes/rag-context.md) | 15 | 22 |
+| [📚 RAG & context](themes/rag-context.md) | 15 | 24 |
 | [💾 Memory](themes/memory.md) | 5 | 11 |
 | [👥 Multi-agent](themes/multi-agent.md) | 9 | 22 |
 | [🔌 Interop protocols](themes/interop-protocols.md) | 6 | 2 |
-| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 36 |
+| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 38 |
 | [📊 Evaluation](themes/evaluation.md) | 14 | 12 |
 | [🏁 Benchmarks](themes/benchmarks.md) | 3 | 0 |
 | [🔐 Security](themes/security.md) | 21 | 13 |
-| [⚡ Efficiency & cost](themes/efficiency-cost.md) | 7 | 15 |
+| [⚡ Efficiency & cost](themes/efficiency-cost.md) | 7 | 16 |
 | [⚖️ Governance, alignment & ops](themes/governance-alignment-ops.md) | 14 | 18 |

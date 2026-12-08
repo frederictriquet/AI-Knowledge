@@ -27,8 +27,10 @@ _Frameworks and libraries for building agents._
 - **[OpenAI Swarm](../concepts/openai-swarm.md)** — an OpenAI framework where each agent is a specialized unit and control is passed from one agent to another (handoff) over the course of the conversation.
 - **[Semantic Kernel](../concepts/semantic-kernel.md)** — Microsoft's agent SDK, with two built-in agent types (chat-completion and assistant) and a Process Framework to orchestrate step-based workflows.
 
-## Tools (36)
+## Tools (38)
 
+- **[Aider](../tools/aider.md)** — _CLI_
+- **[Archify](../tools/archify.md)** — _Skill + CLI (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Devin…)_
 - **[AutoGen / AG2](../tools/autogen-ag2.md)** — _Python conversational multi-agent framework (two lineages + a successor)_
 - **[BMAD-METHOD](../tools/bmad-method.md)** — _Framework / methodology (AI agents for the IDE)_
 - **[Cavekit](../tools/cavekit.md)** — _Plugin (Claude Code) + skills_
