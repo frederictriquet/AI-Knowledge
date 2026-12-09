@@ -40,4 +40,4 @@ A fast, provider-agnostic alternative to Claude Code / Codex / aider for people 
 - **Alternatives**: [Continue](continue.md), Claude Code, OpenAI Codex, aider, [Kilo Code](kilo-code.md), opencode. omp's angle vs these = provider breadth + an aggressively token-optimized harness.
 
 ## Source
-https://omp.sh/ · https://github.com/can1357/oh-my-pi (LICENSE = MIT; README: providers/auth, harness) · https://omp.sh/docs/providers. *(verified on 2026-07-15)*
+https://omp.sh/ · https://github.com/can1357/oh-my-pi (LICENSE = MIT; README: providers/auth, harness) · https://omp.sh/docs/providers. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

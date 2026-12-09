@@ -36,4 +36,4 @@ The choice when **output reliability** is paramount: Pydantic validation at runt
 - Often combined with other frameworks rather than opposed to them.
 
 ## Source
-https://ai.pydantic.dev/ · github.com/pydantic/pydantic-ai (LICENSE MIT, providers, v1.107) · https://pydantic.dev/pricing (Logfire). *(verified on 2026-06-16)*
+https://ai.pydantic.dev/ · github.com/pydantic/pydantic-ai (LICENSE MIT, providers, v1.107) · https://pydantic.dev/pricing (Logfire). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://pydantic.dev/pricing)*

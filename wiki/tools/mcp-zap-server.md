@@ -41,4 +41,4 @@ Letting an agent drive ZAP scans conversationally but **within guardrails** (sco
 ## Source
 - Repository: https://github.com/dtkmn/mcp-zap-server · directories: glama.ai, mcpservers.org
 
-*(verified on 2026-06-15 — GitHub README + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

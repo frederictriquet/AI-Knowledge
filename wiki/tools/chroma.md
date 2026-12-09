@@ -48,4 +48,4 @@ The retrieval engine of a RAG system: index documents (as embeddings + metadata)
 - Product page: https://www.trychroma.com/products/chromadb · site: https://www.trychroma.com/
 - 2026 pricing comparisons: pecollective, modern-datatools
 
-*(verified on 2026-06-15 — official product page + web search)*
+*(verified on 2026-12-08 — official pages: https://www.trychroma.com/pricing)*

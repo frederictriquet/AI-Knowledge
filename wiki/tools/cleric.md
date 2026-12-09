@@ -38,4 +38,4 @@ Reduce MTTR: correlate logs/metrics/traces to diagnose in minutes, keep an audit
 ## Source
 - Site: https://cleric.ai/
 
-*(verified on 2026-06-18 — official site + web search)*
+*(verified on 2026-12-08 — official pages: https://cleric.ai/)*

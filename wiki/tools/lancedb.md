@@ -35,4 +35,4 @@ The **local-first / edge / batch ML pipelines** choice: no server infra to manag
 - Vs [Chroma](chroma.md) (also embedded, often in memory, ≤ ~1M vectors, good metadata filtering); vs server databases ([Qdrant](qdrant.md)/[Weaviate](weaviate.md)/[Milvus](milvus.md)) that require a cluster/managed setup.
 
 ## Source
-https://lancedb.com · https://docs.lancedb.com (indexing/storage/enterprise) · LICENSE Apache 2.0 (github.com/lancedb/lancedb + /lance) · embeddings registry (source code). *(verified on 2026-06-16; Cloud/Enterprise prices not public; scale figures = marketing)*
+https://lancedb.com · https://docs.lancedb.com (indexing/storage/enterprise) · LICENSE Apache 2.0 (github.com/lancedb/lancedb + /lance) · embeddings registry (source code). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

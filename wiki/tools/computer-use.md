@@ -3,7 +3,7 @@ tool: "Computer use (Anthropic / Claude)"
 title: "Computer use (Anthropic / Claude)"
 themes: [tools-function-calling]
 type: "Model capability/tool (Anthropic API) + open-source reference implementation"
-url: https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool
+url: https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
 pricing_model: "Proprietary (Anthropic API), usage-based; demo code open-source"
 llm_cost: "Resold by usage / pay-as-you-go via the Anthropic API — it's the Claude model itself that acts, so billed in tokens (text AND images: each screenshot consumes ~1000–1800 input tokens)"
 objectives: [production]
@@ -26,7 +26,7 @@ It's a **capability/tool of the Claude model**, exposed as a Messages API tool (
 
 The feature is **in beta** and requires a beta header (`computer-use-2025-11-24` or `computer-use-2025-01-24` depending on the model). The cycle is a client-side **agent loop**: Claude returns actions (`screenshot`, click, keypress, etc.), your code runs them in an environment (often a virtual desktop), returns the new screenshot, and so on. It's a **client-side tool**: screenshots, actions and files stay with you; Anthropic processes the images in real time during the API call but does not retain them after the response (Zero Data Retention eligible).
 
-Anthropic provides an **open-source reference implementation**: the Docker `computer-use-demo` in the `anthropics/anthropic-quickstarts` repo (container, tool implementation, agent loop, web interface). Also available via Amazon Bedrock and Google Vertex AI.
+Anthropic provides an **open-source reference implementation**: the Docker `computer-use-demo` in the `anthropics/claude-quickstarts` repo (container, tool implementation, agent loop, web interface). Also available via Amazon Bedrock and Google Vertex AI.
 
 ## Pricing model
 
@@ -64,6 +64,6 @@ Major risk: **prompt injection**. Claude may follow instructions found in on-scr
 
 ## Source
 
-- Official docs "Computer use tool": https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool *(verified on 2026-06-15)*
+- Official docs "Computer use tool": https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://www.anthropic.com/pricing, https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool)*
 - Announcement "Introducing computer use": https://www.anthropic.com/news/3-5-models-and-computer-use *(verified on 2026-06-15)*
-- Reference implementation: https://github.com/anthropics/anthropic-quickstarts/tree/main/computer-use-demo *(verified on 2026-06-15)*
+- Reference implementation: https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo *(verified on 2026-06-15)*

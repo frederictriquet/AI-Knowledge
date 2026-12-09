@@ -45,4 +45,4 @@ Finding and **proving** exploitable vulnerabilities continuously (CI/CD, before 
 ## Source
 - Repo: https://github.com/KeygraphHQ/shannon · open-source: https://keygraph.io/open-source
 
-*(verified on 2026-06-15 — GitHub README + Keygraph site + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://keygraph.io/open-source, https://keygraph.io/pricing)*

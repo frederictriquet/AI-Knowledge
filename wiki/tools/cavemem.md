@@ -39,4 +39,4 @@ Give agents a **durable memory shared across sessions/tools**: what was done, de
 ## Source
 - Repo: https://github.com/JuliusBrussee/cavemem
 
-*(verified on 2026-06-15 — GitHub README)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

@@ -42,4 +42,4 @@ Route/optimize multi-model calls with an **EU sovereignty angle** (EU servers, G
 - Positioning: close to [Portkey](portkey.md) (gateway + observability + governance) but more recent and EU-first; vs [OpenRouter](openrouter.md) (US, marketplace) and [LiteLLM](litellm.md) (open-source self-host).
 
 ## Source
-https://www.requesty.ai/ · https://www.requesty.ai/pricing · https://docs.requesty.ai/features/bring-your-own-keys · https://www.requesty.ai/blog/requesty-raises-3m. *(verified on 2026-06-16; BYOK fee % not documented at the source)*
+https://www.requesty.ai/ · https://www.requesty.ai/pricing · https://docs.requesty.ai/features/bring-your-own-keys · https://www.requesty.ai/blog/requesty-raises-3m. *(verified on 2026-12-08 — official pages: https://www.requesty.ai/pricing)*

@@ -41,4 +41,4 @@ Real-time AI-assisted pentest: reconnaissance, scanning, web interaction, CTF ch
 ## Source
 - Kali page: https://www.kali.org/tools/mcp-kali-server/ · upstream repo: https://github.com/Wh0am123/MCP-Kali-Server
 
-*(verified on 2026-06-15 — official Kali page + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

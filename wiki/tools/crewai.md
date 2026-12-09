@@ -48,7 +48,7 @@ Building **general-purpose multi-agent applications**: research/analysis pipelin
 - **To dig into**: real maturity of Flows vs Crews; depth of open-source guardrails vs AMP; exact Enterprise pricing (quote-based, not public).
 
 ## Source
-- Official site: https://www.crewai.com — *(verified on 2026-06-15)*
+- Official site: https://www.crewai.com — *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://www.crewai.com/pricing)*
 - Repo: https://github.com/crewAIInc/crewAI (MIT, ~53k+ ★) — *(verified on 2026-06-15)*
 - CrewAI AMP: https://blog.crewai.com/crewai-amp-the-agent-management-platform/ — *(verified on 2026-06-15)*
 - Liza competitive survey: `liza-mas/liza/specs/architecture/competition-survey` — *(verified on 2026-06-15)*

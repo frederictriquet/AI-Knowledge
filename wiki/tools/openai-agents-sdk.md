@@ -37,4 +37,4 @@ The "**lightweight and readable**" choice when you want to compose a few agents 
 - Vs [LangGraph](langgraph.md) (graph/state, more control) and [AutoGen/AG2](autogen-ag2.md)/[CrewAI](crewai.md): "minimalist" positioning (third-party appraisal, no official OpenAI comparison).
 
 ## Source
-https://openai.github.io/openai-agents-python/ (+ /tracing, /models) · github.com/openai/openai-agents-python (LICENSE MIT) · github.com/openai/swarm (deprecated → Agents SDK). *(verified on 2026-06-16)*
+https://openai.github.io/openai-agents-python/ (+ /tracing, /models) · github.com/openai/openai-agents-python (LICENSE MIT) · github.com/openai/swarm (deprecated → Agents SDK). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

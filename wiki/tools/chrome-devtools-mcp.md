@@ -42,4 +42,4 @@ Use cases: let an agent reproduce a bug, measure a page's performance, or inspec
 ## Source
 - https://github.com/ChromeDevTools/chrome-devtools-mcp
 - https://www.npmjs.com/package/chrome-devtools-mcp
-- https://mcpservers.org/servers/github-com-chromedevtools-chrome-devtools-mcp *(verified on 2026-06-15)*
+- https://mcpservers.org/servers/github-com-chromedevtools-chrome-devtools-mcp *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

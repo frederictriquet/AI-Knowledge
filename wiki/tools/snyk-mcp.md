@@ -39,4 +39,4 @@ summary: "🛡️ **Defensive**: MCP server built into the Snyk CLI letting an a
 - Article: https://snyk.io/articles/secure-ai-coding-with-snyk-now-supporting-model-context-protocol-mcp/ · plans: https://snyk.io/plans/
 - Docs: docs.snyk.io (Snyk Studio / agentic guardrails); blog "Scan AI-generated code in Cursor with Snyk MCP"
 
-*(verified on 2026-06-15 — Snyk article + web search)*
+*(verified on 2026-12-08 — official pages: https://snyk.io/plans/)*

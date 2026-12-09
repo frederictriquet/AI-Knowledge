@@ -37,4 +37,4 @@ Bridge the gap between **planning and execution** in AI-assisted dev: maintain *
 ## Source
 - Repo: https://github.com/JuliusBrussee/cavekit
 
-*(verified on 2026-06-15 — GitHub README)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

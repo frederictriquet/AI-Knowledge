@@ -37,4 +37,4 @@ Fast, precise RCA on large systems. Customer figures (not independently verified
 ## Source
 - Site: https://traversal.com/
 
-*(verified on 2026-06-18 — official site + web search; ⚠️ homepage sometimes unreachable on fetch)*
+*(verified on 2026-12-08 — official pages: https://traversal.com/)*

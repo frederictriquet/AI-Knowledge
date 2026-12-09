@@ -35,4 +35,4 @@ Code correctly on the **AWS ecosystem** by relying on up-to-date official docs. 
 - ⚠️ Covers official AWS docs only — no guarantee of real-time freshness or coverage of recent services; does not replace checking the AWS console. Outside the AWS ecosystem, of no use.
 
 ## Source
-https://github.com/awslabs/mcp (LICENSE = Apache 2.0, `aws-documentation` server). *(verified on 2026-06-17)*
+https://github.com/awslabs/mcp (LICENSE = Apache 2.0, `aws-documentation` server). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

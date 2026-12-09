@@ -39,4 +39,4 @@ Prevent the agent from getting library APIs wrong (versions, signatures) by serv
 - Credit-based pricing depends on the volume of searches/indexed repos.
 
 ## Source
-https://ref.tools/ · https://docs.ref.tools/usage/pricing · https://github.com/ref-tools/ref-tools-mcp. *(verified on 2026-06-17)*
+https://ref.tools/ · https://docs.ref.tools/usage/pricing · https://github.com/ref-tools/ref-tools-mcp. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://docs.ref.tools/usage/pricing)*

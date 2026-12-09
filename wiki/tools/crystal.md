@@ -34,4 +34,4 @@ Parallelize the work of a coding agent (testing several approaches at once rathe
 - Maintained competitors: Conductor, Orca, Supacode; [Vibe Kanban](vibe-kanban.md) is community-maintained with low activity since its vendor shut down (2026-04).
 
 ## Source
-https://github.com/stravu/crystal · https://nimbalyst.com/crystal/ (succession announcement). *(verified on 2026-06-17)*
+https://github.com/stravu/crystal · https://nimbalyst.com/crystal/ (succession announcement). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

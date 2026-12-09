@@ -38,4 +38,4 @@ The "Rust perf + easy on-prem" choice when you want full control and **rich filt
 - Positioning: simple under ~100M vectors (single binary/Docker). Vs [Milvus](milvus.md) (distributed, higher scale but heavy ops), [Weaviate](weaviate.md) (built-in vectorization), [Pinecone](pinecone.md) (managed proprietary).
 
 ## Source
-https://qdrant.tech/pricing/ · https://qdrant.tech/documentation/cloud/inference/ · LICENSE Apache 2.0 (github.com/qdrant/qdrant) · filtering/quantization docs. *(verified on 2026-06-16; Cloud unit prices not published)*
+https://qdrant.tech/pricing/ · https://qdrant.tech/documentation/cloud/inference/ · LICENSE Apache 2.0 (github.com/qdrant/qdrant) · filtering/quantization docs. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://qdrant.tech/pricing/)*

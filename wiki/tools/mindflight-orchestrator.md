@@ -44,4 +44,4 @@ Industrializing AI in an enterprise beyond isolated pilots: customer/employee ch
 ## Source
 - Official site: https://www.mindflight.be/ (and /how-it-works/, /core-components/, docs) — automated fetch blocked (403), content retrieved via curl on 2026-06-15
 
-*(verified on 2026-06-15 — official pages via curl + web search; pricing not public)*
+*(verified on 2026-12-08 — official pages: https://www.mindflight.be/)*

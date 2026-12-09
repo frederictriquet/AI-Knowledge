@@ -34,4 +34,4 @@ Giving the agent **quality web access** (semantic/neural search) for real-time r
 - Check current Exa pricing before intensive use.
 
 ## Source
-https://github.com/exa-labs/exa-mcp-server (MIT) · https://exa.ai/. *(verified on 2026-06-17; Exa pricing to be reconfirmed at the source)*
+https://github.com/exa-labs/exa-mcp-server (MIT) · https://exa.ai/. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://exa.ai/pricing)*

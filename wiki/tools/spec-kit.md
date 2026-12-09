@@ -35,4 +35,4 @@ Structuring AI-assisted dev around durable specs (constitution → spec → plan
 - ⚠️ A methodology layer, not a magic gain: on simple tasks the spec→plan→tasks ceremony adds friction and tokens; mostly relevant on durable multi-step projects. Being "official GitHub" guarantees neither traction nor maintenance.
 
 ## Source
-https://github.com/github/spec-kit (LICENSE = MIT). *(verified on 2026-06-17)*
+https://github.com/github/spec-kit (LICENSE = MIT). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

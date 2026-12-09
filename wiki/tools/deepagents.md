@@ -48,6 +48,6 @@ Quickly building autonomous **multi-step / long-horizon** agents (deep research,
 - JS/TS version: `langchain-ai/deepagentsjs`. Docs: docs.langchain.com/deepagents.
 
 ## Source
-- Repo: https://github.com/langchain-ai/deepagents (MIT, ~25k★, GitHub API verified on 2026-06-17) · JS/TS: https://github.com/langchain-ai/deepagentsjs · docs: https://docs.langchain.com/deepagents
+- Repo: https://github.com/langchain-ai/deepagents (MIT, ~31.9k★, GitHub API verified on 2026-12-08) · JS/TS: https://github.com/langchain-ai/deepagentsjs · docs: https://docs.langchain.com/deepagents
 
-*(verified on 2026-06-17 — GitHub API [MIT license] + README)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

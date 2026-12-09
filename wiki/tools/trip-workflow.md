@@ -55,4 +55,4 @@ Shipping features with an agent while keeping the ceremony near zero — an expl
 - **Neighbours / alternatives**: [BMAD-METHOD](bmad-method.md), [gstack](gstack.md), [gsd](gsd.md), [Superpowers](superpowers.md). Recommends only two MCP servers ([Context7](context7.md) for docs, [Exa](exa-mcp.md) for search) — a defensibly minimal stance.
 
 ## Source
-https://github.com/PiLastDigit/TRIP-workflow — README v2.6.0 read in full, plus the 14 `SKILL.md` files of `skills/`. GitHub API: `license: null`, `archived: false`, no repo redirect, 597 ★ / 88 forks / 5 watchers / 18 commits / 4 open issues, last push 2026-08-03; `raw/master/LICENSE` → **404**, `/repos/…/license` → **404**. *(verified on 2026-08-10)*
+https://github.com/PiLastDigit/TRIP-workflow — README v2.6.0 read in full, plus the 14 `SKILL.md` files of `skills/`. GitHub API: `license: null`, `archived: false`, no repo redirect, 597 ★ / 88 forks / 5 watchers / 18 commits / 4 open issues, last push 2026-08-03; `raw/master/LICENSE` → **404**, `/repos/…/license` → **404**. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

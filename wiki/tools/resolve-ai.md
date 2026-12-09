@@ -36,4 +36,4 @@ Heavily automate on-call and incident response (announced target: up to ~80% aut
 ## Source
 - Site: https://resolve.ai/
 
-*(verified on 2026-06-18 — official site + web search)*
+*(verified on 2026-12-08 — official pages: https://resolve.ai/)*

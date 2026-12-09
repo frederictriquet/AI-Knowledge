@@ -42,11 +42,11 @@ Giving an agent a **drivable Firefox browser**: E2E/QA testing, scraping, reprod
 
 ## Notes
 - **Family 9 (automation/control via MCP)**: the first of its kind here — an **action** capability on an external environment, distinct from data sources ([Ansvar Compliance MCP (suite)](ansvar-compliance-mcp.md)) or codebase knowledge ([Serena](serena.md)). Category neighbours: Playwright MCP, Puppeteer MCP, Chrome DevTools MCP, computer-use.
-- ✅ **Lineage clarified** (verified via GitHub API): `freema/firefox-devtools-mcp` **redirects to `mozilla/firefox-devtools-mcp`** — the project was **transferred to Mozilla** (official maintained repo). Dual license **MIT OR Apache-2.0** confirmed (LICENSE-MIT / LICENSE-APACHE files; GitHub shows NOASSERTION because of the dual license). For long-term use, point to the Mozilla repo.
+- ✅ **Lineage clarified** (verified via GitHub API): `freema/firefox-devtools-mcp` **redirects to `mozilla/firefox-mcp`** — the project was **transferred to Mozilla** (official maintained repo). Dual license **MIT OR Apache-2.0** confirmed (LICENSE-MIT / LICENSE-APACHE files; GitHub shows NOASSERTION because of the dual license). For long-term use, point to the Mozilla repo.
 - WebDriver BiDi = modern standard (vs CDP on the Chrome side) → good inspection fidelity.
 
 ## Source
 - Repo (requested): https://github.com/freema/firefox-devtools-mcp · npm: `firefox-devtools-mcp`
-- Official Mozilla: https://github.com/mozilla/firefox-devtools-mcp · docs: firefox-source-docs.mozilla.org/ai-agent-tools/firefox-devtools-mcp.html
+- Official Mozilla: https://github.com/mozilla/firefox-mcp · docs: firefox-source-docs.mozilla.org/ai-agent-tools/firefox-devtools-mcp.html
 
-*(verified on 2026-06-15 — GitHub README + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

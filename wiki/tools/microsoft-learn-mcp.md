@@ -35,4 +35,4 @@ Coding precisely on the **Microsoft/Azure/.NET ecosystem** by relying on up-to-d
 - ⚠️ Limited to the Microsoft/Azure/.NET ecosystem and not self-hostable (MS-hosted service); outside this scope, a general-purpose doc MCP (e.g. Context7) is more relevant.
 
 ## Source
-https://learn.microsoft.com/training/support/mcp · https://learn.microsoft.com/en-us/training/support/mcp-developer-reference. *(verified on 2026-06-17)*
+https://learn.microsoft.com/training/support/mcp · https://learn.microsoft.com/en-us/training/support/mcp-developer-reference. *(verified on 2026-12-08 — official pages: https://learn.microsoft.com/en-us/training/support/mcp)*

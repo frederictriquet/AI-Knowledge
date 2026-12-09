@@ -38,4 +38,4 @@ Automating **business** processes with AI without coding (scraping, document pro
 - Proprietary no-code → lock-in vs open-source builders (Flowise, Sim).
 
 ## Source
-https://www.gumloop.com/pricing. *(verified on 2026-06-17)*
+https://www.gumloop.com/pricing. *(verified on 2026-12-08 — official pages: https://www.gumloop.com/pricing)*

@@ -36,6 +36,6 @@ Giving a lone developer maximal leverage by turning a general-purpose coding age
 - ⚠️ "600,000+ lines in 60 days" and the ~114k★ are **self-declared/viral** figures, not proof of quality; an "opinionated" solo config (fixed roles, imposed sprint) — poorly suited if your process differs, and largely redundant with Superpowers/GSD.
 
 ## Source
-- https://github.com/garrytan/gstack — official repo (README, MIT license, ≈110k★) *(verified on 2026-06-15)*
+- https://github.com/garrytan/gstack — official repo (README, MIT license, ≈110k★) *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*
 - https://raw.githubusercontent.com/liza-mas/liza/main/specs/architecture/competition-survey/mas-survey.md — positioning in the Liza survey *(verified on 2026-06-15)*
 - https://www.pulumi.com/blog/claude-code-orchestration-frameworks/ — Superpowers / GSD / GSTACK comparison *(verified on 2026-06-15)*

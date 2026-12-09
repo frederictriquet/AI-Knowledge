@@ -34,4 +34,4 @@ Giving the agent the **docs/code of a specific GitHub project** without cloning 
 - Reads mostly `llms.txt`/`readme.md`: on a repo **without** well-curated context files, usefulness drops (it does not "understand" the code, it serves what is exposed).
 
 ## Source
-https://gitmcp.io/ · https://github.com/idosal/git-mcp (Apache-2.0). *(verified on 2026-06-24 — GitHub API: Apache-2.0 license, ~8.2k★)*
+https://gitmcp.io/ · https://github.com/idosal/git-mcp (Apache-2.0). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

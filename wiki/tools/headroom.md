@@ -42,4 +42,4 @@ Fitting more useful info into the context window and **lowering the LLM bill** o
 - GitHub org `headroomlabs-ai`, images published under `ghcr.io/chopratejas/*` (author Tejas Chopra).
 
 ## Source
-- Repo: https://github.com/headroomlabs-ai/headroom — README (compression mechanics, integration modes, install), Apache 2.0 license. *(verified on 2026-06-23)*
+- Repo: https://github.com/headroomlabs-ai/headroom — README (compression mechanics, integration modes, install), Apache 2.0 license. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

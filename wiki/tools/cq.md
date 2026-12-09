@@ -41,4 +41,4 @@ Cut the waste of agents repeating each other's mistakes (failed CI, wrong API as
 - Repo: https://github.com/mozilla-ai/cq (Apache-2.0, Go, ~1.2k★) · Proposal: `docs/CQ-Proposal.md` · Blog: https://blog.mozilla.ai/cq-shared-agent-learning/
 - Verified via GitHub API (license, stars, dates) + README read directly.
 
-*(verified on 2026-06-30)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

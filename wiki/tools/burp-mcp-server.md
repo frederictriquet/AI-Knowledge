@@ -48,4 +48,4 @@ Boost manual web pentesting with AI, without leaving Burp:
 - Repo: https://github.com/PortSwigger/mcp-server · BApp Store: portswigger.net/bappstore/9952290f04ed4f628e624d0aa9dccebc
 - Context: PortSwigger "Burp AI" blog
 
-*(verified on 2026-06-15 — GitHub README + BApp Store + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

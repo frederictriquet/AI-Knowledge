@@ -35,4 +35,4 @@ The "don't add another system" answer: combine vector search, `JOIN`, `WHERE` fi
 - Stable version 0.8.0 series (to reconfirm in CHANGELOG).
 
 ## Source
-https://github.com/pgvector/pgvector (README + LICENSE PostgreSQL License). Managed availability: AWS RDS/Aurora, Supabase, Neon, Cloud SQL, Azure docs. *(verified on 2026-06-16; exact version number to reconfirm)*
+https://github.com/pgvector/pgvector (README + LICENSE PostgreSQL License). Managed availability: AWS RDS/Aurora, Supabase, Neon, Cloud SQL, Azure docs. *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

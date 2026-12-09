@@ -42,4 +42,4 @@ Standardize all your LLM calls behind a single OpenAI interface, with routing/fa
 - Alternatives: [OpenRouter](openrouter.md) (hosted gateway, resells tokens), [Portkey](portkey.md) (open-core + cloud), Cloudflare AI Gateway.
 
 ## Source
-https://www.litellm.ai/ · https://www.litellm.ai/enterprise · https://github.com/BerriAI/litellm · LICENSE = **MIT** (Copyright (c) 2023 Berri AI). *(verified on 2026-06-16; Enterprise prices not published at the source)*
+https://www.litellm.ai/ · https://www.litellm.ai/enterprise · https://github.com/BerriAI/litellm · LICENSE = **MIT** (Copyright (c) 2023 Berri AI). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://www.litellm.ai/enterprise)*

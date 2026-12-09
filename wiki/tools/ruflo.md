@@ -45,7 +45,7 @@ Build and drive autonomous multi-agent systems on top of Claude Code (or Codex):
 - Marketing claims (75% savings, 89% routing accuracy) to be taken cautiously: not independently verified, depend on usage context.
 
 ## Source
-- https://github.com/ruvnet/ruflo (official repo, MIT, tagline "leading agent meta-harness for Claude") *(verified on 2026-06-15)*
+- https://github.com/ruvnet/ruflo (official repo, MIT, tagline "leading agent meta-harness for Claude") *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*
 - https://github.com/ruvnet/ruflo/wiki — Wiki (agents, configuration) *(verified on 2026-06-15)*
 - https://deepwiki.com/ruvnet/ruflo/6.1-agent-types-and-configuration *(verified on 2026-06-15)*
 - "Liza" competitive comparison: https://raw.githubusercontent.com/liza-mas/liza/main/specs/architecture/competition-survey/mas-survey.md *(verified on 2026-06-15)*

@@ -41,4 +41,4 @@ Give a coding agent a structured map of the repo: symbol/reference navigation, *
 - Site/landing: https://colbymchenry.github.io/codegraph/
 - Repo: https://github.com/colbymchenry/codegraph
 
-*(verified on 2026-06-15 — official landing + GitHub + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

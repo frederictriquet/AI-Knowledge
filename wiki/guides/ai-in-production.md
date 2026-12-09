@@ -89,7 +89,7 @@ Putting an LLM into production is less about the model than about the **system**
 
 | Tool | Type | Eco | LLM cost | Summary |
 |---|---|:--:|:--:|---|
-| **[Computer use (Anthropic / Claude)](https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool)** · [📄](../tools/computer-use.md) | Model capability/tool (Anthropic API) + open-source reference implementation | 🔒💳 | 💸 | Anthropic API tool where **Claude itself** sees screenshots and drives mouse/keyboard; ≠ MCP: it's the model that acts → **billed in API tokens** (images included, potentially high cost). Run in an isolated environment |
+| **[Computer use (Anthropic / Claude)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool)** · [📄](../tools/computer-use.md) | Model capability/tool (Anthropic API) + open-source reference implementation | 🔒💳 | 💸 | Anthropic API tool where **Claude itself** sees screenshots and drives mouse/keyboard; ≠ MCP: it's the model that acts → **billed in API tokens** (images included, potentially high cost). Run in an isolated environment |
 
 <a id="fam-domain-specialized-autonomous-agents"></a>
 ### Domain-specialized autonomous agents

@@ -42,6 +42,6 @@ The tool itself calls no LLM and consumes no tokens: it is a browser-action exec
 - Very active project (33k+ GitHub stars, frequent releases aligned with Playwright versions).
 
 ## Source
-- https://github.com/microsoft/playwright-mcp *(verified on 2026-06-15)*
+- https://github.com/microsoft/playwright-mcp *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*
 - https://raw.githubusercontent.com/microsoft/playwright-mcp/main/LICENSE — Apache 2.0 license *(verified on 2026-06-15)*
 - https://www.npmjs.com/package/@playwright/mcp — npm package `@playwright/mcp` *(reference)*

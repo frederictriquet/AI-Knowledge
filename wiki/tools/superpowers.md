@@ -41,4 +41,4 @@ Imposing a real engineering methodology on an agent: without it, a "vanilla" Cla
 - Repo: https://github.com/obra/superpowers · Claude plugin: https://claude.com/plugins/superpowers
 - Analysis: Simon Willison, "Superpowers: How I'm using coding agents in October 2025" (simonwillison.net)
 
-*(verified on 2026-06-15 — GitHub README + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

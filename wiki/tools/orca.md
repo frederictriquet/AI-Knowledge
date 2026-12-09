@@ -53,4 +53,4 @@ Manage the work of several agents as a dashboard: launch, compare, annotate, mer
 - Official site: https://www.onorca.dev/ (and orcabuild.ai) · Docs: https://www.onorca.dev/docs
 - Repo: https://github.com/stablyai/orca
 
-*(verified on 2026-06-15 — official site + GitHub + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

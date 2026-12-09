@@ -34,4 +34,4 @@ Having an **open and configurable** coding assistant (model choice, team rules, 
 - Open-source lineage close to Cline / Roo Code (other BYOK VS Code extensions).
 
 ## Source
-https://www.continue.dev/ · acquisition announcement (continue.dev, Hacker News, Apr. 2026). *(verified on 2026-06-17; post-acquisition status evolving)*
+https://www.continue.dev/ · acquisition announcement (continue.dev, Hacker News, Apr. 2026). *(verified on 2026-12-08 — official pages: https://www.continue.dev/)*

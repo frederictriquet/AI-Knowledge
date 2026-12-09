@@ -39,6 +39,6 @@ Frame and run a software (or game) project end to end with the AI as an expert c
 - ⚠️ Traction (~49k★) and the "scale-adaptive" / "no paywall" claims are self-declared by the vendor, not proof of quality; the only documented limits in the corpus come from a competitor (Liza, biased source) — validate independently on a real project.
 
 ## Source
-- Official repo: https://github.com/bmad-code-org/BMAD-METHOD *(verified on 2026-06-15)*
+- Official repo: https://github.com/bmad-code-org/BMAD-METHOD *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*
 - Site: https://bmadcode.com — Docs: https://docs.bmad-method.org *(references cited by the repo; not re-fetched one by one)*
 - Liza comparison: https://raw.githubusercontent.com/liza-mas/liza/main/specs/architecture/competition-survey/liza-vs-bmad-comparison.md *(verified on 2026-06-15; biased source, competitor's viewpoint)*

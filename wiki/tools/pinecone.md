@@ -21,7 +21,7 @@ summary: "**Managed proprietary, zero-ops** (AWS/Azure/GCP), serverless, billion
 Cloud-only SaaS (no open-source self-host; **BYOC** option = data plane in your cloud account but operated by Pinecone). **Serverless** architecture: storage/compute separation, vectors as immutable files on object storage, stateless executors that scale up/down. Writes queryable in < 100 ms, scaling without resharding. Proprietary SDK and filter format.
 
 ## Pricing model
-Proprietary, **freemium + pay-as-you-go**. Plans (verified on 2026-06-16):
+Proprietary, **freemium + pay-as-you-go**. Plans (verified on 2026-12-08):
 - **Starter**: free — up to 2 GB, 2M write units/month, 1M read units/month, 5 indexes.
 - **Builder**: $20/month flat. **Standard**: $50/month minimum consumption. **Enterprise**: $500/month minimum.
 - Pay-as-you-go (serverless): storage **$0.33/GB/month**; reads **$16–18/M** (Standard); writes **$4–4.50/M**. (Legacy *pod-based* indexes: billed per hour per pod.)
@@ -38,4 +38,4 @@ The "zero-ops" choice when you want a production vector database without managin
 - Positioning: managed simplicity. Low-cost serverless alternative: [turbopuffer](turbopuffer.md).
 
 ## Source
-https://www.pinecone.io/pricing/ · https://docs.pinecone.io/guides/inference/understanding-inference · https://docs.pinecone.io/reference/architecture/serverless-architecture. *(verified on 2026-06-16; reads/writes prices published as ranges depending on cloud/region)*
+https://www.pinecone.io/pricing/ · https://docs.pinecone.io/guides/inference/understanding-inference · https://docs.pinecone.io/reference/architecture/serverless-architecture. *(verified on 2026-12-08 — official pages: https://www.pinecone.io/pricing/)*

@@ -42,4 +42,4 @@ Standardizing and tooling multi-agent work: same skills/hooks/rules/security acr
 - Repo: https://github.com/affaan-m/ECC (MIT license, JavaScript) · Pricing: https://ecc.tools/pricing · AgentShield: https://github.com/affaan-m/agentshield
 - Stats & code verified via the GitHub API and file reading (`src/llm/providers/`, `.cursor/hooks/`, `SPONSORING.md`, README).
 
-*(verified on 2026-06-24 — GitHub API + code reading + README)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://ecc.tools/pricing)*

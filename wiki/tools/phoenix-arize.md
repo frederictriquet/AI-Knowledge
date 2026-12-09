@@ -37,4 +37,4 @@ When you want **open standards (OpenTelemetry)** and **local, free** eval/tracin
 - The OpenInference instrumentation packages (Python/TS/Java) are reusable with other OTel backends.
 
 ## Source
-https://phoenix.arize.com/ · https://arize.com/pricing/ · repo https://github.com/Arize-ai/phoenix (README: "licensed under the terms of the Elastic License 2.0 (ELv2)"). *(verified on 2026-06-15)*
+https://phoenix.arize.com/ · https://arize.com/pricing/ · repo https://github.com/Arize-ai/phoenix (README: "licensed under the terms of the Elastic License 2.0 (ELv2)"). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://arize.com/pricing/)*

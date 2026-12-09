@@ -57,4 +57,4 @@ Strategic insight from the document: "the scheduler/orchestrator layer is becomi
 - Repository: https://github.com/liza-mas/liza · Docs: https://lizamas.mintlify.app/
 - Comparison: https://github.com/liza-mas/liza/tree/main/specs/architecture/competition-survey
 
-*(verified on 2026-06-15 — README + repo competition-survey + web search)*
+*(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*

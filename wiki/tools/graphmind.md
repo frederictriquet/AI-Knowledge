@@ -55,4 +55,4 @@ Giving an agent a structural understanding of the code **plus a durable memory**
 ## Source
 - Official site: https://getgraphmind.com/ (and /pricing, /docs) — automated fetch blocked (403), content retrieved via curl on 2026-06-15
 
-*(verified on 2026-06-15 — official landing page via curl with browser UA)*
+*(verified on 2026-12-08 — official pages: https://getgraphmind.com/, https://getgraphmind.com/pricing)*

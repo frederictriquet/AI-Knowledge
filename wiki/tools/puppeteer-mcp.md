@@ -49,7 +49,7 @@ Free software under **MIT** license, hence free and redistributable. No paid ser
 **Homonyms / forks**: several "puppeteer-mcp" coexist and cause confusion — the deprecated official reference server described here; community forks like `@hisma/server-puppeteer` (MCP SDK update); and independent implementations like `puppeteer-mcp-server` (e.g. by Meraj Mehrabi), inspired by the original but distinct. Verify the exact package/repo before use.
 
 ## Source
-- Archived repo: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer *(verified on 2026-06-15)*
+- Archived repo: https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer *(verified on 2026-12-08 — GitHub API: license, archived status, redirect)*
 - Reference servers repo (issues #3662 security, #4118 SDK): https://github.com/modelcontextprotocol/servers *(verified on 2026-06-15)*
 - npm package: https://www.npmjs.com/package/@modelcontextprotocol/server-puppeteer *(verified on 2026-06-15)*
 - Successor — Chrome DevTools MCP: https://github.com/ChromeDevTools/chrome-devtools-mcp *(verified on 2026-06-15)*
