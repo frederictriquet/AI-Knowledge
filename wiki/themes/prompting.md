@@ -10,7 +10,7 @@ theme: prompting
 
 _Crafting and optimizing prompts (techniques, in-context learning)._
 
-## Concepts (23)
+## Concepts (24)
 
 ### 🔴 Substance / core
 - **[Decomposition techniques](../concepts/decomposition-techniques.md)** — explicitly break a complex problem into simpler sub-problems, then solve them one by one, to make the final answer more reliable.
@@ -31,6 +31,7 @@ _Crafting and optimizing prompts (techniques, in-context learning)._
 - **[Prompt caching](../concepts/prompt-caching.md)** — reusing an already-computed response for an identical prompt, but beware: the tutorial implements an exact-match response cache on the client side (LangChain `SQLiteCache`), not provider-side prefix prompt caching (KV-cache).
 - **[Prompt chaining](../concepts/prompt-chaining.md)** — breaking a complex task into a sequence of simple prompts where the output of each step feeds the next.
 - **[Prompt optimization](../concepts/prompt-optimization.md)** — automatically (or semi-automatically) refining existing prompts through iteration, metric-based evaluation, and feedback loops, to be distinguished from manual prompt engineering, which designs them from scratch.
+- **[Spec-driven development: spec-first, spec-anchored, spec-as-source](../concepts/spec-driven-development-levels.md)** — "spec-driven development" (SDD) covers three different commitments: write a spec before coding with AI (spec-first), keep that spec to evolve the feature (spec-anchored), or edit only the spec and regenerate the code (spec-as-source); a hands-on trial of Kiro, spec-kit and Tessl finds the tools mostly at the first level, with a review load that can exceed writing the code.
 - **[Taxonomy of prompting techniques (The Prompt Report)](../concepts/prompting-techniques-taxonomy.md)** — the systematic, sourced version of the prompting catalog: ~58 text-based techniques classified into 5 families (ICL, Thought Generation, Decomposition, Ensembling, Self-Criticism), each attributed to its originating paper.
 
 ### 🟢 Overview / introductory

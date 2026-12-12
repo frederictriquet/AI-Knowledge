@@ -15,7 +15,7 @@ summary: "**Official GitHub** toolkit (MIT) for spec-driven dev: the `Specify` C
 
 # GitHub Spec Kit
 
-**In one sentence** — an open-source **spec-driven development** toolkit (GitHub): the written spec becomes the executable artifact that generates the code, via a `Specify` CLI and commands orchestrated on top of your coding agent.
+**In one sentence** — an open-source **spec-driven development** toolkit (GitHub): a `Specify` CLI and slash commands, run by your coding agent, that turn a written spec into a plan, tasks and code; GitHub presents the spec as a living artifact, while in practice each spec lives on its own branch and drives one change (spec-first, not spec-as-source).
 
 ## Type & integration
 A **Specify** CLI (installed via `uv`/`pipx`, requires Python 3.11+ and Git) that lays down a sequential slash-command workflow: `/speckit.constitution` → `/speckit.specify` → `/speckit.plan` → `/speckit.tasks` → `/speckit.implement`. **Provides no LLM**: it is a methodology layer executed by an existing agent — Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex and 24+ others.
@@ -27,11 +27,12 @@ A **Specify** CLI (installed via `uv`/`pipx`, requires Python 3.11+ and Git) tha
 **🟢 Built-in**: it runs inside your agent (Claude Code, etc.) → no key or LLM cost of its own; consumption is that of the agent you already use.
 
 ## What it's for
-Structuring AI-assisted dev around durable specs (constitution → spec → plan → tasks → implementation) rather than ad-hoc prompting. Same family as BMAD-METHOD, GSD, Superpowers.
+Structuring AI-assisted dev around written specs (constitution → spec → plan → tasks → implementation) rather than ad-hoc prompting. Same family as BMAD-METHOD, GSD, Superpowers.
 
 ## Notes
 - **Official GitHub** project → good longevity a priori.
 - Direct competitor to Kiro's (AWS) spec-driven methodology and to OpenSpec.
+- ⚠️ **Spec-first in practice.** A hands-on review ([Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl — Birgitta Böckeler](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html), tool tried in September 2025) finds one branch per spec, so a spec is tied to a change request rather than maintained with the feature; it also reports repetitive markdown that is costly to review and an agent ignoring the research notes and duplicating existing classes. See [spec-driven development levels](../concepts/spec-driven-development-levels.md).
 - ⚠️ A methodology layer, not a magic gain: on simple tasks the spec→plan→tasks ceremony adds friction and tokens; mostly relevant on durable multi-step projects. Being "official GitHub" guarantees neither traction nor maintenance.
 
 ## Source

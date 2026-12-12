@@ -10,9 +10,9 @@ flowchart TB
 
   P["<b>1 · PLAN &amp; SPEC</b><br/><i>Workflow / methodology / spec-driven</i><br/>BMAD-METHOD · GitHub Spec Kit · GSD<br/>Task Master · Superpowers · gstack · Cavekit · Pheromind⚠️"]
   C["<b>2 · UNDERSTAND / CONTEXT</b><br/><i>Code knowledge</i><br/>Serena · CodeGraph · GraphMind · Polaris · Graphify · Cavemem<br/><br/><i>Docs &amp; external sources — MCP</i><br/>Context7 · Ref · GitMCP · Exa · MS Learn · AWS Docs"]
-  D["<b>3 · CODE</b><br/><i>Agents &amp; IDEs</i><br/>Kilo Code · Trae · Continue⚠️<br/><br/><i>Multi-agent orchestrators</i><br/>Conductor · Orca · Vibe Kanban · Superset · Supacode<br/>Liza · Ruflo · Multica · Sculptor<br/><br/><i>Terminal / shell</i> : Neo-AI"]
+  D["<b>3 · CODE</b><br/><i>Agents &amp; IDEs</i><br/>Kilo Code · Trae · Continue⚠️<br/><br/><i>Multi-agent orchestrators</i><br/>Conductor⚠️ · Orca · Vibe Kanban · Paradev · Supacode<br/>Liza · Ruflo · Multica · Sculptor"]
   TE["<b>4 · TEST (web / UI)</b><br/><i>Browser automation — MCP</i><br/>Playwright MCP · Chrome DevTools MCP · Firefox DevTools MCP"]
-  R["<b>5 · REVIEW (PR)</b><br/><i>AI code review</i><br/>CodeRabbit · Greptile · Sentry Seer · Cursor BugBot"]
+  R["<b>5 · REVIEW (PR)</b><br/><i>AI code review</i><br/>CodeRabbit · Greptile · Sentry Seer · Cursor BugBot⚠️"]
   S["<b>6 · SECURE</b><br/><i>Defensive</i> : Snyk MCP (SAST/SCA)<br/><i>Offensive / pentest</i><br/>Kali MCP · Burp MCP · ZAP MCP · AIDA · Shannon"]
   O["<b>7 · DELIVER / DEPLOY / OPERATE</b><br/><i>CI/CD, delivery &amp; ops AI</i><br/>Mergify (CI / merge / flaky)<br/>Cleric · Resolve.ai · Traversal (AI SRE / incident)"]
 
@@ -41,7 +41,7 @@ flowchart TB
 
 ## Honest notes
 - **Phase 7 (deliver / deploy / operate)**: now covered by the [CI/CD, delivery & ops AI](guides/generate-code-with-ai.md#fam-ci-cd-delivery-ai-assisted-operations) family — CI/merge/flaky (**Mergify**) and **AI SRE / incident** (**Cleric · Resolve.ai · Traversal**). Acknowledged caveats: AI SREs are **proprietary enterprise SaaS / quote-based** (LLM included 📦) and the ops aspect **spills over into "operating a product"** (boundary with *embedding AI in a product*); [LLM observability](guides/build-reliable-llm-systems.md#fam-llmops-evaluation-observability) (Langfuse, Helicone…) remains distinct (a product that embeds an LLM, not code deployment). The most "agent" CI-AI (Datadog Bits AI Dev Agent, Aviator, Trunk) remains in **unverified candidates**.
-- **Tools excluded from the diagram because deprecated** (still in the tables, with ⚠️): **Puppeteer MCP** (archived), **Crystal** (→ Nimbalyst). **Continue** (⚠️ acquired by Cursor) and **Pheromind** (⚠️ unclear status) kept but flagged.
+- **Tools excluded from the diagram because deprecated** (still in the tables, with ⚠️): **Puppeteer MCP** (archived), **Crystal** (→ Nimbalyst), **Neo-AI** (archived). **Continue** (⚠️ acquired by Cursor), **Conductor** (⚠️ team joining Meta), **Cursor BugBot** (⚠️ Cursor acquired by SpaceX) and **Pheromind** (⚠️ dormant, no license detected) kept but flagged.
 - The SDLC is **iterative** (the 7→1 arrow): most of these tools serve on each pass of the loop, not just once.
 - Many tools are **multi-phase** (an agent like Kilo also helps with understanding/testing); they are placed here at their **primary use**.
 

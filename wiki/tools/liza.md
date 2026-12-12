@@ -48,7 +48,7 @@ Liza claims to be alone in the **"behavioral enforcement"** category: trust thro
 Strategic insight from the document: "the scheduler/orchestrator layer is becoming commoditized" while "enterprise trust remains unsolved". **Acknowledged weaknesses**: trivial tasks (disproportionate ceremony), fuzzy needs (no product-discovery workflows), models too weak, setup cost (multi-terminal, multi-credential).
 
 ## Notes
-- Family 1b, but with a distinct **"discipline/quality" flavor** from the parallel runners ([Superset (superset-sh)](superset.md), [Conductor](conductor.md), [Supacode](supacode.md), [Orca](orca.md)) that mainly target **throughput**. Liza targets **reliability** through enforcement.
+- Family 1b, but with a distinct **"discipline/quality" flavor** from the parallel runners ([Paradev](paradev.md), [Conductor](conductor.md), [Supacode](supacode.md), [Orca](orca.md)) that mainly target **throughput**. Liza targets **reliability** through enforcement.
 - Also overlaps **spec-driven** ([Cavekit](cavekit.md)) via its spec→code pipeline, but with an added mechanical enforcement layer.
 - Cited competitors = candidate notes: **BMAD**, **GSD**, **gstack**, **CrewAI**, **Ruflo**, **Paperclip**.
 - ⚠️ The entire competitive comparison comes from Liza's own repo (self-assessment) — including the ★ attributed to competitors and the "55+ documented failure modes": to be cross-checked against third-party sources. And Liza itself is **tiny (~274★ actual, GitHub API)**: the category-pioneer tone reflects no broad adoption.

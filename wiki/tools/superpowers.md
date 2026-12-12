@@ -34,7 +34,7 @@ Imposing a real engineering methodology on an agent: without it, a "vanilla" Cla
 ## Notes
 - ⚠️ **When NOT to use it**: on a simple fix or a throwaway script, imposing brainstorming + worktrees + TDD + sub-agent review is **over-engineering** — extra latency and tokens (multiplied steps/sub-agents) for no gain. The benefit concentrates on complex, durable projects.
 - **Family 4 (workflow/methodology)**: same category as [Cavekit](cavekit.md), [BMAD-METHOD](bmad-method.md), [GSD (Get Shit Done)](gsd.md) and [gstack](gstack.md) — layers that structure *how* the agent works. Superpowers is the most popular and the most "complete methodology" of the group (TDD + sub-agents + extensible skills).
-- Overlaps the 1b sub-cluster through its use of **sub-agents** for review, but remains a **methodology/skill** (not a fleet runner like [Orca](orca.md)/[Superset (superset-sh)](superset.md)).
+- Overlaps the 1b sub-cluster through its use of **sub-agents** for review, but remains a **methodology/skill** (not a fleet runner like [Orca](orca.md)/[Paradev](paradev.md)).
 - Extensible skills → you can write your own; an ecosystem of third-party skills.
 
 ## Source

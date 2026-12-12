@@ -31,7 +31,7 @@ Tier 2 non auto-extractables (Chip Huyen *livre*, Karpathy *vidéos*, DeepLearni
 
 ## Conventions
 - **Priorité** : `P1` (à faire en premier, levier max) · `P2` (solide) · `P3` (généraliste/optionnel).
-- **Statut** : ☐ à traiter · ◐ en cours · ☑ traité.
+- **Statut** : ☐ à traiter · ◐ en cours · ☑ traité · ✗ deprecated.
 - **Renforce** : concepts/fiches existants que la source approfondit (référence de planification — on
   ne modifie pas encore les fiches).
 - **Ingestion** : voir §« Méthodes d'ingestion par type » plus bas (le pipeline IBM ne s'applique pas
@@ -103,6 +103,18 @@ Tier 2 non auto-extractables (Chip Huyen *livre*, Karpathy *vidéos*, DeepLearni
 | ☐ | **Latent Space** (podcast/newsletter) | média | interviews praticiens haute densité |
 | ☐ | **Karpathy** (« Zero to Hero », « Intro to LLMs ») | vidéos | internals des LLM (jamais couvert par IBM) |
 | ☐ | **DeepLearning.AI** short courses | cours | structuré sur agents/RAG/DSPy/evals |
+
+## Blogs — candidates (verified at source on 2026-12-11)
+
+Activity = date of the latest post read from the feed or home page. "Contribution" relies on recent post titles; no article has been read in full.
+
+| ☐ | Source | Type | Contribution | Limits | Strengthens |
+|---|---|---|---|---|---|
+| ☑ | **Exploring Gen AI — martinfowler.com/articles/exploring-gen-ai.html** (Birgitta Böckeler et al.) | blog series, practitioner experiments | small measured experiments on coding agents: "TDD inside the agent loop - theater or actual value?", "The Economic Benefit of Refactoring", "Context Engineering for Coding Agents"; active (12/2026) | evaluations self-described as "small, informal"; small samples | agentic-code-review, loop-engineering, comprehension-debt; guide generate-code-with-ai  — **processed 2026-12-12, see `sources/martin-fowler/`** |
+| ✗ | ~~**Shreya Shankar — sh-reya.com/blog**~~ | researcher blog | evals and data flywheels: "In Defense of AI Evals, for Everyone", "Data Flywheels for LLM Applications"; co-author of a book with Hamel Husain (per her home page) | few posts, low frequency; overlaps Hamel Husain; no RSS feed (`/blog/rss.xml` → 404); **deprecated (screened 2026-12-12)**: "In Defense of AI Evals", "Data Flywheels for LLM Applications" and "Comparing LLMs on "Real-World" Retrieval" duplicate the Hamel Husain material already ingested or rely on obsolete early-2024 models | error-analysis, eval-driven-development, llm-evaluators, data-flywheel-feedback  |
+| ☑ | **Anthropic Engineering — anthropic.com/engineering** | vendor engineering blog | agent harnesses and evals: "Quantifying infrastructure noise in agentic coding evals", "Demystifying evals for AI agents", "Harness design for long-running application development"; active (12/2026); already cited by concept notes but has no `sources/` hub | vendor writing about its own products; claims are self-reported | agent-skills, code-execution-with-mcp, advisor-strategy, workflows-vs-agents  — **processed 2026-12-12, see `sources/anthropic-engineering/`** |
+| ☑ | **Sebastian Raschka — Ahead of AI (magazine.sebastianraschka.com)** | long-form newsletter | LLM internals and reasoning models, 6–9k-word posts with full text in the feed: "Understanding Positional Embeddings in Modern LLMs", "GPT-6 Astra, Looped Transformers, and Hidden Reasoning"; active (12/2026) | model internals, little on application-level use | inference-time-scaling, deepseek-r1-rl-reasoning, chain-of-thought  — **processed 2026-12-12, see `sources/sebastian-raschka/`** |
+| ☑ | **Ethan Mollick — One Useful Thing (oneusefulthing.org)** | newsletter, non-technical | AI use in organisations and non-coding jobs: "The Organizational AI Gap", "Agency and Agents"; active (11/2026) | opinion-heavy, broad generalisations; not technical | guide ai-for-non-coders  — **processed 2026-12-12, see `sources/ethan-mollick/`** |
 
 ---
 

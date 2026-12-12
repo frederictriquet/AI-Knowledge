@@ -43,8 +43,8 @@ Industrializing the work of several coding agents as a team: assign issues as yo
 - A run is bound to its runtime (never migrates to another machine); default concurrency: 20 runs per daemon, 6 per agent.
 
 ## Notes
-- **Family 1b (coding orchestrators & multi-agent systems)**: close to [Orca](orca.md), [Conductor](conductor.md), [Superset (superset-sh)](superset.md) (driving several agents), but with a **"project management / teammates"** angle (board, assignment, skills) rather than pure parallel worktrees. Distinct from [MindFlight Orchestrator (MFO)](mindflight-orchestrator.md) (business processes, not coding).
-- Open-core license comparable to **Superset**'s (ELv2) / **Supacode**'s (FSL): "open but not resellable as a service".
+- **Family 1b (coding orchestrators & multi-agent systems)**: close to [Orca](orca.md), [Conductor](conductor.md), [Paradev](paradev.md) (driving several agents), but with a **"project management / teammates"** angle (board, assignment, skills) rather than pure parallel worktrees. Distinct from [MindFlight Orchestrator (MFO)](mindflight-orchestrator.md) (business processes, not coding).
+- Open-core license comparable to **Supacode**'s (FSL): "open but not resellable as a service".
 - To dig into: real Multica Cloud price (not public), scope of the free trial, what the commercial license covers.
 
 ## Source

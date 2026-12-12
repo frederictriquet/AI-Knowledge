@@ -40,12 +40,12 @@ Notable features:
 Manage the work of several agents as a dashboard: launch, compare, annotate, merge. Positioning "control center for parallel AI agents", "ship 100x" claim. The most feature-rich of the sub-cluster (Kanban, browser, SSH, Linear, mobile).
 
 ## Notes
-- **Fourth parallel coding-agent orchestrator** in the census, alongside [Superset (superset-sh)](superset.md), [Conductor](conductor.md), [Supacode](supacode.md). Orca's positioning: **cross-platform (Mac/Win/Linux) + mobile**, **MIT open-source/free**, broadest feature set (Kanban, Design Mode browser, SSH worktrees, Linear).
+- **Fourth parallel coding-agent orchestrator** in the census, alongside [Paradev](paradev.md), [Conductor](conductor.md), [Supacode](supacode.md). Orca's positioning: **cross-platform (Mac/Win/Linux) + mobile**, **MIT open-source/free**, broadest feature set (Kanban, Design Mode browser, SSH worktrees, Linear).
 - Quick sub-cluster comparison:
   - **Orca** — Mac/Win/Linux + mobile, MIT, Kanban + browser + SSH + Linear, 25+ agents.
-  - **Supacode** — native macOS (libghostty), open-source, 50+ agents, Tahoe required.
-  - **Conductor** — Mac, free proprietary, BYO subscription, GitHub only.
-  - **Superset** — cross-platform (Electron), source-available ELv2, BYOK keys.
+  - **Supacode** — native macOS (libghostty), source-available (FSL), paid lifetime license ($99/$129), 50+ agents, Tahoe required.
+  - **Conductor** — Mac, free proprietary, BYO subscription, GitHub only; ⚠️ team joining Meta.
+  - **Paradev** — cross-platform (macOS, Linux, mobile), MIT, freemium, BYO agent.
 - Distinct from [MindFlight Orchestrator (MFO)](mindflight-orchestrator.md) (enterprise business-process orchestration, not coding).
 - ⚠️ Very recent project (YC W2026): maturity and longevity unproven, "most feature-rich"/"ship 100x" claims taken from marketing — validate stability before industrializing a fleet of parallel agents.
 

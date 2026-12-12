@@ -4,13 +4,13 @@ title: "Polaris (polarismcp.com)"
 themes: [rag-context]
 type: "MCP server / CLI"
 url: https://polarismcp.com/
-pricing_model: "Open-source (MIT); paid Pro offering in preparation"
+pricing_model: "Open-source (MIT) core + paid Polaris Pro (€20/month or €149 one-time)"
 llm_cost: "No own LLM cost — local embeddings (ONNX), no LLM inference (reduces token consumption)"
 objectives: [code-generation]
 family: "Codebase knowledge: graphs, search & memory"
-eco_icons: "🔓"
+eco_icons: "🔓🎁🔁"
 llm_cost_icons: "🟢"
-summary: "Local semantic-search MCP server over project docs (ONNX embeddings, hybrid vector+BM25); no LLM, no cloud, cuts tokens 10–40×. MIT core, paid Pro in preparation"
+summary: "Local semantic-search MCP server over project docs (ONNX embeddings, hybrid vector+BM25); no LLM, no cloud, cuts tokens 10–40×. MIT core free, Pro €20/month or €149 one-time"
 ---
 
 # Polaris
@@ -24,9 +24,9 @@ summary: "Local semantic-search MCP server over project docs (ONNX embeddings, h
 
 ## Pricing model
 - **Polaris (core)**: open-source, **MIT license**, free, on GitHub.
-- **Polaris Pro**: paid subscription **in development** (−50% launch discount for waitlist signups).
+- **Polaris Pro**: **€20/month** or **€149 one-time**.
 
-→ Freemium trajectory: free open core + Pro offering to come.
+→ Freemium: free open core + paid Pro.
 
 ## LLM cost
 **No own LLM cost** 🟢. Polaris **does no LLM inference**: it uses an **embedded ONNX model** to compute embeddings locally — no API key, no cloud service, no telemetry. Like [CodeGraph](codegraph.md), it *reduces* the agent's bill by avoiding costly grep-then-read cycles: claimed demo at **10–40× fewer tokens** consumed.
@@ -39,11 +39,13 @@ Give an agent efficient, relevant access to a project's **local documentation** 
 ## Notes
 - Family close to [CodeGraph](codegraph.md) (code graph, local, no LLM) and [Graphify](graphify.md) (multi-modal graph, AST for code + LLM for docs/media): all aim to reduce agent tokens/tool-calls, by different means. Polaris focuses on **semantic doc search**, locally.
 - Local-first + ONNX → good privacy argument.
-- Watch Polaris Pro's content/pricing at release.
-- ⚠️ Local search (ONNX) suited to project docs, but **not a substitute for a dedicated vector database** on large corpora (limited local ANN quality/scale); young project, and the MIT core could be hollowed out in favor of the upcoming "Pro".
+- The split between MIT-core and Pro-only features is not recorded here: check it before relying on a feature.
+- ⚠️ Local search (ONNX) suited to project docs, but **not a substitute for a dedicated vector database** on large corpora (limited local ANN quality/scale); young project, and the MIT core could be hollowed out in favor of the paid Pro.
 
 ## Source
 - Official site: https://polarismcp.com/
 - GitHub repo (MIT core) — see link from the site
 
-*(verified on 2026-06-15 — official landing page + web search)*
+Other facts from the official landing page and web search, checked 2026-06-15.
+
+*(verified on 2026-12-08 — polarismcp.com)*

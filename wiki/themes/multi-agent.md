@@ -10,7 +10,7 @@ theme: multi-agent
 
 _Orchestrating and structuring multiple agents._
 
-## Concepts (9)
+## Concepts (10)
 
 ### 🔴 Substance / core
 - **[DroidSpeak](../concepts/droidspeak.md)** — instead of having two LLMs converse in text, the KV cache is shared directly between them to speed up inter-agent communication, with an accuracy loss reported as minimal.
@@ -23,6 +23,7 @@ _Orchestrating and structuring multiple agents._
 - **[Centralized vs decentralized networks](../concepts/centralized-decentralized-networks.md)** — either a central unit holds the global knowledge and links all the agents, or each one only talks to its neighbors.
 - **[Collaboration strategies: rules / roles / models](../concepts/collaboration-strategies.md)** — three ways to make agents cooperate: scripted, by role assignment, or by probabilistic reasoning under uncertainty.
 - **[Multi-agent structures: hierarchical / holonic / coalition / team](../concepts/multi-agent-structures.md)** — four ways to organize agents: a chain of command, a whole-and-part arrangement, a temporary alliance, or an interdependent team.
+- **[Parallel agent teams (the C-compiler case study)](../concepts/parallel-agent-teams-c-compiler.md)** — 16 Claude Opus 4.6 instances, each looping in its own container on a shared git repo with no orchestrator, wrote a from-scratch Rust C compiler that builds Linux 6.9 for just under $20,000 of API spend: per the author, what makes it work is the verifier and the split into independent units, and the result is a single experiment by an Anthropic researcher, not proof that the method generalises.
 - **[Types of AI agent orchestration](../concepts/orchestration-types.md)** — four ways to distribute decision-making across agents: a single leader, a leaderless collective, hierarchical layers, or organizations that collaborate without sharing data.
 
 ## Tools (22)
@@ -40,12 +41,12 @@ _Orchestrating and structuring multiple agents._
 - **[OpenAI Agents SDK](../tools/openai-agents-sdk.md)** — _Python + TypeScript SDK (lightweight agents)_
 - **[Orca](../tools/orca.md)** — _Desktop app (Mac/Win/Linux) + mobile — Agent Development Environment (ADE)_
 - **[Paperclip](../tools/paperclip.md)** — _Open-source AI-agent orchestration and governance platform (\"zero-human companies\")_
+- **[Paradev](../tools/paradev.md)** — _Desktop and mobile application (coding-agent orchestrator)_
 - **[Pheromind](../tools/pheromind.md)** — _Multi-agent orchestration framework (swarm)_
 - **[Ruflo](../tools/ruflo.md)** — _Multi-agent orchestration meta-harness / framework for Claude (open source, npm)_
-- **[Sculptor](../tools/sculptor.md)** — _Mac desktop app — agent orchestrator_
+- **[Sculptor](../tools/sculptor.md)** — _Desktop app (Mac Apple Silicon, Linux) — agent orchestrator_
 - **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with parallel sub-agents) + Node validators_
 - **[Sim (Sim Studio)](../tools/sim.md)** — _Visual agent-workflow builder — open-source + Cloud_
 - **[Supacode](../tools/supacode.md)** — _Native macOS desktop application (coding-agent orchestrator)_
-- **[Superset (superset-sh)](../tools/superset.md)** — _Desktop application (coding-agent orchestrator)_
 - **[TRIP-workflow](../tools/trip-workflow.md)** — _Skills pack / dev workflow (SKILL.md) for AI coding agents_
 - **[Vibe Kanban](../tools/vibe-kanban.md)** — _Kanban platform / coding-agent orchestration (web)_

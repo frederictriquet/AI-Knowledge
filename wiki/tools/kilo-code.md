@@ -23,9 +23,8 @@ Open-source "agentic engineering" platform, primarily an **IDE extension** (VS C
 ## Pricing model
 - **Free, open-source software**: the extension/CLI costs nothing to install and use.
 - **Monetization via the Kilo Gateway** (pay-as-you-go) and optional **Kilo Pass** plans to smooth out monthly spend:
-  - Starter ~$19/month, Pro ~$49/month, Expert ~$199/month (bonus credits vs the price, annual/loyalty bonus).
-  - Team/Enterprise offerings from ~$15/user/month (centralized billing, SSO, audit logs).
-- $20 in free credits on sign-up.
+  - Starter $19/month, Pro $49/month, Expert $199/month (bonus credits vs the price, annual/loyalty bonus).
+  - Team/Enterprise offerings: Teams at $15/user/month (centralized billing, SSO, audit logs).
 
 ## LLM cost
 The LLM is not included — two paths, your choice:
@@ -47,4 +46,4 @@ Coding in agent mode in the IDE: generation, refactor, autocompletion, multi-ste
 - Official site: https://kilo.ai/ (`kilocode.ai` redirects to this domain) — pricing page https://kilo.ai/pricing
 - Repository: https://github.com/Kilo-Org/kilocode
 
-*(verified on 2026-06-15 — official site + pricing page + GitHub)*
+*(verified on 2026-12-08 — kilo.ai/pricing; official site and GitHub checked 2026-06-15)*

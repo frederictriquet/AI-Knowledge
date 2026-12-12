@@ -4,13 +4,13 @@ title: "turbopuffer"
 themes: [rag-context, memory]
 type: "Web service (serverless vector + full-text search, proprietary)"
 url: https://turbopuffer.com/
-pricing_model: "Proprietary / SaaS — pay-as-you-go (min $64/month)"
+pricing_model: "Proprietary / SaaS — pay-as-you-go (min $16/month)"
 llm_cost: "🟢 BYO embeddings — only indexes/searches, does not generate embeddings"
 objectives: [production]
 family: "RAG infrastructure / vector databases"
 eco_icons: "🔒💳"
 llm_cost_icons: "🟢"
-summary: "**Serverless on object storage** (~10× cheaper at scale), vector + BM25. Pay-as-you-go, min **$64/month** (Launch) → $256 → $4,096+. Cold latency 300–500 ms acknowledged. Strong traction (Cursor, Anthropic, Notion). Unit prices not publicly stated in the clear"
+summary: "**Serverless on object storage** (~10× cheaper at scale), vector + BM25. Pay-as-you-go, min **$16/month** (Launch) → $256 → $4,096+. Cold latency 300–500 ms acknowledged. Strong traction (Cursor, Anthropic, Notion). Unit prices not publicly stated in the clear"
 ---
 
 # turbopuffer
@@ -21,8 +21,8 @@ summary: "**Serverless on object storage** (~10× cheaper at scale), vector + BM
 A **proprietary** managed service (no self-host). Tiered architecture: cold data on object storage (~$0.02/GB), warm on SSD/NVMe, hot in RAM. BYO embeddings (dense & sparse vectors), filters (inverted index), regex (trigram index).
 
 ## Pricing model
-Proprietary, **pay-as-you-go** across 3 dimensions (storage, writes, queries), with monthly minimums (verified on 2026-06-16):
-- **Launch**: min **$64/month** (all features, community support).
+Proprietary, **pay-as-you-go** across 3 dimensions (storage, writes, queries), with monthly minimums (verified on 2026-12-08):
+- **Launch**: min **$16/month** (all features, community support).
 - **Scale**: min **$256/month** (HIPAA-ready, SSO, audit logs).
 - **Enterprise**: **≥ $4,096/month** (+35% usage) — single-tenancy, BYOC, CMEK, 99.95% SLA.
 - ⚠️ **Exact unit prices not verifiable at the source** (interactive calculator). Third-party estimates: ~$1/M vectors/month, ~$4/M queries, storage ~$0.02/GB — to be confirmed.
@@ -39,4 +39,4 @@ The **cost** bet: storing cold vectors on object storage rather than SSD/RAM dra
 - Vs [Pinecone](pinecone.md) serverless: turbopuffer bets on cost and multi-namespace; Pinecone on guaranteed sub-10 ms latency on **every** query.
 
 ## Source
-https://turbopuffer.com/ · https://turbopuffer.com/pricing · https://turbopuffer.com/docs · https://turbopuffer.com/about. *(verified on 2026-06-16; per-unit prices and formal license not published in the clear on the site)*
+https://turbopuffer.com/ · https://turbopuffer.com/pricing · https://turbopuffer.com/docs · https://turbopuffer.com/about. Per-unit prices and formal license not published in the clear on the site (checked 2026-06-16). *(verified on 2026-12-08 — turbopuffer.com/pricing)*

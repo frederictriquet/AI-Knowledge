@@ -39,7 +39,7 @@ Standardize all your LLM calls behind a single OpenAI interface, with routing/fa
 - **SDK vs Proxy**: the SDK handles one app; the proxy is a shared gateway. Choose by scale.
 - Enterprise features (SSO, fine RBAC, guardrails, audit) are under a **commercial license**, not MIT.
 - Self-host mandatory → hosting costs/operations are on you.
-- Alternatives: [OpenRouter](openrouter.md) (hosted gateway, resells tokens), [Portkey](portkey.md) (open-core + cloud), Cloudflare AI Gateway.
+- Alternatives: [OpenRouter](openrouter.md) (hosted gateway, resells tokens), [Portkey](portkey.md) (MIT gateway; managed product sold by Palo Alto Networks on quote), Cloudflare AI Gateway.
 
 ## Source
 https://www.litellm.ai/ · https://www.litellm.ai/enterprise · https://github.com/BerriAI/litellm · LICENSE = **MIT** (Copyright (c) 2023 Berri AI). *(verified on 2026-12-08 — GitHub API: license, archived status, redirect; official pages: https://www.litellm.ai/enterprise)*

@@ -1,0 +1,490 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html>
+<head><meta charset="UTF-8">
+<title>An Accidental Blackboard</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8" /><script defer src="https://cloud.umami.is/script.js" data-website-id="eb12527f-b713-4afa-905a-8a50f8a7f157"></script>
+<meta content = 'summary' name = 'twitter:card'></meta>
+
+<meta content = '16665197' name = 'twitter:site:id'></meta>
+
+<meta content = '@martinfowler' name = 'twitter:site'></meta>
+
+<meta content = 'An Accidental Blackboard' property = 'og:title'></meta>
+
+<meta content = 'https://martinfowler.com/articles/exploring-gen-ai.htmlexploring-gen-ai/an-accidental-blackboard.html' property = 'og:url'></meta>
+
+<meta content = 'Notes from my colleagues on AI-assisted software delivery' property = 'og:description'></meta>
+
+<meta content = 'https://martinfowler.com/articles/exploring-gen-ai/donkey-card.png' property = 'og:image'></meta>
+
+<meta content = 'martinfowler.com' property = 'og:site_name'></meta>
+
+<meta content = 'article' property = 'og:type'></meta>
+
+<meta content = '02 September 2026' property = 'og:article:modified_time'></meta>
+
+<meta content = 'width=device-width, initial-scale=1' name = 'viewport'></meta>
+
+<link href = 'exploring-gen-ai.css' rel = 'stylesheet' type = 'text/css'></link>
+</head>
+
+<body><header id = 'banner' style = 'background-image: url("/banner.png"); background-repeat: no-repeat'>
+
+<div class = 'name-logo'><a href = 'https://martinfowler.com'><img src = '/mf-name-white.png'></img></a></div>
+  <div class = 'search'>
+    <!-- SiteSearch Google -->
+    <form method='GET' action="https://www.google.com/search">
+      <input type='hidden' name='ie' value='UTF-8'/>
+      <input type='hidden' name='oe' value='UTF-8'/>
+      <input class = 'field' type='text' 
+             name='q' size='15' maxlength='255' value=""/>
+      <button class = 'button' type='submit' 
+             name='btnG' value=" " title = "Search"/>
+      <input type='hidden' name='domains' value="martinfowler.com"/>
+      <input type='hidden' name='sitesearch' value=""/> 
+      <input
+          type='hidden' name='sitesearch' value="martinfowler.com"/>
+    </form>
+  </div>
+
+<div class = 'menu-button navmenu-button'><a class = 'icon icon-bars' href = '#navmenu-bottom'></a></div>
+
+<nav class = 'top-menu'>
+<ul>
+<li><a class = '' href = 'https://refactoring.com'>Refactoring</a></li>
+
+<li><a class = '' href = '/agile.html'>Agile</a></li>
+
+<li><a class = '' href = '/architecture'>Architecture</a></li>
+
+<li><a class = '' href = '/aboutMe.html'>About</a></li>
+
+<li><a class = 'tw' href = 'https://www.thoughtworks.com/engineering'>Thoughtworks</a></li>
+
+<li><a class = 'icon icon-rss' href = '/feed.atom' title = 'feed'></a></li>
+
+<li><a class = 'icon icon-twitter' href = 'https://www.twitter.com/martinfowler' title = 'Twitter stream'></a></li>
+
+<li class = 'icon'><a href = 'https://toot.thoughtworks.com/@mfowler' title = 'Mastodon stream'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21.2595 13.9898C20.9852 15.4006 18.8033 16.9446 16.2974 17.2439C14.9907 17.3998 13.7041 17.5431 12.3321 17.4802C10.0885 17.3774 8.31809 16.9446 8.31809 16.9446C8.31809 17.163 8.33156 17.371 8.3585 17.5655C8.65019 19.7797 10.5541 19.9124 12.3576 19.9742C14.1779 20.0365 15.7987 19.5254 15.7987 19.5254L15.8735 21.1711C15.8735 21.1711 14.6003 21.8548 12.3321 21.9805C11.0814 22.0493 9.52849 21.9491 7.71973 21.4703C3.79684 20.432 3.12219 16.2504 3.01896 12.0074C2.98749 10.7477 3.00689 9.55981 3.00689 8.56632C3.00689 4.22771 5.84955 2.95599 5.84955 2.95599C7.2829 2.29772 9.74238 2.0209 12.2993 2H12.3621C14.919 2.0209 17.3801 2.29772 18.8133 2.95599C18.8133 2.95599 21.6559 4.22771 21.6559 8.56632C21.6559 8.56632 21.6916 11.7674 21.2595 13.9898ZM18.3029 8.9029C18.3029 7.82924 18.0295 6.97604 17.4805 6.34482C16.9142 5.71359 16.1726 5.39001 15.2522 5.39001C14.187 5.39001 13.3805 5.79937 12.8473 6.61819L12.3288 7.48723L11.8104 6.61819C11.2771 5.79937 10.4706 5.39001 9.40554 5.39001C8.485 5.39001 7.74344 5.71359 7.17719 6.34482C6.62807 6.97604 6.3547 7.82924 6.3547 8.9029V14.1562H8.43597V9.05731C8.43597 7.98246 8.88822 7.4369 9.79281 7.4369C10.793 7.4369 11.2944 8.08408 11.2944 9.36376V12.1547H13.3634V9.36376C13.3634 8.08408 13.8646 7.4369 14.8648 7.4369C15.7694 7.4369 16.2216 7.98246 16.2216 9.05731V14.1562H18.3029V8.9029Z"></path></svg>
+</a></li>
+
+<li class = 'icon'><a href = 'https://www.linkedin.com/in/martin-fowler-com/' title = 'LinkedIn'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M4.00098 3H20.001C20.5533 3 21.001 3.44772 21.001 4V20C21.001 20.5523 20.5533 21 20.001 21H4.00098C3.44869 21 3.00098 20.5523 3.00098 20V4C3.00098 3.44772 3.44869 3 4.00098 3ZM5.00098 5V19H19.001V5H5.00098ZM7.50098 9C6.67255 9 6.00098 8.32843 6.00098 7.5C6.00098 6.67157 6.67255 6 7.50098 6C8.3294 6 9.00098 6.67157 9.00098 7.5C9.00098 8.32843 8.3294 9 7.50098 9ZM6.50098 10H8.50098V17.5H6.50098V10ZM12.001 10.4295C12.5854 9.86534 13.2665 9.5 14.001 9.5C16.072 9.5 17.501 11.1789 17.501 13.25V17.5H15.501V13.25C15.501 12.2835 14.7175 11.5 13.751 11.5C12.7845 11.5 12.001 12.2835 12.001 13.25V17.5H10.001V10H12.001V10.4295Z"></path></svg>
+</a></li>
+
+<li class = 'icon'><a href = 'https://bsky.app/profile/martinfowler.com' title = 'BlueSky'><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 11.3884C11.0942 9.62673 8.62833 6.34423 6.335 4.7259C4.13833 3.17506 3.30083 3.4434 2.75167 3.69256C2.11583 3.9784 2 4.95506 2 5.52839C2 6.10339 2.315 10.2367 2.52 10.9276C3.19917 13.2076 5.61417 13.9776 7.83917 13.7309C4.57917 14.2142 1.68333 15.4017 5.48083 19.6292C9.65833 23.9542 11.2058 18.7017 12 16.0392C12.7942 18.7017 13.7083 23.7651 18.4442 19.6292C22 16.0392 19.4208 14.2142 16.1608 13.7309C18.3858 13.9784 20.8008 13.2076 21.48 10.9276C21.685 10.2376 22 6.10256 22 5.52923C22 4.95423 21.8842 3.97839 21.2483 3.6909C20.6992 3.44256 19.8617 3.17423 17.665 4.72423C15.3717 6.34506 12.9058 9.62756 12 11.3884Z"></path></svg></a></li>
+</ul>
+</nav>
+</header>
+<nav id = 'top-navmenu'>
+<nav class = 'navmenu'>
+<div class = 'nav-head'>  <div class = 'search'>
+    <!-- SiteSearch Google -->
+    <form method='GET' action="https://www.google.com/search">
+      <input type='hidden' name='ie' value='UTF-8'/>
+      <input type='hidden' name='oe' value='UTF-8'/>
+      <input class = 'field' type='text' 
+             name='q' size='15' maxlength='255' value=""/>
+      <button class = 'button' type='submit' 
+             name='btnG' value=" " title = "Search"/>
+      <input type='hidden' name='domains' value="martinfowler.com"/>
+      <input type='hidden' name='sitesearch' value=""/> 
+      <input
+          type='hidden' name='sitesearch' value="martinfowler.com"/>
+    </form>
+  </div>
+
+<div class = 'closediv'>
+<span class = 'close' title = 'close'></span>
+</div>
+</div>
+
+<div class = 'nav-body'>
+<div class = 'topics'>
+<h2>Topics</h2>
+
+<p><a href = '/architecture'>Architecture</a></p>
+
+<p><a href = 'https://refactoring.com'>Refactoring</a></p>
+
+<p><a href = '/agile.html'>Agile</a></p>
+
+<p><a href = '/delivery.html'>Delivery</a></p>
+
+<p><a href = '/microservices'>Microservices</a></p>
+
+<p><a href = '/data'>Data</a></p>
+
+<p><a href = '/testing'>Testing</a></p>
+
+<p><a href = '/dsl.html'>DSL</a></p>
+</div>
+
+<div class = 'about'>
+<h2>about me</h2>
+
+<p><a href = '/aboutMe.html'>About</a></p>
+
+<p><a href = '/books'>Books</a></p>
+
+<p><a href = '/faq.html'>FAQ</a></p>
+</div>
+
+<div class = 'content'>
+<h2>content</h2>
+
+<p><a href = '/videos.html'>Videos</a></p>
+
+<p><a href = '/tags'>Content Index</a></p>
+
+<p><a href = '/fragments'>Fragments</a></p>
+
+<p><a href = '/boardgames'>Board Games</a></p>
+
+<p><a href = '/photos'>Photography</a></p>
+</div>
+
+<div class = 'tw'>
+<h2>Thoughtworks</h2>
+
+<p><a href = 'https://thoughtworks.com'>Home</a></p>
+
+<p><a href = 'https://thoughtworks.com/insights'>Insights</a></p>
+
+<p><a href = 'https://thoughtworks.com/careers'>Careers</a></p>
+
+<p><a href = 'https://thoughtworks.com/radar'>Radar</a></p>
+
+<p><a href = 'https://www.thoughtworks.com/engineering'>Engineering</a></p>
+</div>
+
+<div class = 'feeds'>
+<h2>follow</h2>
+
+<p><a href = '/feed.atom'>RSS</a></p>
+
+<p><a href = 'https://toot.thoughtworks.com/@mfowler'>Mastodon</a></p>
+
+<p><a href = 'https://www.linkedin.com/in/martin-fowler-com/'>LinkedIn</a></p>
+
+<p><a href = 'https://bsky.app/profile/martinfowler.com'>Bluesky</a></p>
+
+<p><a href = 'https://www.twitter.com/martinfowler'>X</a></p>
+
+<p><a href = 'https://boardgamegeek.com/blog/13064/martins-7th-decade'>BGG</a></p>
+</div>
+</div>
+</nav>
+</nav>
+
+<main class = 'memo '>
+<div class = 'frontMatter'>
+<div class = 'main'>
+<h1>An Accidental Blackboard</h1>
+
+<div class = 'front-grid'>
+<div class = 'author-list'>
+<div class = 'author'>
+<div class = 'photo'><a href = 'https://overwatering.org'><img alt = 'Photo of Giles Edwards-Alexander' src = 'gga.webp' width = '80'></img></a></div>
+
+<address class = 'name'><a href = 'https://overwatering.org' rel = 'author'>Giles Edwards-Alexander</a></address>
+
+<div class = 'bio'>
+<p>Giles is CTO for Europe, Middle East and India at
+    Thoughtworks. He has over 25 years experience in engineering and
+    technology leadership across technologies from mobile to AI and
+    industries including retail, fintech and
+    healthcare.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class = 'right'>
+<div class = 'catalog-notice'>
+<p><a href = '../exploring-gen-ai.html'><img src = 'donkey-card.png'></img></a></p>
+
+<p>This article is part of the series: <a href = '../exploring-gen-ai.html'>Exploring Gen
+  AI.</a></p>
+</div>
+
+<p class = 'date'>02 September 2026</p>
+</div>
+</div>
+
+<div class = 'paperBody'><p>This week, across Thoughtworks Europe, we took 10 engineers and put
+them in one room in our Barcelona office. The goal was to see how far
+and how fast we could go if we really leant into agentic
+engineering. We called it hyper-agentic. Along the way, we
+accidentally re-discovered something about coordinating agents.</p>
+
+<p>The 10 engineers were given the goal of building an airline IROps
+system. This is the system that airlines use in a flight control
+centre when something goes wrong. When a plane has a technical fault
+that needs to be repaired. When a crew member gets sick and the crew
+needs to be replaced. It’s how they decide which flights to cancel,
+which planes to swap, which passengers get offloaded and put into
+hotels, etc. etc. They’re doing this over hundreds of aircraft,
+hundreds of thousands of passengers and many, many crew across
+multiple stations and airports. It’s a really, really hard problem,
+hard to solve, hard to execute. An IROps system is complex to build,
+complex to understand, and complex to use.</p>
+
+<p>We managed to build one in four days. But this post isn’t about how we
+did that.</p>
+
+<p>We started with a specification and a simulated airline, because this
+was a practice exercise, not a real client. We tried a couple of
+things just to see what would and wouldn’t work. We used a
+monorepo. All the engineers began working at once. We just got
+started, and after a couple of days we began to see things happening
+in interesting ways, things emerging.</p>
+
+<h2 id="emergent-behaviour-from-tuning-our-approach">Emergent behaviour from tuning our approach</h2>
+
+<p>With lot of agents working in one repo, build pipelines suffered. To
+deal with this we introduced a discipline: our agents were to
+continually commit and rebase from main. At first, we required a
+rebase after commit and to then push, with all of the build checks and
+controls in place. We introduced this change to catch build failures
+locally: integrate early and often. But, there was a side-effect. We
+were directing the agents to plan, to scope work to sections in the
+spec and to create plans linked to those sections. These plans were
+stored in the repo. All agents were working off the same spec using
+the same numbered and identified sections. As agents worked, plans
+were updated to record progress. These updates, alongside all others,
+were swept up with the new commit discipline. Agents were able to see
+other agents’ progress.</p>
+
+<p>So, one agent was, say, working on the evaluator, the component to
+determine if a particular plan to restore operations is valid, whether
+it breaks hard constraints or soft constraints, etc. At the same
+time another agent was working on the search algorithm that looks for
+plans that could solve the disruption. The search component depends on
+the evaluator. Each component can be written together, but there is a
+shared interface and search depends on the evaluator.</p>
+
+<p>The plans recorded these integration points. One plan said at this
+point I’m going to need to update the callers to call the real
+verifier. And on the search side, it said, at this point I need to
+insert the call to the real verifier when it arrives. Both agents
+could see each plan, and the progress. We realised that the agents
+were using the plans to coordinate. One agent would mark a line of the
+plan as in progress, the other agent would see that and not work on
+that line. When the first agent finished, the other agent would see
+not only that the work was complete and thus it was released to
+proceed, but would also be directly delivered notes on how the line
+had been implemented.</p>
+
+<p>We started to exploit this. We’d kick off a session and direct it to
+work on a particular journey. One example was to introduce a cost
+model alongside the verifier. Knowing that someone else had been
+working on the cost model and pushing commits continually, we directed
+the agent working on the verifier to look at plans and source, monitor
+the repo, and when the work for the cost model lands start to
+integrate it. And it did.</p>
+
+<p>This was entirely ad hoc. It was an accident of a series of
+decisions. We saw it happen. And then started to use it.</p>
+
+<h2 id="the-repo-as-an-accidental-blackboard-for-agents">The repo as an accidental blackboard for agents</h2>
+
+<p>There’s a name for the pattern our agents had discovered: <a href="https://en.wikipedia.org/wiki/Blackboard_system">a
+blackboard system</a>. This was something I explored back in my
+university days. My research thesis was in directing agent behaviour
+with hierarchical sensors. I was looking at applying modern machine
+learning techniques of the time, such as reinforcement learning,
+across large, dynamic datasets. Looking back over the literature, I
+adopted the blackboard pattern as the core coordination
+structure. This had previously been discovered in the development of
+the <a href="https://dl.acm.org/doi/10.1145/356810.356816">Hearsay-II</a> system in 1980. It had been subsequently been
+developed into the more formal <a href="https://en.wikipedia.org/wiki/Tuple_space">tuple space</a> concept by Gelernter
+et al. in 1986.</p>
+
+<p>A blackboard or tuple space is a shared memory that autonomous agents
+can read and write from independently. They read and write tuples with
+a certain minimum structure, and then as many extra fields as you
+want: no schema. It’s a very effective technique for coordinating
+autonomous problem solvers towards a single goal. They can each solve
+a decomposed part of the problem, drop their solution into the shared
+space, label it, and other autonomous searchers will find it, pick it
+up, and use it as part of their work.</p>
+
+<p>We had accidentally prompted our agents to start using our repo as a
+blackboard. But it was an accident. It wasn’t an intentional act. It
+wasn’t fully structured. It was missing some of the key parts of how
+blackboards operate. And because it was accidental, I’m not convinced
+I would be able to reliably prompt our agents into doing it
+again. I’ve got a pretty good idea what we did, because we did some
+analysis and identified the single prompt that caused this cascade to
+start happening. But it was an emergent behaviour. It wasn’t a
+directed behaviour.</p>
+
+<p>As well as creating this intentionally, rather than accidentally, I
+believe you want this communication channel to be sitting
+independently of source control. While we created it by directing a
+frequent push cycle, we backed-off from that. The frequent commits
+were overloading our CI pipeline. We switched to only push when a more
+coherent chunk of change was complete. This deprived the agents of the
+continuous flow of updates on progress.</p>
+
+<p>A good accidental solution requires a good intentional project. I’ve
+started working on a project I’m calling Talwrn. That’s Welsh for a
+threshing pit, an area or space where arguments and conflict get
+worked out. This is aiming to be a blackboard for agentic
+engineering. My goal is a very simple to use tool that drops straight
+into your project and immediately offers a communication channel for
+agents to coordinate work. The first step is to get Talwrn to a point
+where it can support its own development. I’m planning to post about
+it regularly as I’m hoping to use it as a single, evolving example of
+how pure agentic engineering can proceed.</p>
+
+</div>
+
+<div class = 'series-nav'>
+<div class = 'latest'>
+<p class = 'label'>latest article (Oct 13):</p>
+
+<p><a href = '/articles/are-harnesses-worth-the-cost.html'>Are Harnesses Worth the Cost?</a></p>
+</div>
+
+<div class = 'prev'>
+<p class = 'label'>previous article:</p>
+
+<p><a href = '/articles/exploring-gen-ai/tdd-in-the-agent-loop.html'>TDD inside the agent loop - theater or actual value?</a></p>
+</div>
+
+<div class = 'next'>
+<p class = 'label'>next article:</p>
+
+<p><a href = '/articles/are-harnesses-worth-the-cost.html'>Are Harnesses Worth the Cost?</a></p>
+</div>
+
+<div class = 'index'>
+<p><a href = '/articles/exploring-gen-ai.html'><img src = 'donkey-card.png'></img></a></p>
+</div>
+</div>
+</main>
+
+<nav id = 'bottom-navmenu'>
+<nav class = 'navmenu'>
+<div class = 'nav-head'>  <div class = 'search'>
+    <!-- SiteSearch Google -->
+    <form method='GET' action="https://www.google.com/search">
+      <input type='hidden' name='ie' value='UTF-8'/>
+      <input type='hidden' name='oe' value='UTF-8'/>
+      <input class = 'field' type='text' 
+             name='q' size='15' maxlength='255' value=""/>
+      <button class = 'button' type='submit' 
+             name='btnG' value=" " title = "Search"/>
+      <input type='hidden' name='domains' value="martinfowler.com"/>
+      <input type='hidden' name='sitesearch' value=""/> 
+      <input
+          type='hidden' name='sitesearch' value="martinfowler.com"/>
+    </form>
+  </div>
+
+<div class = 'closediv'>
+<span class = 'close' title = 'close'></span>
+</div>
+</div>
+
+<div class = 'nav-body'>
+<div class = 'topics'>
+<h2>Topics</h2>
+
+<p><a href = '/architecture'>Architecture</a></p>
+
+<p><a href = 'https://refactoring.com'>Refactoring</a></p>
+
+<p><a href = '/agile.html'>Agile</a></p>
+
+<p><a href = '/delivery.html'>Delivery</a></p>
+
+<p><a href = '/microservices'>Microservices</a></p>
+
+<p><a href = '/data'>Data</a></p>
+
+<p><a href = '/testing'>Testing</a></p>
+
+<p><a href = '/dsl.html'>DSL</a></p>
+</div>
+
+<div class = 'about'>
+<h2>about me</h2>
+
+<p><a href = '/aboutMe.html'>About</a></p>
+
+<p><a href = '/books'>Books</a></p>
+
+<p><a href = '/faq.html'>FAQ</a></p>
+</div>
+
+<div class = 'content'>
+<h2>content</h2>
+
+<p><a href = '/videos.html'>Videos</a></p>
+
+<p><a href = '/tags'>Content Index</a></p>
+
+<p><a href = '/fragments'>Fragments</a></p>
+
+<p><a href = '/boardgames'>Board Games</a></p>
+
+<p><a href = '/photos'>Photography</a></p>
+</div>
+
+<div class = 'tw'>
+<h2>Thoughtworks</h2>
+
+<p><a href = 'https://thoughtworks.com'>Home</a></p>
+
+<p><a href = 'https://thoughtworks.com/insights'>Insights</a></p>
+
+<p><a href = 'https://thoughtworks.com/careers'>Careers</a></p>
+
+<p><a href = 'https://thoughtworks.com/radar'>Radar</a></p>
+
+<p><a href = 'https://www.thoughtworks.com/engineering'>Engineering</a></p>
+</div>
+
+<div class = 'feeds'>
+<h2>follow</h2>
+
+<p><a href = '/feed.atom'>RSS</a></p>
+
+<p><a href = 'https://toot.thoughtworks.com/@mfowler'>Mastodon</a></p>
+
+<p><a href = 'https://www.linkedin.com/in/martin-fowler-com/'>LinkedIn</a></p>
+
+<p><a href = 'https://bsky.app/profile/martinfowler.com'>Bluesky</a></p>
+
+<p><a href = 'https://www.twitter.com/martinfowler'>X</a></p>
+
+<p><a href = 'https://boardgamegeek.com/blog/13064/martins-7th-decade'>BGG</a></p>
+</div>
+</div>
+</nav>
+</nav>
+<footer id='page-footer'>
+<div class='tw-logo'>
+<a href='https://www.thoughtworks.com/engineering'>
+<img src='/thoughtworks_white.png'>
+</a>
+</div>
+<div class='menu-button'>
+<div class='icon-bars navmenu-button'></div>
+</div>
+<div class='copyright'>
+<p>© Martin Fowler | <a href="/aboutMe.html#disclosures">Disclosures</a></p>
+</div>
+</footer>
+
+<script src = '/jquery-1.11.3.min.js' type = 'text/javascript'></script>
+
+<script src = '/mfcom.js' type = 'text/javascript'></script>
+
+<script src = 'exploring-gen-ai.js' type = 'text/javascript'></script>
+</body>
+</html>

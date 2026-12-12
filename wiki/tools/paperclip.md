@@ -25,7 +25,7 @@ Open-source project under MIT license (LICENSE file + GitHub API), free and self
 
 ## LLM cost
 **No resold LLM** 🟢🔑 — Paperclip neither resells nor embeds a model. Two ways to pay for the model:
-- 🟢 **Bring Your Own Agent** (README): it drives your existing agents (Claude Code, Codex, Cursor, OpenClaw…) on **their own auth/subscription** — same logic as [Superset (superset-sh)](superset.md) / [Multica](multica.md). The Anthropic and OpenAI connectors can also hold a **Claude / OpenAI subscription** sign-in.
+- 🟢 **Bring Your Own Agent** (README): it drives your existing agents (Claude Code, Codex, Cursor, OpenClaw…) on **their own auth/subscription** — same logic as [Paradev](paradev.md) / [Multica](multica.md). The Anthropic and OpenAI connectors can also hold a **Claude / OpenAI subscription** sign-in.
 - 🔑 **Model-provider connectors** store an **Anthropic, OpenAI or OpenRouter API key** (per-token) that agent runs on the Claude, Codex or OpenCode runtime use; a key can be **company-shared** across users.
 
 Cost control: **company, agent and project budgets** with threshold alerts and pause at the limit. ⚠️ Budgets apply to **reported spend** (vendor wording) — they are only as accurate as what each agent runtime reports, not a metered hard cap at the provider. Multi-agent "companies" with heartbeats and delegation chains can burn tokens continuously; set provider-side limits too. *(LLM cost 🟢🔑 verified on 2026-10-09.)*

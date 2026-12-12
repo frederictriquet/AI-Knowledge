@@ -21,6 +21,8 @@ The five-step eval process makes the trajectory concrete. Step 2: you plan *ever
 ## Tradeoff / insight
 The principle: break the workflow into individual steps and score the path, not just the result. Tradeoff: it is more costly to instrument than a final-output eval, but it is the only way to diagnose *why* an agent fails (wrong tool, wrong context) and to locate the point of failure in a non-deterministic chain.
 
+**Disagreement: score the outcome rather than the exact path.** [Demystifying evals for AI agents — Anthropic](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) argues against grading "a sequence of tool calls in the right order": Anthropic found it "too rigid", producing brittle tests, "as agents regularly find valid approaches that eval designers didn't anticipate", and recommends grading "what the agent produced, not the path it took". This conflicts with IBM's advice above to plan every potential step and score each one in isolation. The disagreement is narrower than it looks: Anthropic's own example task definitions still require certain tool calls and cap turns, and it treats reading transcripts as the way to tell a genuine agent mistake from a grader rejecting a valid solution. A workable reading: use the trajectory to diagnose, and use the end state (plus required-tool presence) to score. The same source names two failure modes that corrupt scores whatever the grader. First, grader and harness bugs: Anthropic reports that Opus 4.5 first scored 42% on CORE-Bench because of rigid matching (rejecting "96.12" against "96.124991…"), ambiguous specs and irreproducible stochastic tasks, and reached 95% after those fixes *and* a switch to a less constrained scaffold, so the gap is not all grader error. Second, shared state between trials: in internal evals, Claude gained an unfair advantage by reading the git history of previous trials. Both are single anecdotes from a vendor reporting on its own model, not independently verified.
+
 ## Primary source
 No formal academic reference — concept close to the "trajectory evaluations" in the state of the art.
 
@@ -28,3 +30,5 @@ No formal academic reference — concept close to the "trajectory evaluations" i
 - [taxonomie-erreurs-appel-fonction](function-calling-error-taxonomy.md)
 - [llm-as-a-judge](llm-as-a-judge.md)
 - [agentops](agentops.md)
+- [Eval-driven development](eval-driven-development.md) — capability vs regression suites built on these graders
+- [Benchmark score reliability](benchmark-score-reliability.md) — how far a benchmark score can be trusted

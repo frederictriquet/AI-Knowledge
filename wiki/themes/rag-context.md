@@ -10,9 +10,10 @@ theme: rag-context
 
 _Augmenting the model through retrieval and managing context._
 
-## Concepts (15)
+## Concepts (16)
 
 ### 🔴 Substance / core
+- **[Context engineering (curating the attention budget)](../concepts/context-engineering.md)** — context engineering treats everything the model sees at each inference step (system prompt, tools, examples, message history, retrieved data) as a finite "attention budget" to be re-curated on every turn of an agent loop, the goal being the smallest set of high-signal tokens that makes the desired behaviour likely; prompt engineering, by contrast, optimizes one prompt written once.
 - **[GraphRAG](../concepts/graphrag.md)** — build a knowledge graph and community summaries from the corpus, to answer the *global* questions that vector RAG fails to handle.
 - **[Self-RAG](../concepts/self-rag.md)** — an LLM trained to decide *when* to retrieve and to *self-critique* the relevance and factual support of what it retrieves and generates, via "reflection tokens."
 - **[Systematically improving your RAG](../concepts/systematically-improving-rag.md)** — treat a RAG system as a measurable product that you improve through metric-driven iterations, not as a fixed recipe.
@@ -58,4 +59,4 @@ _Augmenting the model through retrieval and managing context._
 - **[Qdrant](../tools/qdrant.md)** — _Open-source vector database (Apache 2.0, Rust) self-host + managed cloud_
 - **[Ref (ref.tools)](../tools/ref.md)** — _MCP server (up-to-date technical documentation)_
 - **[turbopuffer](../tools/turbopuffer.md)** — _Web service (serverless vector + full-text search, proprietary)_
-- **[Weaviate](../tools/weaviate.md)** — _Open-source vector database (BSD-3, Go) self-host + managed cloud_
+- **[Weaviate](../tools/weaviate.md)** — _Open-source vector database (BSD-3 core, Go) self-host + managed cloud_

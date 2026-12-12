@@ -10,7 +10,7 @@ theme: evaluation
 
 _Measuring quality: evals, LLM judges, error analysis._
 
-## Concepts (14)
+## Concepts (15)
 
 ### 🔴 Substance / core
 - **[Agentic code review: from writing to verification](../concepts/agentic-code-review.md)** — When agents generate code faster than anyone can read it, the bottleneck moves from writing to **verification**: review becomes the highest-leverage skill, and the human shifts from "in the loop" to "on the loop".
@@ -27,6 +27,7 @@ _Measuring quality: evals, LLM judges, error analysis._
 - **[Heterogeneous reviewers: low overlap between tools](../concepts/heterogeneous-reviewers.md)** — AI code reviewers overlap very little: rather than hunting for "the best" tool, run several with complementary strengths, like an ensemble.
 - **[LLM-as-a-judge](../concepts/llm-as-a-judge.md)** — using an LLM, guided by a rubric of criteria, to automatically score an agent's outputs when there is no ground truth to compare against.
 - **[LLM-evaluators (LLM judges) — Eugene's view](../concepts/llm-evaluators.md)** — a synthesis of two dozen papers on LLM-as-a-Judge: when and how to use them, their known biases, and how to align them with human criteria.
+- **[TDD inside the agent loop](../concepts/tdd-in-the-agent-loop.md)** — telling a coding agent to run red-green-refactor by itself costs several times the tokens and showed no quality gain in a small exploratory eval, where non-TDD solutions were usually ranked higher. Most TDD benefits depend on a human in the loop; the author measures regression-test quality directly with mutation testing instead.
 - **[Tool retrieval (RAG over tools)](../concepts/tool-retrieval.md)** — when you have hundreds of tools, **dynamically retrieve** a relevant subset per query instead of exposing them all in the prompt.
 
 ### 🟢 Overview / introductory

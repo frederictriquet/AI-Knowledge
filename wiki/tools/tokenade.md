@@ -4,13 +4,13 @@ title: "Tokenade"
 themes: [efficiency-cost]
 type: "CLI"
 url: https://tokenade.net/
-pricing_model: "Proprietary freemium (Free + Pro $9.90/month)"
+pricing_model: "Open-source (MIT/Apache-2.0), free; paid tier ❓ not found at source on 2026-12-08"
 llm_cost: "No LLM inference — reduces the tokens sent to LLMs (saves on the API bill)"
 objectives: [cost-control]
 family: "Token & agent-behavior optimization"
-eco_icons: "🎁🔁"
+eco_icons: "🔓"
 llm_cost_icons: "🟢"
-summary: "Proprietary CLI that cuts up to 88% of the tokens agents send to LLMs (semantic search, output trimming, selective MCP-tool loading); free up to 20M tokens, Pro $9.90/month"
+summary: "Open-source CLI (MIT/Apache-2.0) that claims to cut up to 88% of the tokens agents send to LLMs (semantic search, output trimming, selective MCP-tool loading); free, repo created 2026-10-18"
 ---
 
 # Tokenade
@@ -24,9 +24,7 @@ summary: "Proprietary CLI that cuts up to 88% of the tokens agents send to LLMs 
 3. **Selective MCP-tool loading** — expose only the useful tools.
 
 ## Pricing model
-**Freemium, proprietary** (not announced as open-source):
-- **Free**: up to **20M tokens** saved, no credit card.
-- **Pro**: **$9.90/month** (excl. tax) — unlimited token savings.
+**Free and open source**, dual-licensed **MIT / Apache-2.0** (repo `pi-infected/tokenade`, `LICENSE-MIT` and `LICENSE-APACHE`). tokenade.net/pricing redirects to the install docs; any paid tier or usage quota: ❓ not found at source on 2026-12-08.
 
 ## LLM cost
 **No LLM inference of its own** 🟢. Tokenade runs no model: it **reduces the tokens *sent* to the LLMs** by the agent. Its effect is a **direct saving** on the API bill (up to 88% fewer tokens claimed). To distinguish from [Caveman](caveman.md), which compresses the model's *output*: Tokenade mainly optimizes the **input / context** (files, command outputs, loaded MCP tools).
@@ -35,12 +33,14 @@ summary: "Proprietary CLI that cuts up to 88% of the tokens agents send to LLMs 
 Lowering the cost and the context noise of coding agents, particularly useful for those who pay for LLMs by usage (API, BYOK). The gain is presented without degradation of answer quality.
 
 ## Notes
-- **"Token reduction" cluster**: same goal as [CodeGraph](codegraph.md), [Polaris (polarismcp.com)](polaris.md), [GraphMind](graphmind.md) (input/context side) and [Caveman](caveman.md) (output side) — but Tokenade is **proprietary/freemium**, where most others are open-source. A "product" positioning with a free quota then subscription.
-- Clever business model: you pay a small subscription to save far more in LLM token cost.
+- **"Token reduction" cluster**: same goal as [CodeGraph](codegraph.md), [Polaris (polarismcp.com)](polaris.md), [GraphMind](graphmind.md) (input/context side) and [Caveman](caveman.md) (output side) — Tokenade is open source like most of them.
+- Young codebase: GitHub repo created on 2026-10-18 (GitHub API) → little track record.
 - To dig into: where the optimization runs (local vs service), and exact per-agent compatibility.
 - ⚠️ The figures ("up to 88%", "no quality loss") are self-reported and unverified; any context pruned by mistake can **degrade** answers (regressions) — benefit to test on your own flow.
 
 ## Source
-- Official site: https://tokenade.net/
+- Official site: https://tokenade.net/ · install docs (target of https://tokenade.net/pricing)
+- Repo: https://github.com/pi-infected/tokenade (`LICENSE-MIT`, `LICENSE-APACHE`)
+- ⚠️ Do not confuse with "Tokenate", a financial-asset tokenization platform, unrelated.
 
-*(verified on 2026-06-15 — official landing page; ⚠️ do not confuse with "Tokenate", a financial-asset tokenization platform, unrelated)*
+*(verified on 2026-12-08 — tokenade.net, tokenade.net/pricing, GitHub API)*

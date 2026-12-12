@@ -10,7 +10,7 @@ objectives: [production]
 family: "General-purpose multi-agent frameworks (for developers)"
 eco_icons: "🔓🎁💳"
 llm_cost_icons: "🔑"
-summary: "**RAG-first** (MIT): connectors, indexing, query, agentic Workflows. Strength = **LlamaParse** (OCR parsing of complex docs). Usage-based LlamaCloud (credits: Free 10k → Starter $50 → Pro $500). Concept: [📄 note](../concepts/llamaindex.md)"
+summary: "**RAG-first** (MIT): connectors, indexing, query, agentic Workflows. Strength = **LlamaParse** (OCR parsing of complex docs). Usage-based LlamaCloud (credits at $1.50 per 1,000; 10k free credits/month). Concept: [📄 note](../concepts/llamaindex.md)"
 ---
 
 # LlamaIndex
@@ -24,7 +24,7 @@ Open-source **Python** (`llama_index`) **and TypeScript** (`LlamaIndexTS`) frame
 
 ## Pricing model
 - **Framework: open-source MIT**, free.
-- **LlamaCloud / LlamaParse**: paid **usage-based in credits** (1,000 credits = $1.25). Plans: **Free** $0 (10k credits) → **Starter** $50/month (40k) → **Pro** $500/month (400k) → **Enterprise** on quote. LlamaParse bills **per page** by mode: Fast 1 credit, Cost-effective 3, Agentic 10, Agentic Plus 45 (≈ 800 to 18 pages/$).
+- **LlamaCloud / LlamaParse**: paid **usage-based in credits** ($1.50 per 1,000 credits), with **10k free credits per month**; **Enterprise** on quote. LlamaParse bills **per page** by mode: Fast 1 credit, Cost-effective 3, Agentic 10, Agentic Plus 45 (≈ 667 to 15 pages/$ at $1.50 per 1,000 credits).
 
 ## LLM cost
 **🔑 BYOK on the framework side**: you supply your model **+ embedding** keys (OpenAI by default, but pluggable to any model, or `llm=None`). ⚠️ Nuance: on the **managed LlamaParse** side, the internal LLM/VLM parsing costs are **included in the credit** (not BYOK) — you pay in credits, not via your key.
@@ -38,4 +38,4 @@ The **RAG-first** choice: large catalog of connectors, and especially **LlamaPar
 - Some managed services shown as "free (beta)" — status to reconfirm.
 
 ## Source
-https://www.llamaindex.ai/pricing · https://developers.llamaindex.ai/python/cloud/general/pricing/ · LICENSE MIT (github.com/run-llama/llama_index). *(verified on 2026-06-16)*
+https://www.llamaindex.ai/pricing · https://developers.llamaindex.ai/python/cloud/general/pricing/ · LICENSE MIT (github.com/run-llama/llama_index). *(verified on 2026-12-08 — llamaindex.ai/pricing: credit price, free monthly credits)*

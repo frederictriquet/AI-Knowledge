@@ -48,7 +48,7 @@ Giving an agent a structural understanding of the code **plus a durable memory**
 - `gm_memory_add`: persistent memory of architecture decisions and conventions, recalled in every session.
 
 ## Notes
-- **Synthesis of the "token reduction" cluster**: GraphMind brings together in one product what [CodeGraph](codegraph.md) (code graph), [Polaris (polarismcp.com)](polaris.md) (semantic doc search) and [Cavemem](cavemem.md) (persistent memory) do separately — but as a packaged commercial offering (desktop app + SaaS), where the others are purely open-source/CLI projects.
+- **Synthesis of the "token reduction" cluster**: GraphMind brings together in one product what [CodeGraph](codegraph.md) (code graph), [Polaris (polarismcp.com)](polaris.md) (semantic doc search) and [Cavemem](cavemem.md) (persistent memory) do separately — but as a packaged commercial offering (desktop app + SaaS), where the others are open-source/CLI projects (Polaris adds a paid Pro tier).
 - MIT core but monetization via remote embeddings + hosting → "open-core" model.
 - Written in Rust (available via Cargo), DuckDB for the graph.
 

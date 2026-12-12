@@ -10,7 +10,7 @@ theme: security
 
 _Threats, injections and defense of LLM systems._
 
-## Concepts (21)
+## Concepts (22)
 
 ### 🔴 Substance / core
 - **[AI injections: direct and indirect prompt injection](../concepts/ai-injections-basics.md)** — sending untrusted data to an LLM is the modern equivalent of SQL injection or XSS: the attacker reprograms the AI's "persona" and objective.
@@ -33,6 +33,7 @@ _Threats, injections and defense of LLM systems._
 - **[The Dual LLM pattern](../concepts/dual-llm-pattern.md)** — A defensive architecture: a Privileged LLM (with tools and privileges, NEVER sees untrusted content) plus a Quarantined LLM (processes untrusted content, no privileges); the privileged one manipulates symbolic references, not the untrusted text.
 
 ### 🟡 Tradeoff / intermediate
+- **[Agent containment (bound what the agent can reach)](../concepts/agent-containment-sandboxing.md)** — instead of asking a human to approve each agent action, bound what the agent *can* reach (sandbox, VM, filesystem mounts, egress controls) so the damage from user misuse, model misbehaviour or an attack is capped deterministically, and treat model-layer defences as a probabilistic layer inside that boundary.
 - **[Entry-node guardrail (Granite Guardian)](../concepts/entry-node-guardrail.md)** — place a moderation detector (HAP/PII via Granite Guardian) as the very first node of the graph, and route through a conditional edge to block undesirable content BEFORE it reaches the LLM and the tools.
 - **[OWASP Top 10 LLM & agentic threats](../concepts/owasp-llm-agentic.md)** — the de facto standard security reference: a shared taxonomy of LLM risks, extended by a section specific to agentic threats.
 - **[Spotlighting](../concepts/spotlighting.md)** — explicitly mark untrusted data in the prompt so the model distinguishes "instructions" from "data" and does not execute injected content.

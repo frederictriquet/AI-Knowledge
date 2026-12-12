@@ -55,14 +55,14 @@ _Frameworks and libraries for building agents._
 - **[oh-my-pi (omp)](../tools/oh-my-pi.md)** — _CLI / TUI (terminal coding agent)_
 - **[OpenAI Agents SDK](../tools/openai-agents-sdk.md)** — _Python + TypeScript SDK (lightweight agents)_
 - **[Orca](../tools/orca.md)** — _Desktop app (Mac/Win/Linux) + mobile — Agent Development Environment (ADE)_
+- **[Paradev](../tools/paradev.md)** — _Desktop and mobile application (coding-agent orchestrator)_
 - **[Pydantic AI](../tools/pydantic-ai.md)** — _Type-safe Python agent framework_
 - **[Relay.app](../tools/relay-app.md)** — _AI workflow automation + human-in-the-loop (SaaS)_
-- **[Sculptor](../tools/sculptor.md)** — _Mac desktop app — agent orchestrator_
+- **[Sculptor](../tools/sculptor.md)** — _Desktop app (Mac Apple Silicon, Linux) — agent orchestrator_
 - **[Serena](../tools/serena.md)** — _MCP server / coding-agent toolkit_
 - **[Sim (Sim Studio)](../tools/sim.md)** — _Visual agent-workflow builder — open-source + Cloud_
 - **[Supacode](../tools/supacode.md)** — _Native macOS desktop application (coding-agent orchestrator)_
 - **[Superpowers](../tools/superpowers.md)** — _Agentic-skills plugin / framework (cross-platform)_
-- **[Superset (superset-sh)](../tools/superset.md)** — _Desktop application (coding-agent orchestrator)_
 - **[Task Master (Taskmaster)](../tools/task-master.md)** — _CLI + MCP server (task management for agents)_
 - **[Trae](../tools/trae.md)** — _Application (IDE)_
 - **[TRIP-workflow](../tools/trip-workflow.md)** — _Skills pack / dev workflow (SKILL.md) for AI coding agents_

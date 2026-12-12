@@ -10,7 +10,7 @@ objectives: [production]
 family: "General-purpose multi-agent frameworks (for developers)"
 eco_icons: "🔓🎁💳"
 llm_cost_icons: "🔑"
-summary: "**TypeScript-native** (Apache 2.0 core; Gatsby team): agents, workflows, RAG, memory, evals, on Vercel AI SDK. Fills the gap vs the Python ecosystem. Mastra Cloud (beta): Starter $0 → Teams $250. YC W25, $13M seed"
+summary: "**TypeScript-native** (Apache 2.0 core; Gatsby team): agents, workflows, RAG, memory, evals, on Vercel AI SDK. Fills the gap vs the Python ecosystem. Mastra Cloud (beta): Free $0 → Starter $25 → Team $250/month. YC W25, $13M seed"
 ---
 
 # Mastra
@@ -22,7 +22,7 @@ Open-source **TypeScript/JS** framework (not a Python port), built for the JS ec
 
 ## Pricing model
 - **Core: open-source Apache 2.0.** The `ee/` directory (Enterprise Edition) is **source-available under the "Mastra Enterprise License"** (dual-license).
-- **Mastra Cloud** (deployment/monitoring, public beta): **Starter** $0/month (100k obs. events, 24 CPU-h, 15 days) → **Teams** $250/month (1M events, SSO, SOC 2) → **Enterprise** on quote (RBAC, audit, SLA).
+- **Mastra Cloud** (deployment/monitoring, public beta): **Free** $0/month → **Starter** $25/month → **Team** $250/month → **Enterprise** on quote (RBAC, audit, SLA). ❓ Per-tier quotas (events, CPU-hours, retention) not re-checked on 2026-12-08.
 
 ## LLM cost
 **🔑 BYOK, model-agnostic** via **model routing** (40+ providers: OpenAI, Anthropic, Gemini…). The open-source framework **does not bill tokens**. The only **optional** exception: Mastra Cloud's "Memory Gateway", billed at **Market Rate + 5.5%** if you route through it.
@@ -36,4 +36,4 @@ The choice when building an AI product **in TypeScript** (JS front and back) and
 - Customer logos (Replit, PayPal, SoftBank…) = Mastra communication, not audited.
 
 ## Source
-https://mastra.ai/ · https://mastra.ai/pricing · https://mastra.ai/blog/apache-license · github.com/mastra-ai/mastra (LICENSE.md Apache 2.0 + ee/LICENSE) · https://mastra.ai/blog/seed-round. *(verified on 2026-06-16; beta status/counters volatile)*
+https://mastra.ai/ · https://mastra.ai/pricing · https://mastra.ai/blog/apache-license · github.com/mastra-ai/mastra (LICENSE.md Apache 2.0 + ee/LICENSE) · https://mastra.ai/blog/seed-round. *(verified on 2026-12-08 — mastra.ai/pricing: Mastra Cloud plan prices; beta status/counters volatile)*

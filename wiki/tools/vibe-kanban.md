@@ -30,10 +30,10 @@ summary: "Coding-agent orchestrator (**Apache-2.0**, Rust, ~28k★): kanban issu
 Reorganizing the dev cycle around parallel agents: planning tasks, launching several agents simultaneously in isolation, tracking/reviewing/merging from a single board. For developers who want to supervise a "team" of agents rather than drive a single agent at a time.
 
 ## Notes
-- **Family 1b (coding orchestrators & multi-agent systems)**: very close to [Multica](multica.md) (board + teammate-agents), [Orca](orca.md), [Conductor](conductor.md), [Superset (superset-sh)](superset.md) — parallel execution in git worktrees. Vibe Kanban stands out for its **true Apache-2.0 license** (vs the open-core/source-available of Multica/Superset/Supacode) and its **integrated browser** for testing.
+- **Family 1b (coding orchestrators & multi-agent systems)**: very close to [Multica](multica.md) (board + teammate-agents), [Orca](orca.md), [Conductor](conductor.md), [Paradev](paradev.md) — parallel execution in git worktrees. Vibe Kanban stands out for its **true Apache-2.0 license** (vs the open-core/source-available licenses of Multica/Supacode) and its **integrated browser** for testing.
 - ⚠️ **Post-shutdown maintenance is thin**: 10 commits from 2026-05-01 to 2026-10-09 (top contributors include former core-team members), one release in five months (v0.1.44 on 2026-04-24 → v0.1.45 on 2026-09-19), 544 open issues; the announced "roadmap for the community edition" was not found. Not dead, but not a base to build a team process on.
 - ❓ **Team/collaborative features**: the shared kanban, comments and organisations were remote services and are gone from the hosted offer; whether the self-hosted Docker deployment still provides them is not documented → treat Vibe Kanban as a **single-developer local tool** until verified. For a maintained team board, see [Multica](multica.md) (source-available, not OSI).
-- The "coding-agent orchestrators" sub-cluster is very crowded (Superset, Conductor, Supacode, Orca, Multica, Vibe Kanban) — a market in strong ferment and consolidation.
+- The "coding-agent orchestrators" sub-cluster is very crowded (Paradev, Conductor, Supacode, Orca, Multica, Vibe Kanban) — a market in strong ferment and consolidation.
 
 ## Source
 - Site: https://www.vibekanban.com/ (+ /pricing, /docs) · repo: https://github.com/BloopAI/vibe-kanban (Apache-2.0, ~28k★, not archived, last push 2026-09-19, verified via GitHub API) · npm `vibe-kanban` (latest 0.1.45, 2026-09-19)

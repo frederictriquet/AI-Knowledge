@@ -49,7 +49,7 @@ Automate vulnerability assessments on web apps, APIs and infrastructure: reconna
 - ⚠️ **Localhost mode removes the isolation**: the LLM acts with your shell's privileges on your real filesystem; closed approval is the only guardrail.
 - ⚠️ The project says to **run locally or on a LAN, never expose the dashboard publicly**; hardening listed by the author: Docker socket proxy, path-traversal prevention, localhost-only DB.
 - **Track record — author-reported**: the README lists CVEs found with "Claude + AIDA" (e.g. CVE-2026-49869, CVSS 10.0, Kestra; Appsmith advisories). Attribution to the tool is the author's claim; the share of human work is not stated.
-- Same author: [Neo-AI](neo-ai.md) (AI assistant for the Linux terminal). Sibling autonomous pentester: [Shannon (Keygraph)](shannon.md) (white-box, open-core).
+- Same author: [Neo-AI](neo-ai.md) (AI assistant for the Linux terminal; ⚠️ repo archived). Sibling autonomous pentester: [Shannon (Keygraph)](shannon.md) (white-box, open-core).
 - Small project: ~508★, 83 forks, single maintainer plus occasional contributors.
 
 ## Source

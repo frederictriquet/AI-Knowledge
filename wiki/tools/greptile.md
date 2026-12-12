@@ -4,13 +4,13 @@ title: "Greptile"
 themes: [evaluation]
 type: "Web service (GitHub app)"
 url: https://www.greptile.com/
-pricing_model: "Proprietary (SaaS) — Freemium / Subscription per seat + usage"
+pricing_model: "Proprietary (SaaS) — Freemium / usage-based (credits at $1 each, no seat fees)"
 llm_cost: "Included (the vendor provides the LLM in the price)"
 objectives: [code-generation, reliability]
 family: "AI code review"
-eco_icons: "🎁🔁💳"
+eco_icons: "🎁💳"
 llm_cost_icons: "📦"
-summary: "AI PR reviewer with **whole-codebase understanding** (strong on architecture/context); ~82% of bugs caught (recall > precision). Pro $30/seat/month (50 reviews included, +$1/review), Enterprise (self-host). Free for qualifying OSS, -50% for startups"
+summary: "AI PR reviewer with **whole-codebase understanding** (strong on architecture/context); ~82% of bugs caught (recall > precision). Usage billed in credits at $1 each, no seat fees, unlimited developers; Enterprise (self-host). Free for qualifying OSS, -50% for startups"
 ---
 
 # Greptile
@@ -21,13 +21,15 @@ summary: "AI PR reviewer with **whole-codebase understanding** (strong on archit
 Application connected to GitHub (GitHub Enterprise on Enterprise); automatic PR review with a codebase graph to catch cross-file impacts that a local review misses. In the benchmark cited by Addy Osmani: ~82% of bugs caught, trading precision for recall.
 
 ## Pricing model
-Proprietary, freemium (observed 2026-06-17):
-- **Pro**: $30/seat/month — 50 reviews included, then $1/extra review.
+Proprietary, usage-based (greptile.com/pricing, checked 2026-12-08):
+- **Usage**: billed in credits at $1 each; **no seat fees**, unlimited developers. Cost scales with review volume rather than team size.
+
+Other terms (observed 2026-06-17, not re-checked on 2026-12-08):
 - **Enterprise**: on quote — dedicated support, **self-hosting** (exclusive to this plan).
 - 14-day trial; **free** for qualifying open-source projects; **-50%** for pre-Series A startups (<$2M revenue).
 
 ## LLM cost
-**Included (📦)**: the LLM is provided by Greptile in the price (per seat + per review) — no BYOK, no tokens billed separately.
+**Included (📦)**: the LLM is provided by Greptile in the price (billed through credits) — no BYOK, no tokens billed separately.
 
 ## What it's for
 Detecting bugs that depend on the project's **global context** (architecture, conventions, cross-module side effects), where "local" reviewers are blind. A good complement to a precision-oriented tool.
@@ -37,4 +39,4 @@ Detecting bugs that depend on the project's **global context** (architecture, co
 - Self-host reserved to Enterprise; worth knowing if data cannot leave.
 
 ## Source
-https://www.greptile.com/pricing *(verified on 2026-06-17)*
+https://www.greptile.com/pricing *(verified on 2026-12-08 — greptile.com/pricing)*

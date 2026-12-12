@@ -18,7 +18,7 @@ summary: "Open-source (Apache 2.0) AI coding assistant, **model-agnostic** (BYOK
 **In one sentence** — Open-source AI coding assistant (VS Code / JetBrains extensions + CLI) that is fully **model-agnostic**: you plug in the models of your choice; a Hub lets you share assistants, rules and models.
 
 ## Type & integration
-IDE extensions (VS Code, JetBrains) + CLI, with autocomplete, chat and an agent mode. Continue Hub: a catalogue of reusable "assistants" and building blocks (models, rules, MCP). ⚠️ **Status**: Continue was **acquired by Cursor** (announced 2026-04-27); the standalone product/subscription is being wound down, but the **open-source codebase remains available** as a foundation. (Context: Anysphere/Cursor itself is in the process of being acquired by SpaceX, announced 2026-06-16.)
+IDE extensions (VS Code, JetBrains) + CLI, with autocomplete, chat and an agent mode. Continue Hub: a catalogue of reusable "assistants" and building blocks (models, rules, MCP). ⚠️ **Status**: Continue was **acquired by Cursor** (announced 2026-04-27); the standalone product/subscription is being wound down, but the **open-source codebase remains available** as a foundation. (Context: Cursor has been acquired by SpaceX, per cursor.com/blog/joining-spacex.)
 
 ## Pricing model
 **Open-source (Apache 2.0)** core, historically freemium (free Solo / Teams / Enterprise tiers around the Hub). ⚠️ With the acquisition, the future of the paid offerings is uncertain — to be reconfirmed. The OSS code itself remains usable.
