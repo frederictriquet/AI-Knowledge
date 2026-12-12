@@ -109,7 +109,24 @@ def note_hook(slug):
     except OSError:
         return ""
     m = re.search(r"\*\*In one sentence\*\*\s*[—–-]\s*(.+)", txt)
-    return m.group(1).strip() if m else ""
+    return rebase_concept_links(m.group(1).strip()) if m else ""
+
+
+def rebase_concept_links(text):
+    """Rewrite links relative to concepts/ so they resolve from a sibling directory.
+
+    Hooks are copied into themes/ and guides/, both siblings of concepts/: a bare
+    target such as `agent-skills.md` becomes `../concepts/agent-skills.md`.
+    Absolute URLs, anchors and targets already starting with `../` are unchanged.
+    """
+    def fix(m):
+        label, target = m.group(1), m.group(2)
+        if re.match(r"^([a-z][a-z0-9+.-]*:|#|/|\.\./)", target, re.I):
+            return m.group(0)
+        if target.startswith("./"):
+            target = target[2:]
+        return f"[{label}](../concepts/{target})"
+    return re.sub(r"\[([^\]]*)\]\(([^)\s]+)\)", fix, text)
 
 
 def render_concept_block(obj, items):

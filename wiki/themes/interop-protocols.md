@@ -14,7 +14,7 @@ _Interoperability standards (MCP, A2A…)._
 
 ### 🔴 Substance / core
 - **[MCP (Model Context Protocol)](../concepts/mcp.md)** — the open standard (Anthropic, 2024) that connects a model to external tools/data via a host/client/server trio over JSON-RPC 2.0; the "USB-C" of tool integration, not an orchestration framework.
-- **[Skills over MCP](../concepts/skills-over-mcp.md)** — the MCP extension `io.modelcontextprotocol/skills` (SEP-2640) lets a server ship [Agent Skills](agent-skills.md) next to its tools, as resources listed with a SHA-256 file manifest, so the guidance updates with the server; the price is server-authored instructions and code landing on the host, which the specification itself rates as a higher-risk surface than a remote tool call.
+- **[Skills over MCP](../concepts/skills-over-mcp.md)** — the MCP extension `io.modelcontextprotocol/skills` (SEP-2640) lets a server ship [Agent Skills](../concepts/agent-skills.md) next to its tools, as resources listed with a SHA-256 file manifest, so the guidance updates with the server; the price is server-authored instructions and code landing on the host, which the specification itself rates as a higher-risk surface than a remote tool call.
 
 ### 🟡 Tradeoff / intermediate
 - **[A2A (Agent2Agent)](../concepts/a2a.md)** — the agent↔agent protocol (Google, April 2025, now under the Linux Foundation) where each agent publishes a discoverable Agent Card, then communicates over JSON-RPC 2.0 on HTTPS with SSE for streaming.
