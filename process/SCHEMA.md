@@ -104,6 +104,7 @@ The **objective axis** (frontmatter `objectives`, multi-valued, **shared by conc
 | `/kb:ingest <src>` | Concept ingestion pipeline (→ `wiki/concepts/`), see `ENRICHMENT.md` | ✍️ **after human validation (step 6)** |
 | `/kb:tool <name/url>` | Adds a tool to the census (source verification → note → row → log) | ✍️ yes (explicit invocation) |
 | `/kb:query <question>` | Answers from the corpus, with citations; flags gaps | ❌ proposes to write back |
+| `/kb:scout [hub\|topic] [--since date]` | Lists the articles of the sources already in the base that are not archived or ingested yet, triaged for `analyze`/`ingest` | ❌ proposes only |
 | `/kb:lint` | Corpus health (structure/sources/freshness/duplicates) + audit | ✍️ index regenerated; fixes upon agreement |
 | `/kb:refresh [tool\|--stale\|--all]` | Re-verifies at the source + propagates the update/deprecation everywhere (note + tables + log) | ✍️ **mixed**: automatic if mechanical, your OK if factual |
 | `/kb:log [TYPE] <msg>` | Timestamped entry in `wiki/log.md` | ✍️ append-only |

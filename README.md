@@ -105,6 +105,7 @@ The process is tooled by Claude Code slash-commands (`.claude/commands/kb/`, `kb
 | `/kb:tool <name/url>` | Add a tool to the census: verify at source → `wiki/tools/` note (frontmatter) → regenerate tables (`build_index.py`) → log |
 | `/kb:analyze <url>` | Critical analysis of an article (writing nothing), linked to the corpus + proposals |
 | `/kb:query <question>` | Answer from the wiki, with note citations |
+| `/kb:scout [hub\|topic] [--since date]` | List articles of the sources already in the base that are not archived or ingested yet, triaged for `/kb:analyze` or `/kb:ingest` (writing nothing) |
 | `/kb:lint` | Health checks (structure, sources, freshness, duplicates) + optional contradiction audit |
 | `/kb:refresh [tool\|--stale\|--all]` | Re-verify tool(s) at source and propagate the update everywhere (note + tables + log); deprecate if needed. "Mixed" level (auto if mechanical, your OK if factual). Run on demand |
 | `/kb:log [TYPE] <msg>` | Add an entry to the `wiki/log.md` journal (append-only) |
