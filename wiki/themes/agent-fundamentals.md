@@ -10,12 +10,13 @@ theme: agent-fundamentals
 
 _What an agent is, its components and its structural limits._
 
-## Concepts (14)
+## Concepts (15)
 
 ### 🔴 Substance / core
 - **[ACI: designing the agent-computer interface](../concepts/aci-agent-computer-interface.md)** — give as much care to tool definitions (names, descriptions, formats) as to prompts: the agent-computer interface (ACI) is, for an agent, what the human-computer interface is for a person.
 - **[Augmented language models (Weng's taxonomy)](../concepts/augmented-language-models.md)** — the sourced genealogy of tool-using agents: before packaged "function calling," three families of techniques (retrieval, code execution, API calls) were already augmenting a frozen LLM through the prompt alone.
 - **[Function-calling error taxonomy](../concepts/function-calling-error-taxonomy.md)** — a concrete grid for evaluating tool-calling: five errors detectable by deterministic rules, plus two semantic checks delegated to an LLM judge.
+- **[Self-improving harness (the harness as an optimization target)](../concepts/self-improving-harness.md)** — the harness (the code around a model that sets its prompts, tools, context management, sub-agents, memory and workflow) can itself be searched and rewritten by a coding agent against an evaluator, and Lilian Weng argues this, more than models rewriting their weights, is the near-term path to self-improvement, provided the evaluator and permission controls stay outside the loop being optimized.
 - **[The 5 composable workflow patterns (Anthropic)](../concepts/workflow-patterns.md)** — a catalog of composable patterns, from simplest to most complex, to assemble yourself rather than delegate to a framework.
 - **[Workflows vs agents: Anthropic's architectural distinction](../concepts/workflows-vs-agents.md)** — distinguish **workflows** (LLMs and tools orchestrated by predefined code paths) from **agents** (the LLM dynamically directs its own process), instead of calling everything "agentic".
 

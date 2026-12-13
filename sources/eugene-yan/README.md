@@ -7,6 +7,7 @@ Posts de [eugeneyan.com](https://eugeneyan.com/) sur le **ML/LLM en production**
 - [Patterns for Building LLM-based Systems & Products](md/llm-patterns.md)
 - [Task-Specific LLM Evals that Do & Don't Work](md/evals.md)
 - [Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)](../../fiches/llm-evaluators.md)
+- [Lessons from 12 Evals: Where They Break and What to Measure Instead](md/public-evals.md) → concept note [benchmark-grader-validity](../../wiki/concepts/benchmark-grader-validity.md)
 
 ## Fiches de synthèse
 

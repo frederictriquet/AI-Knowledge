@@ -10,7 +10,10 @@ theme: benchmarks
 
 _Test sets and standardized metrics._
 
-## Concepts (4)
+## Concepts (5)
+
+### 🔴 Substance / core
+- **[Benchmark grader validity (failing correct work, passing wrong work)](../concepts/benchmark-grader-validity.md)** — an agent benchmark score is only as valid as its grader: in 8 of 12 public evals reviewed by Eugene Yan, audits or issue reports found graders rejecting valid work, and assertions or rubrics that only check for an expected point let hallucinated work pass, so a score mixes model errors with grader errors whose share grows as models improve.
 
 ### 🟡 Tradeoff / intermediate
 - **[Agent & LLM benchmarks (reference)](../concepts/benchmarks-agents.md)** — four reference benchmarks (SWE-bench, τ-bench, GAIA, WebArena) that measure agents on realistic, long, tool-using tasks — and where, consistently, they remain far below human performance.

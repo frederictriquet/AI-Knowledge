@@ -2,7 +2,7 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py` — do not edit by hand.
 
-185 concepts · 108 tools · each theme opens a hub page (concepts + tools).
+188 concepts · 109 tools · each theme opens a hub page (concepts + tools).
 
 ## Guides by objective (cross-cutting)
 
@@ -16,7 +16,7 @@
 
 | Theme | Concepts | Tools |
 |---|---:|---:|
-| [🧱 Agent fundamentals](themes/agent-fundamentals.md) | 14 | 1 |
+| [🧱 Agent fundamentals](themes/agent-fundamentals.md) | 15 | 1 |
 | [🧠 Reasoning & planning](themes/reasoning-planning.md) | 22 | 1 |
 | [✍️ Prompting](themes/prompting.md) | 24 | 4 |
 | [🔧 Tools & function calling](themes/tools-function-calling.md) | 12 | 8 |
@@ -24,9 +24,9 @@
 | [💾 Memory](themes/memory.md) | 6 | 11 |
 | [👥 Multi-agent](themes/multi-agent.md) | 10 | 22 |
 | [🔌 Interop protocols](themes/interop-protocols.md) | 6 | 2 |
-| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 38 |
-| [📊 Evaluation](themes/evaluation.md) | 15 | 12 |
-| [🏁 Benchmarks](themes/benchmarks.md) | 4 | 0 |
-| [🔐 Security](themes/security.md) | 22 | 13 |
+| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 39 |
+| [📊 Evaluation](themes/evaluation.md) | 16 | 12 |
+| [🏁 Benchmarks](themes/benchmarks.md) | 5 | 0 |
+| [🔐 Security](themes/security.md) | 22 | 14 |
 | [⚡ Efficiency & cost](themes/efficiency-cost.md) | 9 | 16 |
 | [⚖️ Governance, alignment & ops](themes/governance-alignment-ops.md) | 14 | 18 |

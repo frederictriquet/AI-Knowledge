@@ -7,6 +7,7 @@ Posts de [hamel.dev](https://hamel.dev/) sur l'**évaluation** des produits IA �
 - [Your AI Product Needs Evals](md/evals.md)
 - [A Field Guide to Rapidly Improving AI Products](md/field-guide.md)
 - [Using LLM-as-a-Judge for Evaluation](md/llm-judge.md)
+- [How To Use Decision Models for Evals](md/decision-model-evals.md) (Hamel Husain, Antaripa Saha) → concept note [decision-models-for-evals](../../wiki/concepts/decision-models-for-evals.md)
 
 ## Fiches de synthèse
 

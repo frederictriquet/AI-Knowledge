@@ -10,7 +10,7 @@ theme: evaluation
 
 _Measuring quality: evals, LLM judges, error analysis._
 
-## Concepts (15)
+## Concepts (16)
 
 ### 🔴 Substance / core
 - **[Agentic code review: from writing to verification](../concepts/agentic-code-review.md)** — When agents generate code faster than anyone can read it, the bottleneck moves from writing to **verification**: review becomes the highest-leverage skill, and the human shifts from "in the loop" to "on the loop".
@@ -24,6 +24,7 @@ _Measuring quality: evals, LLM judges, error analysis._
 
 ### 🟡 Tradeoff / intermediate
 - **[Contextual Retrieval](../concepts/contextual-retrieval.md)** — prefix each chunk with a short context (situating the chunk in its document) *before* embedding, to reduce retrieval failures caused by ambiguous chunks.
+- **[Decision models for evals (threshold tuning and calibration)](../concepts/decision-models-for-evals.md)** — decision models (classification APIs that return a probability for a yes/no question, such as TypeSafe's Jev, Perplexity Decider, Liquid d1, Cloudflare Clef and OpenAI Decisions) can replace an LLM judge in pass/fail evals for a fraction of a cent per trace, but only after setting minimum precision and recall for the use case, tuning the decision threshold on labelled traces instead of keeping the default 0.50, and checking calibration before reading a score as a probability.
 - **[Heterogeneous reviewers: low overlap between tools](../concepts/heterogeneous-reviewers.md)** — AI code reviewers overlap very little: rather than hunting for "the best" tool, run several with complementary strengths, like an ensemble.
 - **[LLM-as-a-judge](../concepts/llm-as-a-judge.md)** — using an LLM, guided by a rubric of criteria, to automatically score an agent's outputs when there is no ground truth to compare against.
 - **[LLM-evaluators (LLM judges) — Eugene's view](../concepts/llm-evaluators.md)** — a synthesis of two dozen papers on LLM-as-a-Judge: when and how to use them, their known biases, and how to align them with human criteria.
