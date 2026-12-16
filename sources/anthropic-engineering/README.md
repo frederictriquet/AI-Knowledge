@@ -14,10 +14,13 @@
 - [Introducing advanced tool use on the Claude Developer Platform](md/advanced-tool-use.md)
 - [Writing effective tools for agents — with agents](md/writing-tools-for-agents.md)
 - [Demystifying evals for AI agents](md/demystifying-evals-for-ai-agents.md)
+- [Building strong safety evaluations](md/building-strong-safety-evaluations.md)
 
 ## Concept notes
 
 - [benchmark-score-reliability](../../wiki/concepts/benchmark-score-reliability.md)
+- [safety-evaluation-design](../../wiki/concepts/safety-evaluation-design.md)
+- [llm-as-a-judge](../../wiki/concepts/llm-as-a-judge.md) (merged into an existing note)
 - [agent-memory-dreaming](../../wiki/concepts/agent-memory-dreaming.md)
 - [agent-containment-sandboxing](../../wiki/concepts/agent-containment-sandboxing.md)
 - [parallel-agent-teams-c-compiler](../../wiki/concepts/parallel-agent-teams-c-compiler.md)

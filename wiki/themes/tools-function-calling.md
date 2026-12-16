@@ -30,12 +30,14 @@ _Giving an agent tools and refining the agent-computer interface._
 ### 🟢 Overview / introductory
 - **[Tool calling / function calling](../concepts/tool-calling.md)** — the model emits a structured call (JSON + tool_call_id) that your code executes, then whose result it feeds back in.
 
-## Tools (8)
+## Tools (10)
 
 - **[Chrome DevTools MCP](../tools/chrome-devtools-mcp.md)** — _MCP server (browser automation)_
 - **[Computer use (Anthropic / Claude)](../tools/computer-use.md)** — _Model capability/tool (Anthropic API) + open-source reference implementation_
 - **[FastMCP](../tools/fastmcp.md)** — _Python library (MCP server/client/apps framework) + CLI; TypeScript counterpart; FastMCP Gateway web service_
+- **[Firecrawl](../tools/firecrawl.md)** — _Web API + MCP server + CLI; self-hostable server_
 - **[Firefox DevTools MCP](../tools/firefox-devtools-mcp.md)** — _MCP server (browser automation / inspection)_
+- **[Perplexity MCP](../tools/perplexity-mcp.md)** — _MCP server (hosted or local) over the Perplexity API Platform_
 - **[Playwright MCP](../tools/playwright-mcp.md)** — _MCP server (browser automation)_
 - **[Puppeteer MCP](../tools/puppeteer-mcp.md)** — _MCP server (browser automation)_
 - **[Serena](../tools/serena.md)** — _MCP server / coding-agent toolkit_

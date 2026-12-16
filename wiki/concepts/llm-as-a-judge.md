@@ -21,9 +21,18 @@ In IBM's eval pipeline, the LLM judge activates at step 4 ("Analyze the results"
 ## Tradeoff / insight (for a senior)
 To be calibrated: the literature documents biases (self-preference, sensitivity to position/order, to verbosity) that make the score non-neutral. Above all, the implementation presented is methodologically questionable: it reuses *the same* tool-equipped `agent` as judge (`agent.invoke(eval_input)`) instead of a separate evaluator — an agent that scores itself combines self-preference and context leakage. In production, separate the judge model from the evaluated model and fix a versioned rubric.
 
+**Field evidence on judges.**
+- **The judge model is a variable**: on one web agent, human graders gave 61.3%, a GPT-4o judge 71.8% and an o4-mini judge 58.3%; GPT-4o passed more bad work, o4-mini failed more good work (third-party study cited by [Eugene Yan, NeurIPS 2026 keynote](https://eugeneyan.com/speaking/neurips-2026)). Pin the judge when reporting a score, and re-align when the vendor retires it.
+- **A judge built on the evaluated style is not independent**: in the evaluation of the [cinetic](../tools/cinetic.md) video skill (author's `docs/evaluation.md`), the judge scoring against the skill's own house style preferred cinetic in every comparison, while a neutral blind judge preferred it in 7 of 23; an unchanged baseline film moved by up to 7 points between rounds. The author states that the house-style judge "is not independent evidence that viewers prefer the result".
+- **Grader checklist** from [Anthropic's safety-eval guidance](https://www.anthropic.com/research/building-strong-safety-evaluations): atomic yes/no criteria with what does not meet each one; state what must not change the verdict (disclaimers do not make harmful content harmless); hide design metadata from the judge; check correlation with length and flip pairwise order; flag and exclude items where the judge breaks; validate against human labels with chance-corrected agreement compared to agreement between humans. See [safety evaluation design](safety-evaluation-design.md).
+
 ## Primary source
 No formal academic reference — the "LLM-as-a-judge" pattern from the state of the art.
 
 ## See also
 - [taxonomie-erreurs-appel-fonction](function-calling-error-taxonomy.md)
 - [evaluation-trajectoire](trajectory-evaluation.md)
+- [LLM-as-a-judge: doing it right](llm-as-judge-correct.md)
+- [LLM evaluators](llm-evaluators.md)
+- [Benchmark grader validity](benchmark-grader-validity.md)
+- [Safety evaluation design](safety-evaluation-design.md)

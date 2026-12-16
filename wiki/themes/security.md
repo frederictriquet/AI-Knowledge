@@ -10,7 +10,7 @@ theme: security
 
 _Threats, injections and defense of LLM systems._
 
-## Concepts (22)
+## Concepts (24)
 
 ### 🔴 Substance / core
 - **[AI injections: direct and indirect prompt injection](../concepts/ai-injections-basics.md)** — sending untrusted data to an LLM is the modern equivalent of SQL injection or XSS: the attacker reprograms the AI's "persona" and objective.
@@ -31,9 +31,11 @@ _Threats, injections and defense of LLM systems._
 - **[Taxonomy of \"prompt hacking\](../concepts/prompt-hacking-taxonomy.md)** — the report structures prompting security into three blocks: attack types (injection vs jailbreak), concrete risks, and hardening measures — none of them fully reliable.
 - **[The "lethal trifecta](../concepts/lethal-trifecta.md)** — prompt injection becomes a real data leak only when an agent combines three capabilities at once; removing a single one neutralizes the whole class of attack.
 - **[The Dual LLM pattern](../concepts/dual-llm-pattern.md)** — A defensive architecture: a Privileged LLM (with tools and privileges, NEVER sees untrusted content) plus a Quarantined LLM (processes untrusted content, no privileges); the privileged one manipulates symbolic references, not the untrusted text.
+- **[Vulnerability discovery harness (from audit skill to multi-stage pipeline)](../concepts/vulnerability-discovery-harness.md)** — a vulnerability discovery harness turns an LLM security audit into a pipeline of narrow, stateless agent stages (reconnaissance, one hunter per attack class, adversarial validation, deduplication, cross-repository tracing) with all state in a database and deterministic checks between stages; Cloudflare built one from a single-repository audit skill after finding that one run of the skill caught about half of what repeated runs found, and reports 20,799 raw candidates over 128 repositories reduced to 7,245 findings sent to teams, without claiming any recall figure.
 
 ### 🟡 Tradeoff / intermediate
 - **[Agent containment (bound what the agent can reach)](../concepts/agent-containment-sandboxing.md)** — instead of asking a human to approve each agent action, bound what the agent *can* reach (sandbox, VM, filesystem mounts, egress controls) so the damage from user misuse, model misbehaviour or an attack is capped deterministically, and treat model-layer defences as a probabilistic layer inside that boundary.
+- **[Decision models as tool-call guards (gating agent actions)](../concepts/decision-model-tool-call-guard.md)** — a decision model (a classification API that returns a probability for a yes/no question) can sit in the agent loop and allow or stop each tool call for a few cents per thousand decisions, but in Katrina Rai's study on 1,135 labelled calls the guard's errors depended on whether it saw the tool results, the default threshold let up to 43% of hard hijacks through, and one model gave the same probability on identical calls only a third of the time.
 - **[Entry-node guardrail (Granite Guardian)](../concepts/entry-node-guardrail.md)** — place a moderation detector (HAP/PII via Granite Guardian) as the very first node of the graph, and route through a conditional edge to block undesirable content BEFORE it reaches the LLM and the tools.
 - **[OWASP Top 10 LLM & agentic threats](../concepts/owasp-llm-agentic.md)** — the de facto standard security reference: a shared taxonomy of LLM risks, extended by a section specific to agentic threats.
 - **[Spotlighting](../concepts/spotlighting.md)** — explicitly mark untrusted data in the prompt so the model distinguishes "instructions" from "data" and does not execute injected content.
@@ -50,7 +52,7 @@ _Threats, injections and defense of LLM systems._
 - **[MCP Kali Server](../tools/mcp-kali-server.md)** — _MCP server (command-execution bridge to Kali Linux)_
 - **[MCP ZAP Server](../tools/mcp-zap-server.md)** — _MCP server — OWASP ZAP operator_
 - **[PyRIT (Microsoft)](../tools/pyrit.md)** — _Python framework + CLI scanner (pyrit_scan, pyrit_shell) + browser GUI (CoPyRIT)_
-- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with parallel sub-agents) + Node validators_
+- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with sub-agents) + zero-dependency Node scripts_
 - **[security-guidance (Claude Code plugin)](../tools/security-guidance.md)** — _Claude Code plugin (hooks: Edit/Write, Stop, git commit/push) + Agent SDK reviewer_
 - **[Shannon (Keygraph)](../tools/shannon.md)** — _Autonomous CLI agent (white-box AI pentester)_
 - **[SkillSpector (NVIDIA)](../tools/skillspector.md)** — _CLI + Python library (LangGraph workflow); optional MCP server; Pi and OpenCode extensions; Docker image_

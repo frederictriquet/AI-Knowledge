@@ -34,7 +34,7 @@ _Augmenting the model through retrieval and managing context._
 - **[Chunking strategies](../concepts/chunking-strategies.md)** — four families of chunking, from the most mechanical (fixed size) to the most costly (semantic, agentic), to be chosen according to the document's structure.
 - **[Reports over RAG (RAG as a feature, not a benefit)](../concepts/reports-over-rag.md)** — Liu predicts a shift from "question-answer" RAG toward **report generation**, because the value of a report (decision support) far exceeds the time saved finding an answer.
 
-## Tools (24)
+## Tools (27)
 
 - **[Agent Booster](../tools/agent-booster.md)** — _MCP server / CLI_
 - **[Aider](../tools/aider.md)** — _CLI_
@@ -45,6 +45,7 @@ _Augmenting the model through retrieval and managing context._
 - **[Context7](../tools/context7.md)** — _MCP server + CLI/skill (library docs) — hosted service_
 - **[cq (Shared Agent Learning)](../tools/cq.md)** — _Open standard + CLI / agent plugin / MCP server (multi-host)_
 - **[Exa MCP](../tools/exa-mcp.md)** — _MCP server (web / neural search)_
+- **[Firecrawl](../tools/firecrawl.md)** — _Web API + MCP server + CLI; self-hostable server_
 - **[GitMCP](../tools/gitmcp.md)** — _Remote MCP server (GitHub repo → MCP)_
 - **[Graphify](../tools/graphify.md)** — _Skill + CLI (AI coding assistants: Claude Code, Cursor, Codex, Gemini CLI…)_
 - **[GraphMind](../tools/graphmind.md)** — _Desktop application / MCP server / CLI_
@@ -53,6 +54,7 @@ _Augmenting the model through retrieval and managing context._
 - **[LlamaIndex](../tools/llamaindex.md)** — _Python + TS framework (data/RAG + agents) + managed LlamaCloud/LlamaParse platform_
 - **[Microsoft Learn MCP](../tools/microsoft-learn-mcp.md)** — _Remote MCP server (official Microsoft docs)_
 - **[Milvus](../tools/milvus.md)** — _Open-source distributed vector database (Apache 2.0) + managed cloud (Zilliz)_
+- **[Perplexity MCP](../tools/perplexity-mcp.md)** — _MCP server (hosted or local) over the Perplexity API Platform_
 - **[pgvector](../tools/pgvector.md)** — _Open-source PostgreSQL extension (vector search)_
 - **[Pinecone](../tools/pinecone.md)** — _Web service (managed vector database, proprietary)_
 - **[Polaris (polarismcp.com)](../tools/polaris.md)** — _MCP server / CLI_
@@ -60,3 +62,4 @@ _Augmenting the model through retrieval and managing context._
 - **[Ref (ref.tools)](../tools/ref.md)** — _MCP server (up-to-date technical documentation)_
 - **[turbopuffer](../tools/turbopuffer.md)** — _Web service (serverless vector + full-text search, proprietary)_
 - **[Weaviate](../tools/weaviate.md)** — _Open-source vector database (BSD-3 core, Go) self-host + managed cloud_
+- **[WhisperX](../tools/whisperx.md)** — _Library + CLI (Python)_

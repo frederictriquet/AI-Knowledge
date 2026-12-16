@@ -10,7 +10,7 @@ theme: prompting
 
 _Crafting and optimizing prompts (techniques, in-context learning)._
 
-## Concepts (24)
+## Concepts (25)
 
 ### 🔴 Substance / core
 - **[Decomposition techniques](../concepts/decomposition-techniques.md)** — explicitly break a complex problem into simpler sub-problems, then solve them one by one, to make the final answer more reliable.
@@ -27,6 +27,7 @@ _Crafting and optimizing prompts (techniques, in-context learning)._
 ### 🟡 Tradeoff / intermediate
 - **[Automatic Prompt Engineer (APE) & automatic prompt design](../concepts/automatic-prompt-engineer-ape.md)** — a prompt is not a text to write by hand but an object to optimize: you have the LLM generate candidate instructions, then keep the best one according to a measurable scoring function.
 - **[Decomposition-first vs interleaved](../concepts/decomposition-first-vs-interleaved.md)** — plan everything up front then execute without re-reasoning (ReWOO) versus planning and revising at every observation (ReAct).
+- **[Human-readable output formats (controlled language, diagrams, HTML, video)](../concepts/human-readable-output-formats.md)** — when the bottleneck moves from producing model output to understanding it, the requested format matters: Andrej Karpathy ranks prose in the ASD-STE100 controlled language, then diagrams, then interactive HTML pages, then bespoke explainer videos, each easier to absorb than the last, but each richer format is also harder to verify and costlier to produce, and none of the ranking is measured.
 - **[Meta-prompting](../concepts/meta-prompting.md)** — give the LLM a reusable reasoning template for a class of tasks (structure and steps), rather than a throwaway prompt for a single case.
 - **[Prompt caching](../concepts/prompt-caching.md)** — reusing an already-computed response for an identical prompt, but beware: the tutorial implements an exact-match response cache on the client side (LangChain `SQLiteCache`), not provider-side prefix prompt caching (KV-cache).
 - **[Prompt chaining](../concepts/prompt-chaining.md)** — breaking a complex task into a sequence of simple prompts where the output of each step feeds the next.
@@ -42,8 +43,9 @@ _Crafting and optimizing prompts (techniques, in-context learning)._
 - **[What is prompt engineering](../concepts/prompt-engineering.md)** — the discipline of designing and iteratively refining the text instructions given to an LLM to steer its output.
 - **[Zero-shot prompting](../concepts/zero-shot-prompting.md)** — asking an LLM to perform a task without providing any example, relying solely on its pre-trained knowledge.
 
-## Tools (4)
+## Tools (5)
 
+- **[antialgorithm](../tools/antialgorithm.md)** — _Skill / Plugin (creative direction) + Python scripts_
 - **[GitHub Spec Kit](../tools/spec-kit.md)** — _CLI toolkit (spec-driven development)_
 - **[GSD (Get Shit Done)](../tools/gsd.md)** — _Meta-prompting / spec-driven development framework for coding agents (a layer on top of Claude Code & others)_
 - **[Hallmark](../tools/hallmark.md)** — _Skill / Plugin (web design) + Node CLI linter_

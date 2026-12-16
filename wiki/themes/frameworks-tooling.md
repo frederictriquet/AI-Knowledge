@@ -27,13 +27,14 @@ _Frameworks and libraries for building agents._
 - **[OpenAI Swarm](../concepts/openai-swarm.md)** — an OpenAI framework where each agent is a specialized unit and control is passed from one agent to another (handoff) over the course of the conversation.
 - **[Semantic Kernel](../concepts/semantic-kernel.md)** — Microsoft's agent SDK, with two built-in agent types (chat-completion and assistant) and a Process Framework to orchestrate step-based workflows.
 
-## Tools (40)
+## Tools (42)
 
 - **[Aider](../tools/aider.md)** — _CLI_
 - **[Archify](../tools/archify.md)** — _Skill + CLI (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Devin…)_
 - **[AutoGen / AG2](../tools/autogen-ag2.md)** — _Python conversational multi-agent framework (two lineages + a successor)_
 - **[BMAD-METHOD](../tools/bmad-method.md)** — _Framework / methodology (AI agents for the IDE)_
 - **[Cavekit](../tools/cavekit.md)** — _Plugin (Claude Code) + skills_
+- **[cinetic](../tools/cinetic.md)** — _Skill / Plugin (motion design, Remotion) + Node scripts_
 - **[Codex CLI](../tools/codex-cli.md)** — _CLI_
 - **[Conductor](../tools/conductor.md)** — _Mac desktop app (coding-agent orchestrator)_
 - **[Continue](../tools/continue.md)** — _IDE extension (VS Code / JetBrains) + CLI_
@@ -69,3 +70,4 @@ _Frameworks and libraries for building agents._
 - **[Trae](../tools/trae.md)** — _Application (IDE)_
 - **[TRIP-workflow](../tools/trip-workflow.md)** — _Skills pack / dev workflow (SKILL.md) for AI coding agents_
 - **[Vibe Kanban](../tools/vibe-kanban.md)** — _Kanban platform / coding-agent orchestration (web)_
+- **[WhisperX](../tools/whisperx.md)** — _Library + CLI (Python)_

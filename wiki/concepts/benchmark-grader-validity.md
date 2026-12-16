@@ -32,6 +32,14 @@ objectives: [reliability]
 - read a score as a model-harness pair: on Terminal Bench 2.0 one model scored 57.8% on the neutral Terminus 2 harness and 52.1% on its provider's own harness, another 32.6% vs 19.6%; evaluate candidate models inside your own production harness;
 - test multi-turn work: Laban et al. report models scoring 39% lower on average in simulated multi-turn conversations than single-turn.
 
+**Follow-up keynote (NeurIPS 2026 workshop on evals, [Eugene Yan, 2026-12-12](https://eugeneyan.com/speaking/neurips-2026))** — figures the author cites from other teams' studies (linked in the transcript):
+- **Judge drift**: one web agent on 300 tasks over 136 live websites scored 61.3% with human graders, 71.8% with a GPT-4o judge and 58.3% with an o4-mini judge (13.5 points below the GPT-4o judge). Every judge model retired by its vendor forces a re-alignment; pin the judge when reporting a score.
+- **Run-to-run spread**: LiveMCPBench, run 23 times with the same agent, judge and 95 tasks, ranged from 58% to 77%; the judge rewrote its rubric from the task text at each grading. One run can make a harmless change look like a regression.
+- **Average against reliability**: on ThinkingBox (about 500 business tasks, 20 runs each), GPT-5.4 averaged 65% against GPT-6 Astra's 58%, yet passed all 20 runs on 128 tasks against 231: the ranking flips between pass@1 and pass^k.
+- **Scope penalty**: on FrontierCode 1.1, Anthropic and Cognition found Claude Opus 5 at higher effort penalised when the model changed more than asked, even with useful changes; Cognition loosened the scope checks in version 2.0.
+- **Effort curves as a sanity check**: run each model at each effort level; overlapping curves or scores falling with more effort suggest grader errors, broken tasks or an eval that does not discriminate.
+- **Open questions** the author lists: model reliability across repeated runs, rewarding models that need less human review, evals of multi-turn collaboration, better graders, and grading work that people cannot check.
+
 ## Example
 AutomationBench task: send an email with the counts of ready and not-ready audit items (3 and 4). The grader checks only that the email contains a "3" and a "4", so an email that swaps the two counts passes. The same framework treats "150,000" and "150000.0" as different values and fails correct runs: one assertion style produces both error types.
 
@@ -39,6 +47,7 @@ AutomationBench task: send an email with the counts of ready and not-ready audit
 - **Verifiable tasks measure execution more than judgment.** Making a check fair requires the prompt to state what it tests (DeepSWE's "prompt-verifier bijection"); 83 of 122 Agents' Last Exam v1.1 public instructions use "exact" or "exactly", and FrontierSWE hands the agent a self-check tool tracking the grader. The agent no longer has to scope the problem, which is often the hardest part of real work.
 - **Cost per task misleads in both directions.** Leaderboards average cost over passed and failed tasks, so an agent that gives up early looks cheap (on FrontierSWE one model submitted within 8 hours of a 20-hour budget in 169 of 170 trials). The author argues the scarce resource is human review time: when failures are declared as successes, every output needs checking. GDPval (OpenAI's benchmark) is the one quantified case cited: GPT-4o cost about a tenth of GPT-5 per task but was slower than an expert alone once review and redo time were counted. Running these evals is itself expensive: on FrontierSWE most models used 100M to 500M tokens per trial, and the cheapest model above 30% averaged $97 per trial.
 - **Evidence quality**: the defect counts come from third-party audits and issue trackers (Epoch AI, Preference Model, Artificial Analysis, Vals AI, GitHub issues) as reported by the author; they are not re-verified here. The "hot takes" section is explicitly partly opinion, and the cost of building a good grader, the central recommendation, is not estimated.
+- **Keynote evidence**: the follow-up figures are third-party results as reported by the author, not re-verified here; His "verification tax" (80% at cost 1 against 90% at cost 2) is an illustration, not a measurement.
 - **When it matters**: before reading a few-point leaderboard gap, check how the benchmark grades, whether it reports pass^k, and which harness produced the number.
 
 ## See also
@@ -48,3 +57,5 @@ AutomationBench task: send an email with the counts of ready and not-ready audit
 - [LLM-as-a-judge: doing it right](llm-as-judge-correct.md) — binary rubric items and judge alignment, the judged half of a grader
 - [Error analysis](error-analysis.md) — the practice that exposes both agent and grader failures
 - [Behavioral harness cost tradeoff](behavioral-harness-cost-tradeoff.md) — harness effects on cost and consistency
+- [LLM-as-a-judge](llm-as-a-judge.md) — judge drift when the judge model changes
+- [Safety evaluation design](safety-evaluation-design.md) — grader validation and preregistration applied to safety evals

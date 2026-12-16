@@ -46,7 +46,7 @@ _Orchestrating and structuring multiple agents._
 - **[Pheromind](../tools/pheromind.md)** — _Multi-agent orchestration framework (swarm)_
 - **[Ruflo](../tools/ruflo.md)** — _Multi-agent orchestration meta-harness / framework for Claude (open source, npm)_
 - **[Sculptor](../tools/sculptor.md)** — _Desktop app (Mac Apple Silicon, Linux) — agent orchestrator_
-- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with parallel sub-agents) + Node validators_
+- **[Security Audit Skill (Cloudflare)](../tools/cloudflare-security-audit-skill.md)** — _Skill (any coding agent with sub-agents) + zero-dependency Node scripts_
 - **[Sim (Sim Studio)](../tools/sim.md)** — _Visual agent-workflow builder — open-source + Cloud_
 - **[Supacode](../tools/supacode.md)** — _Native macOS desktop application (coding-agent orchestrator)_
 - **[TRIP-workflow](../tools/trip-workflow.md)** — _Skills pack / dev workflow (SKILL.md) for AI coding agents_

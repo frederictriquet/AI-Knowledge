@@ -30,7 +30,7 @@ _Steering, observing and governing systems in production._
 - **[Deterministic hooks vs probabilistic memory (Skills / Memory / Hooks)](../concepts/deterministic-hooks-vs-probabilistic-memory.md)** — For a coding agent to honor a rule, the mechanism matters more than the wording: an instruction in memory (CLAUDE.md) is **probabilistic context** the model *may* follow, whereas a **hook** is a shell command run deterministically at a lifecycle point, which *guarantees* the action whatever the model decides — hence the triad "Skills = advice, Memory = reminder, Hooks = law".
 - **[Human-in-the-loop: static vs dynamic interrupts](../concepts/human-in-the-loop-static-dynamic.md)** — two LangGraph mechanisms to insert a human in the loop: predetermined breakpoints around a node (static), or an `interrupt()` call triggered from inside a node based on state (dynamic).
 
-## Tools (18)
+## Tools (19)
 
 - **[Ansvar Compliance MCP (suite)](../tools/ansvar-compliance-mcp.md)** — _Suite of MCP servers (regulatory / legal data sources)_
 - **[Arize Phoenix / Arize AX](../tools/phoenix-arize.md)** — _Open-source library/app (Phoenix) + SaaS web service (Arize AX)_
@@ -45,6 +45,7 @@ _Steering, observing and governing systems in production._
 - **[OpenRouter](../tools/openrouter.md)** — _Web service (hosted LLM gateway)_
 - **[Paperclip](../tools/paperclip.md)** — _Open-source AI-agent orchestration and governance platform (\"zero-human companies\")_
 - **[Portkey](../tools/portkey.md)** — _Open-source AI Gateway (MIT) self-host + Web service (managed SaaS)_
+- **[PostHog (AI Observability)](../tools/posthog.md)** — _Web service (cloud) + open-source self-host, with an MCP server_
 - **[Relay.app](../tools/relay-app.md)** — _AI workflow automation + human-in-the-loop (SaaS)_
 - **[Requesty](../tools/requesty.md)** — _Web service (hosted LLM gateway)_
 - **[Resolve.ai](../tools/resolve-ai.md)** — _SaaS platform — AI SRE / production engineering_

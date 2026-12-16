@@ -7,6 +7,7 @@ Posts de [simonwillison.net](https://simonwillison.net/) — **la** référence 
 - [The lethal trifecta for AI agents (2025)](../../fiches/lethal-trifecta.md)
 - [The Dual LLM pattern (2023)](../../fiches/dual-llm-pattern.md)
 - [Prompt injection: What's the worst that can happen? (2023)](md/worst-that-can-happen.md)
+- [Code-driven AI illustrations are more useful than images from dedicated image models (2026)](md/code-driven-ai-illustrations.md) → merged into [human-readable-output-formats](../../wiki/concepts/human-readable-output-formats.md)
 
 ## Fiches de synthèse
 

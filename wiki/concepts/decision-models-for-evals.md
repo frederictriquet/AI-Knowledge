@@ -32,6 +32,7 @@ The source supplies ready prompts that ask a coding agent to run steps 3 and 5 o
 - **Small sample, one task.** One private dataset of 98 traces, one deliberately broad criterion. No threshold met both 80% minimums in 36 of 100 training splits for Perplexity and 29 for Liquid d1-ultra. The authors state that performance varies across tasks and datasets and that nothing here is new: it is standard classifier evaluation applied to a new product category.
 - **Decision model or LLM judge**: the highest F1 came from the API backed by a full LLM at the highest cost; a broader comparison cited by the source (Randy Olson) finds decision models matching LLMs on classification and routing and LLMs ahead on tasks needing knowledge or reasoning. Start with a larger model that meets the requirements, then test whether a cheaper one matches it.
 - **Commercial context**: the page advertises the author's cohort-based evals course; the post states no relationship with the vendors compared.
+- **Unstable probabilities break a single threshold**: in a separate study of decision models as tool-call guards, Jev 1.14 returned the same probability on identical calls in 33.6% of repeats and missed 43.1% of hard hijacks at its default threshold; tune on repeated calls and keep a fallback band around the threshold (see [decision models as tool-call guards](decision-model-tool-call-guard.md)).
 - **Re-tune after any change**: a new prompt, model version or traffic mix moves the score distribution, so the threshold and calibration must be checked again.
 
 ## See also
@@ -40,3 +41,4 @@ The source supplies ready prompts that ask a coding agent to run steps 3 and 5 o
 - [LLM evaluators](llm-evaluators.md) — choosing and validating an evaluator model
 - [Error analysis](error-analysis.md) — where the failure modes and labelled traces come from
 - [Model routing and cascades](model-routing-cascades.md) — the same threshold-and-cost logic applied to routing
+- [Decision models as tool-call guards](decision-model-tool-call-guard.md) — the same models gating agent actions at run time

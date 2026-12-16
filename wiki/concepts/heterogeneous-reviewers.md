@@ -18,6 +18,8 @@ Osmani cites a parallel comparative study of four AI reviewers: across 617 flagg
 ## Why it matters
 The figure (93.4% "solo" findings) contradicts the intuition of a "shoot-out to elect the best tool" and quantitatively justifies a multi-reviewer strategy; it aligns with ensembling patterns and verification through diverse perspectives.
 
+**Applied to security findings**: Cloudflare runs the triage of its vulnerability pipeline (deduplication, production reachability, fixing) on a different model from the one that discovers the bugs, arguing that the second model checks the first with "an entirely different set of logical weights and training data" ([Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness), 2026-06-18). The argument is not measured; the measured gain the post reports (validation rejections from 40% to 11%) is credited to better recon context. See [vulnerability discovery harness](vulnerability-discovery-harness.md).
+
 ## Takeaways
 - Don't benchmark to *elect* a tool; benchmark to *combine* complementary tools.
 - Favor **diversity** of reviewers (architecture, security, production severity) over redundancy.
@@ -28,3 +30,4 @@ The figure (93.4% "solo" findings) contradicts the intuition of a "shoot-out to 
 - [Agentic code review: from writing to verification](agentic-code-review.md)
 - [Ensembling techniques](ensembling-techniques.md)
 - [LLM evaluators (LLM judges)](llm-evaluators.md)
+- [Vulnerability discovery harness](vulnerability-discovery-harness.md)
