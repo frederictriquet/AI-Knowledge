@@ -27,7 +27,7 @@ _Frameworks and libraries for building agents._
 - **[OpenAI Swarm](../concepts/openai-swarm.md)** — an OpenAI framework where each agent is a specialized unit and control is passed from one agent to another (handoff) over the course of the conversation.
 - **[Semantic Kernel](../concepts/semantic-kernel.md)** — Microsoft's agent SDK, with two built-in agent types (chat-completion and assistant) and a Process Framework to orchestrate step-based workflows.
 
-## Tools (39)
+## Tools (40)
 
 - **[Aider](../tools/aider.md)** — _CLI_
 - **[Archify](../tools/archify.md)** — _Skill + CLI (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Devin…)_
@@ -41,6 +41,7 @@ _Frameworks and libraries for building agents._
 - **[Crystal](../tools/crystal.md)** — _Desktop application (Electron) — agent orchestrator_
 - **[deepagents (Deep Agents)](../tools/deepagents.md)** — _Python library (+ JS/TS) — agent harness_
 - **[ECC](../tools/ecc.md)** — _Agent harness system (skills/agents/hooks/rules) — multi-platform, OSS + GitHub App_
+- **[Factory (Droid + Workstreams)](../tools/factory-droid.md)** — _Application_
 - **[FastMCP](../tools/fastmcp.md)** — _Python library (MCP server/client/apps framework) + CLI; TypeScript counterpart; FastMCP Gateway web service_
 - **[Flowise](../tools/flowise.md)** — _Visual LLM app/agent builder (low-code) — open-source + Cloud_
 - **[GitHub Spec Kit](../tools/spec-kit.md)** — _CLI toolkit (spec-driven development)_

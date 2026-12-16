@@ -2,7 +2,7 @@
 
 > ⚙️ **Generated file** by `tools/build_index.py` — do not edit by hand.
 
-188 concepts · 109 tools · each theme opens a hub page (concepts + tools).
+188 concepts · 110 tools · each theme opens a hub page (concepts + tools).
 
 ## Guides by objective (cross-cutting)
 
@@ -22,11 +22,11 @@
 | [🔧 Tools & function calling](themes/tools-function-calling.md) | 12 | 8 |
 | [📚 RAG & context](themes/rag-context.md) | 16 | 24 |
 | [💾 Memory](themes/memory.md) | 6 | 11 |
-| [👥 Multi-agent](themes/multi-agent.md) | 10 | 22 |
+| [👥 Multi-agent](themes/multi-agent.md) | 10 | 23 |
 | [🔌 Interop protocols](themes/interop-protocols.md) | 6 | 2 |
-| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 39 |
+| [🛠️ Frameworks & tooling](themes/frameworks-tooling.md) | 11 | 40 |
 | [📊 Evaluation](themes/evaluation.md) | 16 | 12 |
 | [🏁 Benchmarks](themes/benchmarks.md) | 5 | 0 |
-| [🔐 Security](themes/security.md) | 22 | 14 |
+| [🔐 Security](themes/security.md) | 22 | 15 |
 | [⚡ Efficiency & cost](themes/efficiency-cost.md) | 9 | 16 |
 | [⚖️ Governance, alignment & ops](themes/governance-alignment-ops.md) | 14 | 18 |

@@ -26,13 +26,14 @@ _Orchestrating and structuring multiple agents._
 - **[Parallel agent teams (the C-compiler case study)](../concepts/parallel-agent-teams-c-compiler.md)** — 16 Claude Opus 4.6 instances, each looping in its own container on a shared git repo with no orchestrator, wrote a from-scratch Rust C compiler that builds Linux 6.9 for just under $20,000 of API spend: per the author, what makes it work is the verifier and the split into independent units, and the result is a single experiment by an Anthropic researcher, not proof that the method generalises.
 - **[Types of AI agent orchestration](../concepts/orchestration-types.md)** — four ways to distribute decision-making across agents: a single leader, a leaderless collective, hierarchical layers, or organizations that collaborate without sharing data.
 
-## Tools (22)
+## Tools (23)
 
 - **[AutoGen / AG2](../tools/autogen-ag2.md)** — _Python conversational multi-agent framework (two lineages + a successor)_
 - **[Claude Security plugin (Anthropic)](../tools/claude-security-plugin.md)** — _Claude Code plugin (skills, agents, hooks, mod) + `claude-security` shell command + GitHub Action_
 - **[Conductor](../tools/conductor.md)** — _Mac desktop app (coding-agent orchestrator)_
 - **[CrewAI](../tools/crewai.md)** — _Framework (Python library) + cloud platform_
 - **[Crystal](../tools/crystal.md)** — _Desktop application (Electron) — agent orchestrator_
+- **[Factory (Droid + Workstreams)](../tools/factory-droid.md)** — _Application_
 - **[LangGraph](../tools/langgraph.md)** — _Python + JS/TS library (stateful agent graphs) + deployment platform_
 - **[Liza](../tools/liza.md)** — _CLI (Go) — multi-agent coding system_
 - **[MindFlight Orchestrator (MFO)](../tools/mindflight-orchestrator.md)** — _Platform (AI agent orchestration / enterprise automation)_

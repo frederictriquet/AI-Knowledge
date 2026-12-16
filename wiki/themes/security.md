@@ -38,7 +38,7 @@ _Threats, injections and defense of LLM systems._
 - **[OWASP Top 10 LLM & agentic threats](../concepts/owasp-llm-agentic.md)** — the de facto standard security reference: a shared taxonomy of LLM risks, extended by a section specific to agentic threats.
 - **[Spotlighting](../concepts/spotlighting.md)** — explicitly mark untrusted data in the prompt so the model distinguishes "instructions" from "data" and does not execute injected content.
 
-## Tools (14)
+## Tools (15)
 
 - **[AIDA (AI-Driven Security Assessment)](../tools/aida.md)** — _Autonomous pentest agent (CLI + web dashboard)_
 - **[Burp Suite MCP Server (PortSwigger)](../tools/burp-mcp-server.md)** — _MCP server / Burp Suite extension (Kotlin)_
@@ -46,6 +46,7 @@ _Threats, injections and defense of LLM systems._
 - **[Codex CLI](../tools/codex-cli.md)** — _CLI_
 - **[Codex Security (OpenAI)](../tools/codex-security.md)** — _CLI (cs / codex-security) + TypeScript SDK + Codex plugin + GitHub Action; hosted Daybreak Defense Factory_
 - **[ECC](../tools/ecc.md)** — _Agent harness system (skills/agents/hooks/rules) — multi-platform, OSS + GitHub App_
+- **[Factory (Droid + Workstreams)](../tools/factory-droid.md)** — _Application_
 - **[MCP Kali Server](../tools/mcp-kali-server.md)** — _MCP server (command-execution bridge to Kali Linux)_
 - **[MCP ZAP Server](../tools/mcp-zap-server.md)** — _MCP server — OWASP ZAP operator_
 - **[PyRIT (Microsoft)](../tools/pyrit.md)** — _Python framework + CLI scanner (pyrit_scan, pyrit_shell) + browser GUI (CoPyRIT)_
