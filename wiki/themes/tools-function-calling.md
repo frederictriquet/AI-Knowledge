@@ -30,10 +30,11 @@ _Giving an agent tools and refining the agent-computer interface._
 ### 🟢 Overview / introductory
 - **[Tool calling / function calling](../concepts/tool-calling.md)** — the model emits a structured call (JSON + tool_call_id) that your code executes, then whose result it feeds back in.
 
-## Tools (10)
+## Tools (11)
 
 - **[Chrome DevTools MCP](../tools/chrome-devtools-mcp.md)** — _MCP server (browser automation)_
 - **[Computer use (Anthropic / Claude)](../tools/computer-use.md)** — _Model capability/tool (Anthropic API) + open-source reference implementation_
+- **[earshot](../tools/earshot.md)** — _CLI / MCP server / Claude Code plugin + agent skills (Python, sound effects)_
 - **[FastMCP](../tools/fastmcp.md)** — _Python library (MCP server/client/apps framework) + CLI; TypeScript counterpart; FastMCP Gateway web service_
 - **[Firecrawl](../tools/firecrawl.md)** — _Web API + MCP server + CLI; self-hostable server_
 - **[Firefox DevTools MCP](../tools/firefox-devtools-mcp.md)** — _MCP server (browser automation / inspection)_

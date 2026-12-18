@@ -44,7 +44,7 @@ Producing short product films (launch films of 30–45 s by default, feature and
 - **Imposed taste**: hard bans (serif wordmarks except a brand's own, cream paper, orange or amber accents, glow, purple, green, generated images, stock photos as wallpaper). The neutral judge often preferred exactly those looks. A supplied brand overrides the bans; without one, the films follow the author's taste.
 - **Supply chain**: the agent runs Node scripts from a two-month-old repository owned by one personal account and downloads assets during a run. Read the scripts or pin a release before installing.
 - **Alternatives**: Remotion's official agent skills (`remotion-best-practices`, the baseline of the evaluation) for a third of the tokens and time; a human motion designer for brand-critical films. For readable explanations rather than marketing films, see [human-readable output formats](../concepts/human-readable-output-formats.md).
-- **Related**: [Hallmark](hallmark.md) applies the same approach (dealt directions, hard bans, measured gates, fresh-context review) to web pages.
+- **Related**: [earshot](earshot.md), by the same author, makes and measures the film's sound effects in code (cinetic's `docs/INTEGRATION.md` path). [Hallmark](hallmark.md) applies the same approach (dealt directions, hard bans, measured gates, fresh-context review) to web pages.
 
 ## Source
 https://github.com/Leonxlnx/cinetic (README, `skills/cinetic/SKILL.md`, `docs/evaluation.md`, CHANGELOG, LICENSE, `kit/package.json`, `kit/scripts/sfx.mjs` and `logos.mjs`) · GitHub API `repos/Leonxlnx/cinetic`, `releases/latest` and the repository tree · Remotion `LICENSE.md` (github.com/remotion-dev/remotion) and https://www.remotion.dev/license. *(verified on 2026-12-14)*

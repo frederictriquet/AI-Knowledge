@@ -35,7 +35,7 @@ _Measuring quality: evals, LLM judges, error analysis._
 ### 🟢 Overview / introductory
 - **[RAG (Retrieval-Augmented Generation)](../concepts/rag.md)** — instead of answering from its training memory alone, the LLM **retrieves relevant passages from an external store** and injects them into the context to ground its answer on sources.
 
-## Tools (15)
+## Tools (16)
 
 - **[Arize Phoenix / Arize AX](../tools/phoenix-arize.md)** — _Open-source library/app (Phoenix) + SaaS web service (Arize AX)_
 - **[Braintrust](../tools/braintrust.md)** — _Web service (SaaS) + SDK_
@@ -44,6 +44,7 @@ _Measuring quality: evals, LLM judges, error analysis._
 - **[Codex Security (OpenAI)](../tools/codex-security.md)** — _CLI (cs / codex-security) + TypeScript SDK + Codex plugin + GitHub Action; hosted Daybreak Defense Factory_
 - **[Cursor BugBot](../tools/cursor-bugbot.md)** — _Web service (GitHub app)_
 - **[dupehound](../tools/dupehound.md)** — _CLI / MCP server_
+- **[earshot](../tools/earshot.md)** — _CLI / MCP server / Claude Code plugin + agent skills (Python, sound effects)_
 - **[Greptile](../tools/greptile.md)** — _Web service (GitHub app)_
 - **[Hallmark](../tools/hallmark.md)** — _Skill / Plugin (web design) + Node CLI linter_
 - **[Inspect (UK AI Security Institute)](../tools/inspect-ai.md)** — _Library + CLI (Python), with a log viewer and a VS Code extension_
